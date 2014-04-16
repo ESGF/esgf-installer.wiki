@@ -1,4 +1,3 @@
-## CSR and Cert Installation
 
 **Prerequisites**
 
