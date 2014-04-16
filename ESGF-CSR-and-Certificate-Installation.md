@@ -11,56 +11,56 @@
      openssl req -new -subj /O=Grid/OU=GlobusTest/OU=simpleCA-esgf-node.ipsl.fr/CN=my_node.my_institute.my_country -multivalue-rdn -key hostkey.pem -out my_node.my_institute.my_country.csr
 
 **Check the CSR and send it to CA for signing**
+
      openssl req -text -in my_node.my_institute.my_country.csr
 
 
-Installer le certificat machine signé renvoyé par l'IPSL sur le noeud
-{{{
-scp mon_noeud.mon_institut.fr.signed.pem root@mon_noeud.mon_institut.fr:/etc/grid-security/hostcert.pem
-}}}
+**Install host certificate sent back by CA**
 
-Installer le certificat CA envoyé par l'IPSL sur le noeud
-{{{
-scp cacert.pem root@mon_noeud.mon_institut.fr:/tmp
-}}}
+     scp my_node.my_institute.my_country.signed.pem root@my_node.my_institute.my_country:/etc/grid-security/hostcert.pem
 
-Installer la paire de clés
-{{{
-[root@vesgdev-data grid-security]# cd /etc/grid-security/
-[root@vesgdev-data grid-security]# esg-node --install-keypair hostcert.pem workdir/hostkey.pem
-private key = hostkey.pem
-public cert = hostcert.pem
-keystore name  = /esg/config/tomcat/keystore-tomcat
-keystore alias = my_esgf_node
 
-Please set the password for this keystore   : 
-Please re-enter the password for this keystore: 
+**Install CA certificate sent back by CA**
 
-truststore_name = /esg/config/tomcat/esg-truststore.ts
-Please enter your Certificate Athority's certificate chain file(s): [if in doubt: http://pcmdi6.llnl.gov/cacert.pem] 
- [enter each cert file/url press return, press return with blank entry when done]
+     scp cacert.pem root@my_node.my_institute.my_country:/tmp
 
-certfile> /tmp/cacert.pem 
-certfile> 
+**Install key pair**
 
-Keystore name : /esg/config/tomcat/keystore-tomcat
-Keystore alias: my_esgf_node
-Store password: 
-Private key   : hostkey.pem
-Certificates...
-  Signed Cert -------> hostcert.pem
-  Root Cert   -------> /tmp/cacert.pem
+     [root@esgf]# cd /etc/grid-security/
+     [root@esgf]# esg-node --install-keypair hostcert.pem workdir/hostkey.pem
+     private key = hostkey.pem
+     public cert = hostcert.pem
+     keystore name  = /esg/config/tomcat/keystore-tomcat
+     keystore alias = my_esgf_node
 
-checking that key pair is congruent... [OK] a9bfad6dc08cc070c317f31aa237d9b8
+     Please set the password for this keystore   : 
+     Please re-enter the password for this keystore: 
 
-Is the above information correct? [Y/n] Y
-creating keystore... [OK]
-clearing keystore... [OK]
-converting private key... [OK]
-checking that chain is valid... [OK]
+     truststore_name = /esg/config/tomcat/esg-truststore.ts
+     Please enter your Certificate Athority's certificate chain file(s): [if in doubt: http://pcmdi6.llnl.gov/cacert.pem] 
+     [enter each cert file/url press return, press return with blank entry when done]
 
-Constructing new keystore content... /usr/local/bin/esg-node: line 4220: extkeytool: command not found
-Hmmm... Cannot find extkeytool... :-( Let me get it for you! :-)  [one moment please...]
+     certfile> /tmp/cacert.pem 
+     certfile> 
+
+     Keystore name : /esg/config/tomcat/keystore-tomcat
+     Keystore alias: my_esgf_node
+     Store password: 
+     Private key   : hostkey.pem
+     Certificates...
+       Signed Cert -------> hostcert.pem
+       Root Cert   -------> /tmp/cacert.pem
+
+     checking that key pair is congruent... [OK] a9bfad6dc08cc070c317f31aa237d9b8
+
+     Is the above information correct? [Y/n] Y
+     creating keystore... [OK]
+     clearing keystore... [OK]
+     converting private key... [OK]
+     checking that chain is valid... [OK]
+
+     Constructing new keystore content... /usr/local/bin/esg-node: line 4220: extkeytool: command not found
+     Hmmm... Cannot find extkeytool... :-( Let me get it for you! :-)  [one moment please...]
 bin/
 bin/extkeytool
 bin/metadatatool
