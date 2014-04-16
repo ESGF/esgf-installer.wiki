@@ -1,4 +1,3 @@
-
 **Prerequisites**
 
      mkdir /etc/grid-security/workdir
@@ -83,7 +82,7 @@
      [OK]
 
      How do things look?
-     Owner: CN=vesgdev-data.ipsl.jussieu.fr, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid
+     Owner: CN=my_node.my_institute.my_country, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid
      Issuer: CN=Globus Simple CA, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid
      Serial number: b91
 	 MD5:  D0:28:2E:64:3B:B2:B5:81:5E:0A:CC:2F:DC:64:BD:62
@@ -100,8 +99,8 @@
      Remember: Keep your private key hostkey.pem and signed cert hostcert.pem in a safe place!!!
 
      Is the above information correct? [Y/n] Y
-     `/esg/config/tomcat/vesgdev-data.ipsl.jussieu.fr-esg-node.pem' -> `/esg/config/tomcat/vesgdev-data.ipsl.jussieu.fr-esg-node.pem.old'
-     `hostcert.pem' -> `/esg/config/tomcat/vesgdev-data.ipsl.jussieu.fr-esg-node.pem'
+     `/esg/config/tomcat/my_node.my_institute.my_country-esg-node.pem' -> `/esg/config/tomcat/my_node.my_institute.my_country-esg-node.pem.old'
+     `hostcert.pem' -> `/esg/config/tomcat/my_node.my_institute.my_country-esg-node.pem'
      `/esg/config/tomcat/esg-truststore.ts' -> `/esg/config/tomcat/esg-truststore.ts.bak'
 
      (Re)building truststore from esg certificates... [/esg/config/tomcat/esg-truststore.ts]
