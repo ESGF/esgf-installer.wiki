@@ -239,6 +239,6 @@
      [OK]
      Please restart this node for keys to take effect: "/usr/local/bin/esg-node restart"
 
-** Restart ESG node**
+**Restart ESG node**
 
      esg-node restart
