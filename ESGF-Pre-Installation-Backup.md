@@ -1,0 +1,1 @@
+Before running the ESGF Installer script, it is recommended that the following system directories be backed up, so that the system can be restored to its original state in case anything goes wrong:
