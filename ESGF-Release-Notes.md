@@ -10,10 +10,10 @@
 - New Features
   - Installer scripts will be fetched from github
 
-### esgf-desktop
+### esgf-node-manager
 
 - Bugfixes
-  - Ivy configuration file point to esgf-node-manager latest milestone
+  - MountedPathResolver sort fix. ESGF could not mount several thredds_dataset_roots
 
 ### esgf-web-fe
 
@@ -29,3 +29,6 @@
 
 - Bugfixes
   - Fixing bug in wget controller that prevents downloads when more than one endpoint is availbale
+
+- New Features
+  - Exorcise wget template of rainbow
