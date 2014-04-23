@@ -32,3 +32,13 @@
 
 - New Features
   - Exorcise wget template of rainbow
+
+### esgf-artifacts
+
+- New features
+  - This is a new repository hosting ESGF artifacts used at build time
+
+### All components
+
+- New Features
+  - New ant targets for ESGF build and artifacts publication processes
