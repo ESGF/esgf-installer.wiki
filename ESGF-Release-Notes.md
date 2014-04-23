@@ -1,6 +1,6 @@
 ## ESGF 1.7.0
 
-* esgf-installer
+### esgf-installer
 
 - Bugfixes
   - Tomcat pwd set to /esg/config/.esgf_pass if file exists
