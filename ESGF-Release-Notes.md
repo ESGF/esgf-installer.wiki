@@ -10,3 +10,22 @@
 - New Features
   - Installer scripts will be fetched from github
 
+### esgf-desktop
+
+- Bugfixes
+  - Ivy configuration file point to esgf-node-manager latest milestone
+
+### esgf-web-fe
+
+- Bugfixes
+  - Datsets published without tracking id or checksum can now be displayed
+  - White spaces in user registration allowed
+  - .-_ in user registration fields allowed
+  - All wiki links updated
+  - access types (WGET, Globus Online) are now well displayed on datacart when using "Add All Displayed to Datacart"
+
+
+### esg-search
+
+- Bugfixes
+  - Fixing bug in wget controller that prevents downloads when more than one endpoint is availbale
