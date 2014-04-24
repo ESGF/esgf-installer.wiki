@@ -16,14 +16,14 @@ Make sure epel repository is enabled and rpmforge is disabled, then run
     yum install autoconf automake bison file flex gcc gcc-c++ gettext-devel libtool uuid-devel libuuid-devel libxml2 libxml2-devel libxslt libxslt-devel lsof make openssl-devel pam-devel pax readline-devel tk-devel wget zlib-devel perl-Archive-Tar perl-XML-Parser libX11-devel libtool-ltdl-devel e2fsprogs-devel.x86_64 gcc-gfortran libicu-devel.x86_64 libgtextutils-devel.x86_64 *ExtUtils*
 
 
-**Download and execute the bootstrapscript**
+**Download and Execute the Bootstrap Script**
 
     cd /usr/local/bin
     wget -O esg-bootstrap  https://raw.github.com/ESGF/esgf-dist/master/installer/master/esg-bootstrap --no-check-certificate
     chmod 555 esg-bootstrap
     esg-bootstrap
 
-**Check ESGF version**
+**Check Installer Script Version**
 
     esg-node --version
     Version: v1.7.0-phoenix-release-master
