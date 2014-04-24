@@ -4,6 +4,12 @@
 
     root or esg-user with sudo permissions
 
+**Prerequisites**
+
+    rm -Rf /usr/local/uvcdat/
+    rm -Rf /usr/local/src/esgf/workbench/esg/uvcdat*
+    grep -v CDAT_HOME /etc/esg.env > /tmp/esg.env; mv /etc/esg.env /tmp/esg.env.backup; mv /tmp/esg.env /etc/esg.env
+
 **Download and Execute the Bootstrap Script**
 
     cd /usr/local/bin
