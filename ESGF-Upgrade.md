@@ -6,6 +6,8 @@
 
 **Prerequisites**
 
+Remove UVCDAT manually
+
     rm -Rf /usr/local/uvcdat/
     rm -Rf /usr/local/src/esgf/workbench/esg/uvcdat*
     grep -v CDAT_HOME /etc/esg.env > /tmp/esg.env; mv /etc/esg.env /tmp/esg.env.backup; mv /tmp/esg.env /etc/esg.env
