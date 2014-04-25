@@ -6,6 +6,7 @@
   - Tomcat pwd set to /esg/config/.esgf_pass if file exists
   - Ferret FTP urls updated
   - Complete lmxl setup during esgcet setup itself
+  - Tomcat default webapps are useless and now well deleted after installation
 
 - New Features
   - Installer scripts will be fetched from github
