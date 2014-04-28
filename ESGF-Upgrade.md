@@ -12,6 +12,11 @@ Remove UVCDAT manually
     rm -Rf /usr/local/src/esgf/workbench/esg/uvcdat*
     grep -v CDAT_HOME /etc/esg.env > /tmp/esg.env; mv /etc/esg.env /tmp/esg.env.backup; mv /tmp/esg.env /etc/esg.env
 
+**Stop the Node**
+
+  cd /usr/local/bin
+  esg-node stop
+
 **Download and Execute the Bootstrap Script**
 
     cd /usr/local/bin
