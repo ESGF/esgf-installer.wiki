@@ -14,8 +14,8 @@ Remove UVCDAT manually
 
 **Stop the Node**
 
-  cd /usr/local/bin
-  esg-node stop
+    cd /usr/local/bin
+    esg-node stop
 
 **Download and Execute the Bootstrap Script**
 
