@@ -11,6 +11,6 @@ While the node is running, try to remove las webapp directory /usr/local/tomcat/
 
 Check that 'tds.content.root.path' variable in /usr/local/tomcat/webapps/thredds/WEB-INF/classes/thredds/server/tds.properties is equal to '/esg/content'
 
-**Wrong tomcat server.xml **
+**Wrong tomcat server.xml**
 
 Check that 'keyAlias' variable in /usr/local/tomcat/conf/server.xml is still accurate
