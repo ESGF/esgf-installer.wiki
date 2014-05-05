@@ -1,6 +1,6 @@
 ## Post Installation Tests
 
-**Check Web front ends**
+**1/ Check Web front ends**
 
 Data Node:
 
