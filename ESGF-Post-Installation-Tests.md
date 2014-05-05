@@ -22,11 +22,11 @@ Compute Node:
 
      https://compute_node.xxx.xxx/las
 
-**Check Federated search service**
+**2/ Check Federated search service**
 
 Chose any index node's web-fe of the federation and search for your data node's dataset by using the facet 'Data Node'
 
-**Check wget service**
+**3/ Check wget service**
 
 After checking federated search, generate a wget script and try to execute it from your desktop
 
