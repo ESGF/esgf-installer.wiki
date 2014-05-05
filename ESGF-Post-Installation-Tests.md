@@ -10,14 +10,17 @@ Data Node:
      https://data_node.xxx.xxx/esgf-dashboard
      https://data_node.xxx.xxx/thredds
 
-Index Node
-https://index_node.xxx.xxx/esgf-web-fe
+Index Node:
 
-IDP Node
-https://idp_node.xxx.xxx/esgf-idp
+     https://index_node.xxx.xxx/esgf-web-fe
+
+IDP Node:
+
+     https://idp_node.xxx.xxx/esgf-idp
 
 Compute Node:
-https://compute_node.xxx.xxx/las
+
+     https://compute_node.xxx.xxx/las
 
 **Check Federated search service**
 
