@@ -1,9 +1,12 @@
 ## ESGF Node Administration Procedures 
 
+  * [ESGF Pre Installation Backup](https://github.com/ESGF/esgf-installer/wiki/ESGF-Pre-Installation-Backup)
   * [ESGF Installation From Scratch](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installation-From-scratch)
   * [ESGF Upgrade](https://github.com/ESGF/esgf-installer/wiki/ESGF-Upgrade)
+  * [ESGF Post Installation Tests](https://github.com/ESGF/esgf-installer/wiki/ESGF-Post-Installation-Tests)
+  [ESGF Installer Know Issues](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installer-Known-Issues)
   * [ESGF Host Certificate Signing Request and Installation](https://github.com/ESGF/esgf-installer/wiki/ESGF-CSR-and-Certificate-Installation)
-  * [ESGF Pre Installation Backup](https://github.com/ESGF/esgf-installer/wiki/ESGF-Pre-Installation-Backup)
+
 
 ## ESGF Development and Release Procedures 
 
