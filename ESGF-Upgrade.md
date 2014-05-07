@@ -10,7 +10,11 @@ This procedure has been validated to upgrade nodes running ESGF 1.4 or higher. N
 
 **Prerequisites**
 
-Remove UVCDAT manually
+Install gcc-gfortran
+
+     yum install gcc-gfortran
+
+If exists, remove UVCDAT manually 
 
     rm -Rf /usr/local/uvcdat/
     rm -Rf /usr/local/src/esgf/workbench/esg/uvcdat*
