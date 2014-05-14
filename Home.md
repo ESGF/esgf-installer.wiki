@@ -11,4 +11,4 @@
 ## ESGF Development and Release Procedures 
 
  * [ESGF Build](https://github.com/ESGF/esgf-installer/wiki/ESGF-build)
- * [ESGF Artifcats Publication](https://github.com/ESGF/esgf-installer/wiki/ESGF-Artifacts-publication)
+ * [ESGF Artifacts Publication](https://github.com/ESGF/esgf-installer/wiki/ESGF-Artifacts-publication)
