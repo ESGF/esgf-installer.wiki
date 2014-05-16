@@ -1,1 +1,26 @@
-### 04/18/2014
+### 04/17/2014
+
+- ESGF1.7.0
+    - UV-CDAT build failure fixed by Charles
+    - Matthew and Jeff will test 1.7.0 installation at PCMDI
+    - wget and curl calls  should use http and not https. Charles could not install from PCMDI.
+    - Final version of 1.7.0 will be cut in master next week
+    - Release Note and detailed installation procedure has to be written and given to admins
+    - Post installation manual test procedure has to be translated from the IPSL wiki into english on github ESGF-installer wiki
+    - Production nodes running ESGF 1.3 or 1.4 will try to upgrade, but they should be warned it might fail. (if yes -> again from scratch)
+- ESGF1.7.1
+    - Need to chose online storage system for dist files
+    - Need to chose how many past versions of ESGF the installer can handle
+    - Need to chose a release frequency: time based instead of feature based (proposed: every 3months is the minimum)
+- ESGF 1.8.0
+    - Upgrade slave solr to port 80
+    - Need to add node OS version to node ESGF version. (Need to fix the node manager and then ask Sandro)
+    - Globus RPM?
+    - UV-CDAT RPM?
+- ESGF TEST SUITE
+    - Should implement a port testing function
+    - Should implement federated search test, and server side tests (are files well deployed, publication test, ...)
+    - Has to be moved to ESGF repo, has to use ticket system
+- ESGF IWT
+    - Will work with github Milestones (1.7.1 and 1.8.0 have been created)
+    - Tickets will be assigned to milestones and people
