@@ -1,3 +1,20 @@
+### 05/07/2014
+
+- Announcement of 1.7: Nicolas to send out email to devel list
+
+- Globus RPMS: EPEL has globus RPMS which may contain divergent commits. Eric to communicate with the EPEL maintainer to decide course of action.
+There also exists ESGF-specific globus code to be RPMed.  Since we intend to heavily RPMize the ESGF setup, we need to decide on how/where to host an ESGF specific RPM repository. Stephen's inputs sought.
+
+- To enable transition to CoG and allow for other non-java server side code, it's been decided to create a new 'feature branch' for ESGF components and have tomcat behind httpd/apache. Prashanth to work on this with inputs from Luca.
+
+- Test installations: On setting up a test machine, it is advised to peer it with itself, to have a self-contained setup which does not interfere with production environment. If testing federation features is desired, peering may be done with the test federation setup at IPSL.
+
+- All developers encouraged to visit github tickets and tackle what they can.
+
+- Prashanth to handle cutting of release 1.8. Will coordinate with Nicolas for binary-building particulars.
+
+- Next meeting will be in a week, on Tuesday 13 May 2014 9 AM PDT, instead of after two weeks, as yesterday was a rescheduled meeting. 
+
 ### 04/17/2014
 
 - ESGF1.7.0
