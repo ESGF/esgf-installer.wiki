@@ -15,4 +15,5 @@
 
 ## ESGF IWT Meeting Minutes
 
+[ESGF Installation Working Team Meeting Minutes](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installation-Working-Team-Meeting-Minutes)
 
