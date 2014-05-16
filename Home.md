@@ -12,3 +12,7 @@
 
  * [ESGF Build](https://github.com/ESGF/esgf-installer/wiki/ESGF-build)
  * [ESGF Artifacts Publication](https://github.com/ESGF/esgf-installer/wiki/ESGF-Artifacts-publication)
+
+## ESGF Installation Working Team Meeting Minutes
+
+
