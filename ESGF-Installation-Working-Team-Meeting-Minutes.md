@@ -1,3 +1,11 @@
+### 05/15/2014
+
+- New Online storage system for artifacts and dist files:
+  - Need to check if repos bigger than 1GB can be handled by github (Nicolas)
+
+- Git will be the first component installed with a RPM in ESGF 1.8 (Nicolas) (Issue #39)
+- Globus Installation will be done with a RPM in ESGF 1.9 (Eric)
+
 ### 05/07/2014
 
 - Announcement of 1.7: Nicolas to send out email to devel list
