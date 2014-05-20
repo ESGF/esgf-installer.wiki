@@ -4,7 +4,7 @@
      cd esgf-node-manager
      git branch --set-upstream devel origin/devel
      git checkout (devel|master|...)
-     git pull
+     ant pull
      ant make_dist
      ls dist/
 
