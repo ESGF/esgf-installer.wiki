@@ -1,0 +1,1 @@
+![ESGF Release Management and Installation Process](https://cloud.githubusercontent.com/assets/5083048/3069493/ae2d3b34-e29c-11e3-8c27-448a879d93c7.png)
