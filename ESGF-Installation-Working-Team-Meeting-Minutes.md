@@ -13,7 +13,7 @@ Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
 - Prashanth will work on setting up tomcat behind apache to enable transition to CoG
 
 - RPMization
-  - Git will be the first component installed with a RPM in ESGF 1.8 (Nicolas) (Issue #39)
+  - Git will be the first component installed with a RPM in ESGF 1.8 (Nicolas) https://github.com/ESGF/esgf-installer/issues/39
   - Globus Installation will be done with a RPM in ESGF 1.9 (Eric)
 
 - AccessLoggingFilter Issue
