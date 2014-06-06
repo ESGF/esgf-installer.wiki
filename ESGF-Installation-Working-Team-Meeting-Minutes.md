@@ -20,7 +20,7 @@ Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
   - Downloads count are not always quite accurate - False Negatives; Some downloads are marked as failed because the file size is not equal to the transfer size
   - Some ESGF users perform partial downloads by specifying 'Range' in the header. This leads to HTTP response code 206 (success) but is marked failed by the AccessLoggingFilter because the file size is greater than the transfer size of this piece of file!
   - A better way for the AccessLoggingFilter to set success or failure would be to use the HTTP reponse code 
-  - Volunteers are welcome to try to fix this: 
+  - Volunteers are welcome to try to fix this issue (https://github.com/ESGF/esgf-node-manager/issues/7)
 
 ### 05/15/2014
 
