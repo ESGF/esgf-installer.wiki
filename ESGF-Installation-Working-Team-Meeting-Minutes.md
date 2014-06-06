@@ -4,11 +4,13 @@ Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
 
 - New Online storage system for artifacts and dist files in ESGF 1.7.1 (End of June):
   - It has been decided by the participants to install a new ESGF distrib  master repo hosting binaries as static files and as an RPM repo at IPSL. Have to send mail to the list for final GO.
-  - ESGF 1.7.1 with new storage system is planned for end of June
-  - Repo content will be cleaned
-  - In the future, other institutes can volunteer to mirror this repo
-  - rsync tools will be provided for mirroring
-  - Installer will then be adapted to get binaries from the closest mirror
+  - IPSL is already an official mirror of most linux distribs
+  - Repo will be started from what exist on rainbow
+  - Repo will be cleaned using the list provided by Alan at last sprint in Hamburg
+  - Mirrors at other sites will be set up in the future
+  - Rsync tools will be provided for mirroring
+  - ESGF Installer will the be adapted to get binaries from the closest mirror
+
 
 - Prashanth will work on setting up tomcat behind apache to enable transition to CoG
 
