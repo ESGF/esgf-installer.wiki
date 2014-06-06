@@ -8,7 +8,7 @@ Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
   - Repo content will be cleaned
   - In the future, other institutes can volunteer to mirror this repo
   - rsync tools will be provided for mirroring
-  - Installer will be then adapted to get binaries from the closest mirror
+  - Installer will then be adapted to get binaries from the closest mirror
 
 - Prashanth will work on setting up tomcat behind apache to enable transition to CoG
 
