@@ -12,7 +12,7 @@ Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
   - Rsync tools will be provided for mirroring
   - ESGF Installer will the be adapted to get binaries from the closest mirror
 
-
+- Release Management Process has been clarified: Developers push and tag stable and releasable code into devel (https://github.com/ESGF/esgf-installer/wiki/ESGF-Release-Management-&-Installation-Process) 
 - Prashanth will work on setting up tomcat behind apache to enable transition to CoG
 
 - RPMization
