@@ -13,7 +13,12 @@ Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
   - ESGF Installer will the be adapted to get binaries from the closest mirror
 
 - Release Management Process has been clarified: Developers push and tag stable and releasable code into devel (https://github.com/ESGF/esgf-installer/wiki/ESGF-Release-Management-&-Installation-Process) 
-- Prashanth will work on setting up tomcat behind apache to enable transition to CoG
+
+- Prashanth will work on setting up tomcat behind apache
+  -  1.8 to have Apache proxying connections to Tomcat. This is to allow for non java server side code as well as to enable transitioning to CoG
+  - Prashanth to seek help from Luca's colleague in this regard
+
+- LIU has a tool with fine-grained detail extraction and reporting capability for data download analysis, which also provides user details, for messaging purposes. This is currently LIU specific and is being made generic. Prashanth to work with Sandro to discuss integration with available GUI tools
 
 - RPMization
   - Git will be the first component installed with a RPM in ESGF 1.8 (Nicolas) (https://github.com/ESGF/esgf-installer/issues/39)
