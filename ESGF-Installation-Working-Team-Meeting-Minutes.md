@@ -8,6 +8,7 @@ Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
   - Repo will be started from what exist on rainbow
   - Repo will be cleaned using the list provided by Alan at last sprint in Hamburg
   - Mirrors at other sites will be set up in the future
+  - STFC commits to be a mirror and will be working within the IWT to enable installation from closest mirror.
   - Rsync tools will be provided for mirroring
   - ESGF Installer will the be adapted to get binaries from the closest mirror
 
