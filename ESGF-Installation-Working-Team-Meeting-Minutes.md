@@ -1,3 +1,27 @@
+### 06/05/2014
+
+Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
+
+- New Online storage system for artifacts and dist files in ESGF 1.7.1 (End of June):
+  - It has been decided by the participants to install a new ESGF distrib  master repo hosting binaries as static files and as an RPM repo at IPSL. Have to send mail to the list for final GO.
+  - ESGF 1.7.1 with new storage system is planned for end of June
+  - Repo content will be cleaned
+  - In the future, other institutes can volunteer to mirror this repo
+  - rsync tools will be provided for mirroring
+  - Installer will be then adapted to get binaries from the closest mirror
+
+- Prashanth will work on setting up tomcat behind apache to enable transition to CoG
+
+- RPMization
+  - Git will be the first component installed with a RPM in ESGF 1.8 (Nicolas) (Issue #39)
+  - Globus Installation will be done with a RPM in ESGF 1.9 (Eric)
+
+- AccessLoggingFilter Issue
+  - Downloads count are not always quite accurate - False Negatives; Some downloads are marked as failed because the file size is not equal to the transfer size
+  - Some ESGF users perform partial downloads by specifying 'Range' in the header. This leads to HTTP response code 206 (success) but is marked failed by the AccessLoggingFilter because the file size is greater than the transfer size of this piece of file!
+  - A better way for the AccessLoggingFilter to set success or failure would be to use the HTTP reponse code 
+  - Volunteers are welcome to try to fix this: 
+
 ### 05/15/2014
 
 - New Online storage system for artifacts and dist files:
