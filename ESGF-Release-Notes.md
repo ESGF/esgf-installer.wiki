@@ -1,11 +1,11 @@
-## ESGF 1.8 - Scheduled - Planned September 2014
+### ESGF 1.8 - Scheduled - Planned September 2014
 
-### esgf-node-manager
+#### esgf-node-manager
 
 - Tomcat Behind Apache to enable transition to Cog
 - Installation of git using a RPM
 
-## ESGF 1.7.1 - Scheduled - Planned end of May 2014
+### ESGF 1.7.1 - Scheduled - Planned end of May 2014
 
 #### esgf-installer
 
@@ -16,9 +16,9 @@
   - Tomcat default webapps are useless and now well deleted after installation
 
 
-## ESGF 1.7.0 - Released May 7th 2014
+### ESGF 1.7.0 - Released May 7th 2014
 
-### esgf-installer
+#### esgf-installer
 
 - Bugfixes
   - Tomcat pwd set to /esg/config/.esgf_pass if file exists
@@ -29,12 +29,12 @@
 - New Features
   - Installer scripts will be fetched from github
 
-### esgf-node-manager
+#### esgf-node-manager
 
 - Bugfixes
   - MountedPathResolver sort fix. ESGF could not mount several thredds_dataset_roots
 
-### esgf-web-fe
+#### esgf-web-fe
 
 - Bugfixes
   - Datsets published without tracking id or checksum can now be displayed
@@ -44,7 +44,7 @@
   - access types (WGET, Globus Online) are now well displayed on datacart when using "Add All Displayed to Datacart"
 
 
-### esg-search
+#### esg-search
 
 - Bugfixes
   - Fixing bug in wget controller that prevents downloads when more than one endpoint is availbale
@@ -52,12 +52,12 @@
 - New Features
   - Exorcise wget template of rainbow
 
-### esgf-artifacts
+#### esgf-artifacts
 
 - New features
   - This is a new repository hosting ESGF artifacts used at build time
 
-### All components
+#### All components
 
 - New Features
   - New ant targets for ESGF build and artifacts publication processes
