@@ -10,11 +10,6 @@
 #### esgf-installer
 
 - New static files master storage system at IPSL
-  - Tomcat pwd set to /esg/config/.esgf_pass if file exists
-  - Ferret FTP urls updated
-  - Complete lmxl setup during esgcet setup itself
-  - Tomcat default webapps are useless and now well deleted after installation
-
 
 ### ESGF 1.7.0 - Released May 7th 2014
 
