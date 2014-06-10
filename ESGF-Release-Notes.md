@@ -1,4 +1,4 @@
-## ESGF 1.7.0
+## ESGF 1.7.0 - Released May 7th 2014
 
 ### esgf-installer
 
