@@ -2,7 +2,7 @@
 
 Remove the following:
 
- - /esg
+/esg
 /etc/bash_completion.d/esg-node
 /etc/esg.env
 /etc/grid-security
