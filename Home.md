@@ -1,5 +1,6 @@
 ## ESGF Node Administration Procedures 
 
+  * [ESGF Full Uninstall](https://github.com/ESGF/esgf-installer/wiki/ESGF-Full-Uninstall)
   * [ESGF Pre Installation Backup](https://github.com/ESGF/esgf-installer/wiki/ESGF-Pre-Installation-Backup)
   * [ESGF Installation From Scratch](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installation-From-scratch)
   * [ESGF Upgrade](https://github.com/ESGF/esgf-installer/wiki/ESGF-Upgrade)
