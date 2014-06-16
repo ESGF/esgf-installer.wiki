@@ -1,10 +1,9 @@
-
 #### ESGF Full Uninstall
 
 Remove the following:
 
-/esg
-/etc/bash_completion.d/esg-node
+  /esg
+  /etc/bash_completion.d/esg-node
 /etc/esg.env
 /etc/grid-security
 /etc/logrotate.d/esgf_tomcat
