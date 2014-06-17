@@ -79,15 +79,15 @@ Enter namespace
 
 Enter peer group (esgf-test or esgf-prod)
 
-    What peer group(s) will this node participate in? (if not sure, use default) [esgf-prod]: esgf-prod
+    What peer group(s) will this node participate in? (if not sure, use default) [esgf-prod]: esgf-prod|esgf-test
 
 Enter default peer (vesgint-idx.ipsl.jussieu for test or pcmdi9.llnl.gov for production)
 
-    What is the default peer to this node? [pcmdi9.llnl.gov]: pcmdi9.llnl.gov
+    What is the default peer to this node? [pcmdi9.llnl.gov]: pcmdi9.llnl.gov|vesgint-idx.ipsl.jussieu.fr
 
 Enter index peer (vesgint-idx.ipsl.jussieu for test or pcmdi9.llnl.gov for production)
 
-    What is the hostname of the node do you plan to publish to? [pcmdi9.llnl.gov]: pcmdi9.llnl.gov
+    What is the hostname of the node do you plan to publish to? [pcmdi9.llnl.gov]: pcmdi9.llnl.gov|vesgint-idx.ipsl.jussieu.fr
 
 Enter support mail address
     What email address should notifications be sent as? []: support@ipsl.fr
