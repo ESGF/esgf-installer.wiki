@@ -57,29 +57,57 @@ Select public IP address
     -------------------------------------------------------
     Welcome to the ESGF Node installation program! :-)
 
+Enter FQDN
+
     What is the fully qualified domain name of this node? [vesgdev-data.ipsl.jussieu.fr]: vesg.ipsl.fr
+
+Enter Organization
+
     What is the name of your organization? [ipsl]: ipsl
+
+Enter node short name
+
     Please give this node a "short" name: []: vesg
+
+Enter node long name
+
     Please give this node a more descriptive "long" name []: IPSL_Data_Node
+
+Enter namespace
+
     What is the namespace to use for this node? (set to your reverse fqdn - Ex: "gov.llnl") [fr.jussieu.ipsl]:
 
-Chose peer group (esgf-test or esgf-prod)
+Enter peer group (esgf-test or esgf-prod)
 
     What peer group(s) will this node participate in? (if not sure, use default) [esgf-prod]: esgf-prod
 
-Chose default peer (vesgint-idx.ipsl.jussieu for test or pcmdi9.llnl.gov for production)
+Enter default peer (vesgint-idx.ipsl.jussieu for test or pcmdi9.llnl.gov for production)
 
     What is the default peer to this node? [pcmdi9.llnl.gov]:
 
-Chose index peer (vesgint-idx.ipsl.jussieu for test or pcmdi9.llnl.gov for production)
+Enter index peer (vesgint-idx.ipsl.jussieu for test or pcmdi9.llnl.gov for production)
 
     What is the hostname of the node do you plan to publish to? [pcmdi9.llnl.gov]:
+
+Enter support mail address
     What email address should notifications be sent as? []: support@ipsl.fr
+
+DB external
+
     Is the database external to this node? [y/N]: N
+
+DB connection string
+
     Please enter the database connection string...
     (form: postgresql://[username]@[host]:[port]/esgcet)
     What is the database connection string? [postgresql://dbsuper@localhost:5432/esgcet]: postgresql://dbsuper@localhost:5432/esgcet
     entered: postgresql://dbsuper@localhost:5432/esgcet
+
+DB low priv account
+
     What is the (low priv) db account for publisher? [esgcet]: esgcet
+
+DB publisher connection string
+
     db publisher connection string = [postgresql://esgcet@localhost:5432/esgcet]
-    -------------------------------------------------------
+
