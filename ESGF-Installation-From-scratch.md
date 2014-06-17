@@ -77,17 +77,17 @@ Enter namespace
 
     What is the namespace to use for this node? (set to your reverse fqdn - Ex: "gov.llnl") [fr.jussieu.ipsl]: fr.jussieu.ipsl
 
-Enter peer group (esgf-test or esgf-prod)
+Enter peer group (esgf-test or esgf-prod. Example with esgf-test)
 
-    What peer group(s) will this node participate in? (if not sure, use default) [esgf-prod]: esgf-prod|esgf-test
+    What peer group(s) will this node participate in? (esgf-test|esgf-prod) [esgf-test]: esgf-test
 
-Enter default peer (vesgint-idx.ipsl.jussieu for test or pcmdi9.llnl.gov for production)
+Enter default peer (vesgint-idx.ipsl.jussieu.fr for test or pcmdi9.llnl.gov for production)
 
-    What is the default peer to this node? [pcmdi9.llnl.gov]: pcmdi9.llnl.gov|vesgint-idx.ipsl.jussieu.fr
+    What is the default peer to this node? (esgf-test=vesgint-idx.ipsl.jussieu.fr|esgf-prod=pcmdi9.llnl.gov) [vesgint-idx.ipsl.jussieu.fr]: vesgint-idx.ipsl.jussieu.fr
 
 Enter index peer (vesgint-idx.ipsl.jussieu for test or pcmdi9.llnl.gov for production)
 
-    What is the hostname of the node do you plan to publish to? [pcmdi9.llnl.gov]: pcmdi9.llnl.gov|vesgint-idx.ipsl.jussieu.fr
+    What is the hostname of the node do you plan to publish to? (esgf-test=vesgint-idx.ipsl.jussieu.fr|esgf-prod=pcmdi9.llnl.gov) [vesgint-idx.ipsl.jussieu.fr]: vesgint-idx.ipsl.jussieu.fr
 
 Enter support mail address
     What email address should notifications be sent as? []: support@ipsl.fr
