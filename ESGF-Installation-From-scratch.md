@@ -111,3 +111,5 @@ DB publisher connection string
 
     db publisher connection string = [postgresql://esgcet@localhost:5432/esgcet]: [postgresql://esgcet@localhost:5432/esgcet
 
+
+Installation process continues...
