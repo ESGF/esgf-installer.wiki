@@ -75,7 +75,7 @@ Enter node long name
 
 Enter namespace
 
-    What is the namespace to use for this node? (set to your reverse fqdn - Ex: "gov.llnl") [fr.jussieu.ipsl]:
+    What is the namespace to use for this node? (set to your reverse fqdn - Ex: "gov.llnl") [fr.jussieu.ipsl]: fr.jussieu.ipsl
 
 Enter peer group (esgf-test or esgf-prod)
 
@@ -83,11 +83,11 @@ Enter peer group (esgf-test or esgf-prod)
 
 Enter default peer (vesgint-idx.ipsl.jussieu for test or pcmdi9.llnl.gov for production)
 
-    What is the default peer to this node? [pcmdi9.llnl.gov]:
+    What is the default peer to this node? [pcmdi9.llnl.gov]: pcmdi9.llnl.gov
 
 Enter index peer (vesgint-idx.ipsl.jussieu for test or pcmdi9.llnl.gov for production)
 
-    What is the hostname of the node do you plan to publish to? [pcmdi9.llnl.gov]:
+    What is the hostname of the node do you plan to publish to? [pcmdi9.llnl.gov]: pcmdi9.llnl.gov
 
 Enter support mail address
     What email address should notifications be sent as? []: support@ipsl.fr
@@ -109,5 +109,5 @@ DB low priv account
 
 DB publisher connection string
 
-    db publisher connection string = [postgresql://esgcet@localhost:5432/esgcet]
+    db publisher connection string = [postgresql://esgcet@localhost:5432/esgcet]: [postgresql://esgcet@localhost:5432/esgcet
 
