@@ -36,3 +36,50 @@ Make sure epel repository is enabled and rpmforge is disabled, then run
     script -a -c "esg-node --type [data|compute|idp|index|all] --install" /tmp/esgf_install.log
 
 Use script instead of tee to log the installation. tee can cause configuration files corruption.
+
+**Primary Configuration**
+
+    Are you ready to begin the installation? [Y/n] Y
+
+Select public IP address
+
+    Configured host IP address does not match available IPs...
+    Detected multiple IP addresses bound to this host...
+    Please select the IP address to use for this installation
+    -------------------------------------------
+    [0] : 134.157.179.48
+    [1] : 172.20.3.43
+    -------------------------------------------
+    select [] > 0
+    selected address -> 134.157.179.48
+    (data node type selected)
+
+    -------------------------------------------------------
+    Welcome to the ESGF Node installation program! :-)
+
+    What is the fully qualified domain name of this node? [vesgdev-data.ipsl.jussieu.fr]: vesg.ipsl.fr
+    What is the name of your organization? [ipsl]: ipsl
+    Please give this node a "short" name: []: vesg
+    Please give this node a more descriptive "long" name []: IPSL_Data_Node
+    What is the namespace to use for this node? (set to your reverse fqdn - Ex: "gov.llnl") [fr.jussieu.ipsl]:
+
+Chose peer group (esgf-test or esgf-prod)
+
+    What peer group(s) will this node participate in? (if not sure, use default) [esgf-prod]: esgf-prod
+
+Chose default peer (vesgint-idx.ipsl.jussieu for test or pcmdi9.llnl.gov for production)
+
+    What is the default peer to this node? [pcmdi9.llnl.gov]:
+
+Chose index peer (vesgint-idx.ipsl.jussieu for test or pcmdi9.llnl.gov for production)
+
+    What is the hostname of the node do you plan to publish to? [pcmdi9.llnl.gov]:
+    What email address should notifications be sent as? []: support@ipsl.fr
+    Is the database external to this node? [y/N]: N
+    Please enter the database connection string...
+    (form: postgresql://[username]@[host]:[port]/esgcet)
+    What is the database connection string? [postgresql://dbsuper@localhost:5432/esgcet]: postgresql://dbsuper@localhost:5432/esgcet
+    entered: postgresql://dbsuper@localhost:5432/esgcet
+    What is the (low priv) db account for publisher? [esgcet]: esgcet
+    db publisher connection string = [postgresql://esgcet@localhost:5432/esgcet]
+    -------------------------------------------------------
