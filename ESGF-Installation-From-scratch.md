@@ -35,7 +35,7 @@ Make sure epel repository is enabled and rpmforge is disabled, then run
 
     script -a -c "esg-node --type [data|compute|idp|index|all] --install" /tmp/esgf_install.log
 
-Use script instead of tee to log the installation. tee can cause configuration files corruption.
+Use script instead of tee to log the installation. tee can cause configuration files corruption. Make sure you specify  the type without square bracket or pipe.
 
 **Primary Configuration**
 
