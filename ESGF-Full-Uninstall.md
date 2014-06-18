@@ -47,5 +47,6 @@ Remove the following:
 /usr/local/las-esg*  
 /usr/local/openssl  
 /usr/local/pgsql  
-/usr/local/src/esgf
+/usr/local/src/esgf  
 /usr/local/tomcat  
+
