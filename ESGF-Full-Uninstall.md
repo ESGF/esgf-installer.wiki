@@ -34,6 +34,7 @@ Remove the following:
 /usr/local/bin/esg-security-tokenless-filters  
 /usr/local/bin/esg-web-fe  
 /usr/local/cdat  
+/usr/local/uvcdat  
 /usr/local/curl  
 /usr/local/esgf-dashboard-ip  
 /usr/local/esgf-solr-*  
