@@ -27,7 +27,7 @@ Alan, Dean, Eric, Katharina, Luca, Nicolas, Prashanth
 	
 - Next meeting: 0800 PDT, 10 July 2014
 
-### June 5 201
+### June 5 2014
 Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
 
 - New Online storage system for artifacts and dist files in ESGF 1.7.1 (End of June):
