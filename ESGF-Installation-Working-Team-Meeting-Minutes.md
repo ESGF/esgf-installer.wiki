@@ -1,6 +1,7 @@
 ### June 26 2014
 Alan, Dean, Eric, Katharina, Luca, Nicolas, Prashanth
 - IPSL dist-files mirror: Almost ready. SQLAlchemy download location hardcoded in Publisher code and is an obsolete version. Can this be bumped up to the current release and the hardcoding removed from the publisher code?
+	- Prashanth to write to Carla, Stephen, Rachana and Dean, regarding way forward.
 	- Nicolas to write mail to Alan/Stephen and Prashanth, with mirroring particulars. 
 - Automated test environment: To explore the possibility of using automated test environment to test components on variety of os distributions/versions. 
 - Wget issues: Behavior of wget is observed to vary across distributions.  User environment not apparent from initial problem reports (Linux or Mac? CygWin? What distro of Linux?)
