@@ -1,5 +1,25 @@
-### 06/05/2014
+### June 26 2014
+Alan, Dean, Eric, Katharina, Luca, Nicolas, Prashanth
+- IPSL dist-files mirror: Almost ready. SQLAlchemy download location hardcoded in Publisher code and is an obsolete version. Can this be bumped up to the current release and the hardcoding removed from the publisher code?
+	- Nicolas to write mail to Alan/Stephen and Prashanth, with mirroring particulars. 
+- Automated test environment: To explore the possibility of using automated test environment to test components on variety of os distributions/versions. 
+- Wget issues: Behavior of wget is observed to vary across distributions.  User environment not apparent from initial problem reports (Linux or Mac? CygWin? What distro of Linux?)
+	- Quickfix: get the wget script to log information which can then be sent to ESGF admins, in case of trouble.
+	- Long term: evaluate and develop replacement for get-cert and the wget script itself.
+- Release of 1.7.1: 
+	- Nicolas reports that main change is to use IPSL repo. Should be ready for release within two weeks.
+	- Luca to tag commits for changed esg-search and publisher resources, to ensure inclusion in 1.7.1.
+- CoG integration:
+	- Dependent on release of 1.8, with apache proxying for tomcat.
+	- CoG integration anticipated timeline: October 2014
+- Truststore pruning and intermediate CA certificates
+	- To reduce bloat of truststore, SimpleCAs of index nodes to get intermediate CA certificates, issued by existing federation CAs, eliminating need to have every SimpleCA cacert in the truststore.
+	- Prashanth to mail with further details and begin migration exercise. 
+- ESGF usage issue with Safari: 
+	- Luca requests user experiences/feedback with latest version of Safari browser while accessing ESGF. He observes failure when the client presents a user certificate which is not part of ESGF federation.
+- Next meeting: 0800 PDT, 9 July 2014
 
+### June 5 201
 Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
 
 - New Online storage system for artifacts and dist files in ESGF 1.7.1 (End of June):
@@ -30,7 +50,7 @@ Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
   - A better way for the AccessLoggingFilter to set success or failure would be to use the HTTP reponse code 
   - Volunteers are welcome to try to fix this issue (https://github.com/ESGF/esgf-node-manager/issues/7)
 
-### 05/15/2014
+### 15 May 2014
 
 - New Online storage system for artifacts and dist files:
   - Need to check if repos bigger than 1GB can be handled by github (Nicolas)
@@ -39,7 +59,7 @@ Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
   - Git will be the first component installed with a RPM in ESGF 1.8 (Nicolas) (Issue #39)
   - Globus Installation will be done with a RPM in ESGF 1.9 (Eric)
 
-### 05/07/2014
+### 7 May 2014
 
 - Announcement of 1.7: Nicolas to send out email to devel list
 
@@ -56,7 +76,7 @@ There also exists ESGF-specific globus code to be RPMed.  Since we intend to hea
 
 - Next meeting will be in a week, on Tuesday 13 May 2014 9 AM PDT, instead of after two weeks, as yesterday was a rescheduled meeting. 
 
-### 04/17/2014
+### 17 April 2014
 
 - ESGF1.7.0
     - UV-CDAT build failure fixed by Charles
