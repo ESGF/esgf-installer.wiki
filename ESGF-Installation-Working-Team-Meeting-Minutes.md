@@ -1,4 +1,4 @@
-### June 26 2014
+### 26 June 2014
 Alan, Dean, Eric, Katharina, Luca, Nicolas, Prashanth
 - IPSL dist-files mirror: Almost ready. SQLAlchemy download location hardcoded in Publisher code and is an obsolete version. Can this be bumped up to the current release and the hardcoding removed from the publisher code?
 	- Prashanth to write to Carla, Stephen, Rachana and Dean, regarding way forward.
@@ -27,7 +27,7 @@ Alan, Dean, Eric, Katharina, Luca, Nicolas, Prashanth
 	
 - Next meeting: 0800 PDT, 10 July 2014
 
-### June 5 2014
+### 5 June 2014
 Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
 
 - New Online storage system for artifacts and dist files in ESGF 1.7.1 (End of June):
