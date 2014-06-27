@@ -19,10 +19,10 @@ Alan, Dean, Eric, Katharina, Luca, Nicolas, Prashanth
 - ESGF usage issue with Safari: 
 	- Luca requests user experiences/feedback with latest version of Safari browser while accessing ESGF. He observes failure when the client presents a user certificate which is not part of ESGF federation.
 - Post meeting comments:
-	-Stephen Pascoe:  
-		-wget issues: Part of the security team roadmap is to develop certificateless wget scripts and eventually to use OAuth (via OpenidConnect).  Once the download script doesn't need esoteric certificate features we
+	- Stephen Pascoe:  
+		- wget issues: Part of the security team roadmap is to develop certificateless wget scripts and eventually to use OAuth (via OpenidConnect).  Once the download script doesn't need esoteric certificate features we
 		will have much more freedom to redesign the scripted download use case.  A couple of projects in Europe see this as a priority so we will be focussing on it.
-		-More generally on security:  We are developing upgrades to the security components which include OpenID IdentifierSelect and an HTTPS CA service (the latter would mean we don't call have to call myproxy).  We hope to
+		- More generally on security:  We are developing upgrades to the security components which include OpenID IdentifierSelect and an HTTPS CA service (the latter would mean we don't call have to call myproxy).  We hope to
 		have components ready to try out in test nodes in August and would like to get it live, at least in some nodes, by the end of September.  This would be in addition to MyProxy so we don't break existing workflows.
 	
 - Next meeting: 0800 PDT, 10 July 2014
