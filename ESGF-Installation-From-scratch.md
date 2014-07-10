@@ -19,14 +19,14 @@ Make sure epel repository is enabled and rpmforge is disabled, then run
 **Download and Execute the Bootstrap Script**
 
     cd /usr/local/bin
-    wget -O esg-bootstrap  https://raw.github.com/ESGF/esgf-dist/master/installer/master/esg-bootstrap --no-check-certificate
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/esg-bootstrap --no-check-certificate
     chmod 555 esg-bootstrap
     esg-bootstrap
 
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v1.7.0-phoenix-release-master
+    Version: v1.7.1-phoenix-release-master
     Release: phoenix
     Earth Systems Grid Federation (http://esgf.org)
     ESGF Node Installation Script
@@ -38,6 +38,13 @@ Make sure epel repository is enabled and rpmforge is disabled, then run
 Use script instead of tee to log the installation. tee can cause configuration files corruption. Make sure you specify  the type without square bracket or pipe.
 
 **Primary Configuration**
+
+    Please select the ESGF distribution mirror for this installation (fastest to slowest):
+        -------------------------------------------
+         [1] http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist
+         [2] http://dist.ceda.ac.uk/esgf/dist
+        -------------------------------------------
+
 
     Are you ready to begin the installation? [Y/n] Y
 
