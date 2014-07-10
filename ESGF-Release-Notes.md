@@ -9,7 +9,24 @@
 
 #### esgf-installer
 
-- New static files master storage system at IPSL
+- New static files master storage system at IPSL and BADC
+Installer now fecthes the distrib binaries from distrib-coffee.ipsl.jussieu.fr/pub/esgf/ (master) or dist.ceda.ac.uk/esgf (mirror)
+
+#### esg-search
+
+- Improving the ability to read static metadata from property files.
+- Inserting new PublishingServiceClient.
+- Working on HDF parsing.
+- Adding "dataSize" attribute parsed from files.
+- Avoidiong double entries for 'size'.
+
+#### esgf-publisher-resources
+
+- Allowing for more then one 'experiment_family' value.
+
+#### esgf-web-fe
+
+- Adding data.meteo.unican.es to the list of nodes
 
 ### ESGF 1.7.0 - Released May 7th 2014
 
