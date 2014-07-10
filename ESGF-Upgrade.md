@@ -39,3 +39,11 @@ Install gcc-gfortran
     script -a -c "esg-node --install" /tmp/esgf_install.log
 
 Use script instead of tee to log the installation. tee can cause configuration files corruption. Make sure you specify  the type without square bracket or pipe.
+
+**Primary Configuration**
+
+    Please select the ESGF distribution mirror for this installation (fastest to slowest):
+        -------------------------------------------
+         [1] http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist
+         [2] http://dist.ceda.ac.uk/esgf/dist
+        -------------------------------------------
