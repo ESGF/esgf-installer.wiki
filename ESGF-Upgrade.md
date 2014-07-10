@@ -14,12 +14,6 @@ Install gcc-gfortran
 
      yum install gcc-gfortran
 
-If exists, remove UVCDAT manually 
-
-    rm -Rf /usr/local/uvcdat/
-    rm -Rf /usr/local/src/esgf/workbench/esg/uvcdat*
-    grep -v CDAT_HOME /etc/esg.env > /tmp/esg.env; mv /etc/esg.env /tmp/esg.env.backup; mv /tmp/esg.env /etc/esg.env
-
 **Stop the Node**
 
     cd /usr/local/bin
@@ -28,14 +22,14 @@ If exists, remove UVCDAT manually
 **Download and Execute the Bootstrap Script**
 
     cd /usr/local/bin
-    wget -O esg-bootstrap  https://raw.github.com/ESGF/esgf-dist/master/installer/master/esg-bootstrap --no-check-certificate
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/esg-bootstrap --no-check-certificate
     chmod 555 esg-bootstrap
     esg-bootstrap
 
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v1.7.0-phoenix-release-master
+    Version: v1.7.1-phoenix-release-master
     Release: phoenix
     Earth Systems Grid Federation (http://esgf.org)
     ESGF Node Installation Script
