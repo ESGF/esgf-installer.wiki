@@ -5,7 +5,7 @@
 - Tomcat Behind Apache to enable transition to Cog
 - Installation of git using a RPM
 
-### ESGF 1.7.1 - Scheduled - Released July 10th 2014
+### ESGF 1.7.1 - Released July 10th 2014
 
 #### esgf-installer
 
