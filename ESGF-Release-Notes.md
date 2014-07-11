@@ -10,15 +10,15 @@
 #### esgf-installer
 
 - New static files master storage system at IPSL and BADC
-Installer now fecthes the distrib binaries from distrib-coffee.ipsl.jussieu.fr/pub/esgf/ (master) or dist.ceda.ac.uk/esgf (mirror)
+Installer now fetches the distrib binaries from distrib-coffee.ipsl.jussieu.fr/pub/esgf/ (master) or dist.ceda.ac.uk/esgf (mirror)
 
 #### esg-search
 
-- Improving the ability to read static metadata from property files.
+- Improving the ability to read static meta data from property files.
 - Inserting new PublishingServiceClient.
 - Working on HDF parsing.
 - Adding "dataSize" attribute parsed from files.
-- Avoidiong double entries for 'size'.
+- Avoiding double entries for 'size'.
 
 #### esgf-publisher-resources
 
@@ -49,11 +49,11 @@ Installer now fecthes the distrib binaries from distrib-coffee.ipsl.jussieu.fr/p
 #### esgf-web-fe
 
 - Bugfixes
-  - Datsets published without tracking id or checksum can now be displayed
+  - Data sets published without tracking id or checksum can now be displayed
   - White spaces in user registration allowed
   - .-_ in user registration fields allowed
   - All wiki links updated
-  - access types (WGET, Globus Online) are now well displayed on datacart when using "Add All Displayed to Datacart"
+  - access types (WGET, Globus Online) are now well displayed on data cart when using "Add All Displayed to Datacart"
 
 
 #### esg-search
