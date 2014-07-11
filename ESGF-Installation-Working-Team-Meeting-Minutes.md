@@ -1,3 +1,18 @@
+### 10 July 2014
+Dean, Luca, Stephen, Georgi, Prashanth, Nicolas
+
+- Release
+     - 1.7.1 has been cut in master. Dist master repo @IPSL, mirror@BADC More details: (https://github.com/ESGF/esgf-installer/wiki/ESGF-Release-Notes)
+     - Nicolas to contact Tony and Matthew to add put rainbow back in the loop
+     - Nicolas to send the mail and procedure to esgf-devel
+     - Prashanth to start cutting 1.7.2
+     - Nicolas to send details to Prashanth about compilation process
+
+- Installation at new sites
+     - PNL node up and running. pNl now need to learn how to publish
+
+- CentOS7 should be supported for 1.8
+
 ### 26 June 2014
 Alan, Dean, Eric, Katharina, Luca, Nicolas, Prashanth
 - IPSL dist-files mirror: Almost ready. SQLAlchemy download location hardcoded in Publisher code and is an obsolete version. Can this be bumped up to the current release and the hardcoding removed from the publisher code?
