@@ -47,3 +47,5 @@ Use script instead of tee to log the installation. tee can cause configuration f
          [1] http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist
          [2] http://dist.ceda.ac.uk/esgf/dist
         -------------------------------------------
+
+    Are you ready to begin the installation? [Y/n] Y
