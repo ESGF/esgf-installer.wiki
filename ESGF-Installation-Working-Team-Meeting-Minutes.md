@@ -13,6 +13,8 @@ Dean, Luca, Stephen, Georgi, Prashanth, Nicolas
 
 - CentOS7 should be supported for 1.8
 
+- BADC need to join the test federation to test new security features. vesgint-data & vesgint-idx.ipsl.jussieu.fr test fed still operational.
+
 ### 26 June 2014
 Alan, Dean, Eric, Katharina, Luca, Nicolas, Prashanth
 - IPSL dist-files mirror: Almost ready. SQLAlchemy download location hardcoded in Publisher code and is an obsolete version. Can this be bumped up to the current release and the hardcoding removed from the publisher code?
