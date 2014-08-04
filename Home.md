@@ -7,6 +7,7 @@
   * [ESGF Post Installation Tests](https://github.com/ESGF/esgf-installer/wiki/ESGF-Post-Installation-Tests)
   * [ESGF Installer Known Issues](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installer-Known-Issues)
   * [ESGF Host Certificate Signing Request and Installation](https://github.com/ESGF/esgf-installer/wiki/ESGF-CSR-and-Certificate-Installation)
+  * [ESGF Globus Simple CA Creation](https://github.com/ESGF/esgf-installer/wiki/ESGF-Globus-Simple-CA-Creation)
 
 
 ## ESGF Development and Release Procedures 
