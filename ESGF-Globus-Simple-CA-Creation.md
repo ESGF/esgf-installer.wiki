@@ -2,7 +2,7 @@
 
      /usr/local/globus/setup/globus/setup-simple-ca
 
-**Define a unique subject (ex: x: CN=Globus Simple CA, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid)**
+**Define a unique subject (ex: CN=Globus Simple CA, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid)**
 
      The unique subject name for this CA is:
      cn=Globus Simple CA, ou=impleCA-esgf-node.ipsl.fr, ou=GlobusTest, o=Grid
