@@ -1,7 +1,6 @@
-**Prerequisites**
+**Execute**
 
-     mkdir /etc/grid-security/workdir
-     cp /esg/config/tomcat/hostkey.pem /etc/grid-security/workdir
+     /usr/local/globus/setup/globus/setup-simple-ca
 
 **CSR Creation (for esgf-node.ipsl.fr CA as an example)**
 
