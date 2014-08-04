@@ -21,3 +21,33 @@
      and start re-issuing ca-setup packages before the actual CA certificate expires.  This can be
      done by re-running this setup script.  Enter the number of DAYS the CA certificate should last
      before it expires.[default: 5 years (1825 days)]:
+
+**Configure passphrase**
+
+     Generating a 1024 bit RSA private key
+     ........++++++
+     ................++++++
+     writing new private key to '/home/globus/.globus/simpleCA//private/cakey.pem'
+     Enter PEM pass phrase:
+
+**Confirm**
+
+     A self-signed certificate has been generated 
+     for the Certificate Authority with the subject: 
+                
+     /O=Grid/OU=GlobusTest/OU=esgf-node.ipsl.fr/CN=Globus Simple CA
+                
+     If this is invalid, rerun this script 
+                
+     setup/globus/setup-simple-ca
+                
+     and enter the appropriate fields.
+                
+     -------------------------------------------------------------------
+                
+     The private key of the CA is stored in /home/globus/.globus/simpleCA//private/cak ey.pem
+     The public CA certificate is stored in /home/globus/.globus/simpleCA//cacert.pem
+                
+     The distribution package built for this CA is stored in
+                
+     /home/globus/.globus/simpleCA//globus_simple_ca_68ea3306_setup-0.17.tar.gz
