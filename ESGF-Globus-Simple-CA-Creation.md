@@ -52,7 +52,7 @@
                 
      /home/globus/.globus/simpleCA//globus_simple_ca_68ea3306_setup-0.17.tar.gz
 
-**End**
+**Result**
 
      ***************************************************************************
                 
@@ -74,3 +74,16 @@
 **Execute**
 
      /usr/local/globus/setup/globus_simple_ca_<certhash>_setup/setup-gsi
+
+**Result**
+
+     setup-gsi: Configuring GSI security
+     Installing /etc/grid-security/certificates//grid-security.conf.CA_Hash...
+     Running grid-security-config...
+     Installing Globus CA certificate into trusted CA certificate directory...
+     Installing Globus CA signing policy into trusted CA certificate directory...
+     setup-gsi: Complete
+
+**Check freshly created CA Cert**
+
+     openssl x509 -text -in /root/.globus/simpleCA/cacert.pem 
