@@ -51,3 +51,26 @@
      The distribution package built for this CA is stored in
                 
      /home/globus/.globus/simpleCA//globus_simple_ca_68ea3306_setup-0.17.tar.gz
+
+**End**
+
+     ***************************************************************************
+                
+     Note: To complete setup of the GSI software you need to run the
+     following script as root to configure your security configuration
+     directory:
+                
+     /opt/gt4/setup/globus_simple_ca_68ea3306_setup/setup-gsi
+                
+     For further information on using the setup-gsi script, use the -help
+     option.  The -default option sets this security configuration to be 
+     the default, and -nonroot can be used on systems where root access is 
+     not available.
+                
+     ***************************************************************************
+                
+     setup-ssl-utils: Complete
+
+**Execute**
+
+     /usr/local/globus/setup/globus_simple_ca_<certhash>_setup/setup-gsi
