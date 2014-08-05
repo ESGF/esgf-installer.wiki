@@ -23,6 +23,7 @@ Must be different from root. Must have recrursive write permission to /esg/conte
 
 **Mapfile generation**
 
+     su esg-user
      source /etc/esg.env
      esgscan_directory --dataset ipsl.fr.test.mytest --project test /esg/data/test > test_mapfile.txt 
 
