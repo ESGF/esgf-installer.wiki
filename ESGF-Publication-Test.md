@@ -25,3 +25,11 @@ Must be different from root. Must have recrursive write permission to /esg/conte
 
      source /etc/esg.env
      esgscan_directory --dataset ipsl.fr.test.mytest --project test /esg/data/test > test_mapfile.txt 
+
+**Publication step 1 - Local**
+
+     esgpublish --service fileservice --map test_mapfile.txt --project test --thredds
+
+Then check http://my-data-node/thredds/esgcet/catalog.html
+
+**Publication step 2 - Index**
