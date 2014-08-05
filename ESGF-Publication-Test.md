@@ -27,13 +27,13 @@ Must be different from root. Must have recrursive write permission to /esg/conte
      source /etc/esg.env
      esgscan_directory --dataset ipsl.fr.test.mytest --project test /esg/data/test > test_mapfile.txt 
 
-**Publication step 1 - Local**
+**Publication step 1 - Data Node Local Thredds Server**
 
      esgpublish --service fileservice --map test_mapfile.txt --project test --thredds
 
 Then check http://my-data-node/thredds/esgcet/catalog.html
 
-**Publication step 2 - Index**
+**Publication step 2 - Peer Index Node**
 
 Authenticate with an ESGF user which has write permission
 
