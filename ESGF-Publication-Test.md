@@ -11,3 +11,17 @@ Download test dataset
 
      mkdir /esg/data/test; cd /esg/data/test
      wget http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/externals/sftlf.nc
+
+**Execution user**
+
+Must be different from root. Must have recrursive write permission to /esg/content/thredds/esgcet
+
+     groupadd publication
+     useradd -G publication esg-user
+     chown -R tomcat.publication /esg/content/thredds/esgcet/
+     chmod -R g+rw /esg/content/thredds/esgcet/
+
+**Mapfile generation**
+
+     source /etc/esg.env
+     esgscan_directory --dataset ipsl.fr.test.mytest --project test /esg/data/test > test_mapfile.txt 
