@@ -34,3 +34,17 @@ Must be different from root. Must have recrursive write permission to /esg/conte
 Then check http://my-data-node/thredds/esgcet/catalog.html
 
 **Publication step 2 - Index**
+
+Authenticate with an ESGF user which has write permission
+
+     myproxy-logon -T -s [index_node] -p 7512 -l [login] -o ~/.globus/certificate-file -b
+
+Publish
+
+     esgpublish --service fileservice --map test_mapfile.txt --project test --publish
+
+Then check http://my-index-node/esgf-web-fe/
+
+Unpublish
+
+     esgunpublish --map  test_mapfile.txt  --database-delete
