@@ -18,12 +18,11 @@ Make sure epel repository is enabled and rpmforge is disabled, then run
 
 **Download and Execute the Bootstrap Script**
 
-```
     cd /usr/local/bin
     wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/esg-bootstrap --no-check-certificate
     chmod 555 esg-bootstrap
     ./esg-bootstrap
-```
+
 
 **Check Installer Script Version**
 
