@@ -16,10 +16,12 @@ Download test dataset
 
 Must be different from root. Must have recrursive write permission to /esg/content/thredds/esgcet
 
-     groupadd publication
-     useradd -G publication esg-user
-     chown -R tomcat.publication /esg/content/thredds/esgcet/
-     chmod -R g+rw /esg/content/thredds/esgcet/
+```
+groupadd publication
+useradd -G publication esg-user
+chown -R tomcat.publication /esg/content/thredds/esgcet/
+chmod -R g+rw /esg/content/thredds/esgcet/
+```
 
 **Mapfile generation**
 
