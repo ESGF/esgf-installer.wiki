@@ -9,8 +9,10 @@ Define a test project in /esg/config/esgcet/esg.ini
 
 Download test dataset
 
-     mkdir /esg/data/test; cd /esg/data/test
-     wget -O sftlf.nc http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/externals/sftlf.nc
+```
+mkdir /esg/data/test; cd /esg/data/test
+wget -O sftlf.nc http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/externals/sftlf.nc
+```
 
 **Execution user**
 
