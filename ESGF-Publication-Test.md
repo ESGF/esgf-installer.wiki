@@ -29,6 +29,7 @@ chmod -R g+rw /esg/content/thredds/esgcet/
 
      su esg-user
      source /etc/esg.env
+     export ESGINI=/esg/config/esgcet/esg.ini
      esgscan_directory --dataset ipsl.fr.test.mytest --project test /esg/data/test > test_mapfile.txt 
 
 **Publication step 1 - Data Node Local Thredds Server**
