@@ -6,7 +6,7 @@
 **CSR Creation (for esgf-node.ipsl.fr CA as an example)**
 
      cd /etc/grid-security/workdir
-     openssl req -new -subj /O=Grid/OU=GlobusTest/OU=simpleCA-esgf-node.ipsl.fr/CN=my_node.my_institute.my_country -multivalue-rdn -key hostkey.pem -out my_node.my_institute.my_country.csr
+     openssl req -new -subj /O=Grid/OU=GlobusTest/OU=simpleCA-vesg-local.ipsl.jussieu.fr/CN=my_node.my_institute.my_country -multivalue-rdn -key hostkey.pem -out my_node.my_institute.my_country.csr
 
 **Check the CSR and send it to CA for signing**
 
