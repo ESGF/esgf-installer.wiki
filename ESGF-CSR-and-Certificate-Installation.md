@@ -6,7 +6,8 @@
 **CSR Creation (for esgf-test fed; vesgint-idx.ipsl.jussieu.fr CA as an example)**
 
      cd /etc/grid-security/workdir
-     openssl req -new -subj /O=Grid/OU=GlobusTest/OU=simpleCA-vesgint-idx.ipsl.jussieu.fr/CN=my_node.my_institute.my_country -multivalue-rdn -key hostkey.pem -out my_node.my_institute.my_country.csr
+     wget -O localopenssl.cnf  http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/certs/localopenssl.cnf
+     openssl req -new -config localopenssl.cnf -subj /O=Grid/OU=GlobusTest/OU=simpleCA-vesgint-idx.ipsl.jussieu.fr/CN=my_node.my_institute.my_country -multivalue-rdn -key hostkey.pem -out my_node.my_institute.my_country.csr
 
 **Check the CSR and send it to CA for signing**
 
