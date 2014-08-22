@@ -40,7 +40,7 @@ Then check http://my-data-node/thredds/esgcet/catalog.html
 
 **Publication step 2 - Peer Index Node**
 
-Authenticate with an ESGF user which has publisher permissions (or rootAdmin). See http://my-index-node/esgf-web-fe/adminview logged as rootAdmin for giving such roles and permissions.
+Authenticate with an ESGF user which has publisher permissions (or rootAdmin). See http://my-index-node/esgf-web-fe/adminview logged as rootAdmin for managing roles and permissions.
 
      myproxy-logon -T -s [idp_node] -p 7512 -l [login] -o ~/.globus/certificate-file -b
 
