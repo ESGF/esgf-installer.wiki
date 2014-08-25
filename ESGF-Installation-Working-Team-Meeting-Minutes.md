@@ -1,3 +1,26 @@
+### 21 August 2014
+Dean, Luca, Allan, Eric, Prashanth, Nicolas, Katharina
+- Issues
+	- unauthorized credential delivery by MyProxy on various index nodes. 
+	- broken installer due to Tomcat version rolling off the distribution servers
+- Release
+	- 1.7.2 to be cut Friday or early next week. Prashanth to do it.  
+	- 1.8 scheduled for third week of September.    
+	- esg-node scripts to be maintained according to version, on the distribution servers. 
+- Certificate signing
+	- Wiki to be updated with instructions to generate signing requests for production nodes.  
+
+- Post meeting follow-up:
+	-The unauthorized credential problem was fixed. Details are as follows:
+		-Problem cause:
+			PAM is provided a username and password, to verify against the values in the database.  When a user registers for an openid on a local node, the password field is filled in with his actual password but is kept empty, if the user has registered on a different IDP. PAM_psql only checks the first row, if there are multiple results. This meant that if in the db, there were entries with a username with a blank password, from a different site BEFORE the entry with the valid password from the local registration, PAM would simply report a successful authentication, and myproxy would return the credentials. Since we have multiple IDPs and many users have the same userids, this has been a problem that's been around for a very long time now.
+		-Fix:
+			Edit the /etc/pam_pgsql.conf and add the following line:  
+			auth_query=select password from esgf_security.user where username = %u and openid like '%%esg-dn1.nsc.liu.se%%'  
+			(Replace esg-dn1.nsc.liu.se with your myproxy server's name)  
+			This ensures than only the locally registered openid is selected for the password comparison.  
+
+-Next meeting: 4 September 2014, 0800 hrs PDT
 ### 10 July 2014
 Dean, Luca, Stephen, Georgi, Prashanth, Nicolas
 
@@ -17,7 +40,7 @@ Dean, Luca, Stephen, Georgi, Prashanth, Nicolas
 
 ### 26 June 2014
 Alan, Dean, Eric, Katharina, Luca, Nicolas, Prashanth
-- IPSL dist-files mirror: Almost ready. SQLAlchemy download location hardcoded in Publisher code and is an obsolete version. Can this be bumped up to the current release and the hardcoding removed from the publisher code?
+- IPSL dist-files mirror: Almost ready. SQLAlchemy download location hardcoded in Publisher code and is an obsolete version. Can this be bumped up to the current release and the hardcoding removed from the publisher code?  
 	- Prashanth to write to Carla, Stephen, Rachana and Dean, regarding way forward.
 	- Nicolas to write mail to Alan/Stephen and Prashanth, with mirroring particulars. 
 - Automated test environment: To explore the possibility of using automated test environment to test components on variety of os distributions/versions. 
