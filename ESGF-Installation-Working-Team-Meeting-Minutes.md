@@ -21,6 +21,7 @@ Dean, Luca, Allan, Eric, Prashanth, Nicolas, Katharina
 			This ensures than only the locally registered openid is selected for the password comparison.  
 
 -Next meeting: 4 September 2014, 0800 hrs PDT
+
 ### 10 July 2014
 Dean, Luca, Stephen, Georgi, Prashanth, Nicolas
 
