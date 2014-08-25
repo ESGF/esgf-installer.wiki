@@ -10,11 +10,11 @@ Dean, Luca, Allan, Eric, Prashanth, Nicolas, Katharina
 - Certificate signing
 	- Wiki to be updated with instructions to generate signing requests for production nodes.  
 
-- Post meeting follow-up:
-	-The unauthorized credential problem was fixed. Details are as follows:
-		-Problem cause:
-			PAM is provided a username and password, to verify against the values in the database.  When a user registers for an openid on a local node, the password field is filled in with his actual password but is kept empty, if the user has registered on a different IDP. PAM_psql only checks the first row, if there are multiple results. This meant that if in the db, there were entries with a username with a blank password, from a different site BEFORE the entry with the valid password from the local registration, PAM would simply report a successful authentication, and myproxy would return the credentials. Since we have multiple IDPs and many users have the same userids, this has been a problem that's been around for a very long time now.
-		-Fix:
+- Post meeting follow-up:  
+	- The unauthorized credential problem was fixed. Details are as follows:  
+		- Problem cause:
+			PAM is provided a username and password, to verify against the values in the database.  When a user registers for an openid on a local node, the password field is filled in with his actual password but is kept empty, if the user has registered on a different IDP. PAM_psql only checks the first row, if there are multiple results. This meant that if in the db, there were entries with a username with a blank password, from a different site BEFORE the entry with the valid password from the local registration, PAM would simply report a successful authentication, and myproxy would return the credentials. Since we have multiple IDPs and many users have the same userids, this has been a problem that's been around for a very long time now.  
+		- Fix:
 			Edit the /etc/pam_pgsql.conf and add the following line:  
 			auth_query=select password from esgf_security.user where username = %u and openid like '%%esg-dn1.nsc.liu.se%%'  
 			(Replace esg-dn1.nsc.liu.se with your myproxy server's name)  
