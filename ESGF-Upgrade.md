@@ -6,7 +6,7 @@ This procedure has been validated to upgrade nodes running ESGF 1.4 or higher. N
 
 **Unix User**
 
-    root or esg-user with sudo permissions
+You must be root or effectively root to run this program, prefixing the command with sudo will not allow the use of needed environment variables! If you must use sudo, do so only to become root proper then source your user's .[bash]rc file so that root has it's envronment set accordingly!  Or you can more simply become root using sudo's "-s" flag.
 
 **Prerequisites**
 
