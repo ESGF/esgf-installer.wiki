@@ -21,9 +21,6 @@ Remember the build order:
 
 #### Packaging script for freshly built binaries
 
-The dist-repositories for ESGF contain more than just the wars and jars; they also contain scripts files and configuration files which are not present in the build directory, and need to be manually copied, checksummed etc. A script is now available to do exactly this, and is available here:  
+The dist-repositories for ESGF contain more than just the wars and jars; they also contain scripts files and configuration files which are not present in the dist directory, and need to be manually copied, checksummed etc. A script is now available to do exactly this, and is available here:  
 <https://github.com/ESGF/esgf-utils/raw/master/misc/packagedists.sh>  
-Simply put the script in a directory that contains all of the checked-out repositories in which you've build the new binaries and run it. It copies the dist files and all of the required scripts, config files etc and adds the checksum files and creates a tarball for each component in the 'final-dists' directory. These tarballs can simply be sent to the dist-repo manager for inclusion in a release.
-
-
- 
+Simply put the script in a directory that contains all of the checked out repositories in which you've built the new binaries and run it. It copies the dist files and all of the required scripts, config files etc and adds the checksum files and creates a tarball for each component in the 'final-dists' directory. These tarballs can simply be sent to the dist-repo manager for inclusion in a release.
