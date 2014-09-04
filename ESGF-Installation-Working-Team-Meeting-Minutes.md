@@ -2,7 +2,7 @@
 Dean, Zed, Luca, Matthew, Eric, Nicolas, Prashanth
 
 - Releases
-     - 1.7.2 cut in devel September 4th
+     - 1.7.2 cut in devel September 4th (https://github.com/ESGF/esgf-installer/wiki/ESGF-Release-Notes#esgf-172-devel-released-september-03-2014)
      - 1.7.2 to be installed and tested by Luca, Matthew and Nicolas by September 12th
      - 1.8 Apache in front of tomcat planned for September
      - 1.9 Integration of new development from esgf_idea team planned for October/November
