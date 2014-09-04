@@ -20,6 +20,7 @@
 
 #### esg-orp
 - IP ranges authentication feature
+- Closing idle connections
 
 ### ESGF 1.7.1 - Released July 10th 2014
 
