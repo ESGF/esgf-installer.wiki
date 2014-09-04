@@ -1,4 +1,20 @@
 ### 4 September 2014
+Dean, Zed, Luca, Matthew, Eric, Nicolas, Prashanth
+
+- Releases
+     - 1.7.2 cut in devel September 4th
+     - 1.7.2 to be installed and tested by Luca, Matthew and Nicolas by September 12th
+     - 1.8 Apache in front of tomcat planned for September
+     - 1.9 Integration of new development from esgf_idea team planned for October/November
+     - 2.0 Integration of CoG planned
+
+- Prashanth to add instructions to install from devel on the wiki
+- Prashanth to look at globus installation problem and consider to add it to 1.7.2 master
+- Nicolas to add esgf_test_suite repo to ESGF github project + add esgf_test_suite validation to installation from devel procedure
+- Wiki to be updated with instructions to generate signing requests for production nodes.
+- Matthew to sync PCMDI esgf dist mirror
+
+-Next meeting: 18 September 2014, 0800 hrs PDT
 
 ### 21 August 2014
 Dean, Luca, Allan, Eric, Prashanth, Nicolas, Katharina
