@@ -1,0 +1,155 @@
+### 4 September 2014
+
+### 21 August 2014
+Dean, Luca, Allan, Eric, Prashanth, Nicolas, Katharina
+- Issues
+	- unauthorized credential delivery by MyProxy on various index nodes. 
+	- broken installer due to Tomcat version rolling off the distribution servers
+- Release
+	- 1.7.2 to be cut Friday or early next week. Prashanth to do it.  
+	- 1.8 scheduled for third week of September.    
+	- esg-node scripts to be maintained according to version, on the distribution servers. 
+- Certificate signing
+	- Wiki to be updated with instructions to generate signing requests for production nodes.  
+
+- Post meeting follow-up:  
+	- The unauthorized credential problem was fixed. Details are as follows:  
+		- Problem cause:
+			PAM is provided a username and password, to verify against the values in the database.  When a user registers for an openid on a local node, the password field is filled in with his actual password but is kept empty, if the user has registered on a different IDP. PAM_psql only checks the first row, if there are multiple results. This meant that if in the db, there were entries with a username with a blank password, from a different site BEFORE the entry with the valid password from the local registration, PAM would simply report a successful authentication, and myproxy would return the credentials. Since we have multiple IDPs and many users have the same userids, this has been a problem that's been around for a very long time now.  
+		- Fix:
+			Edit the /etc/pam_pgsql.conf and add the following line:  
+			auth_query=select password from esgf_security.user where username = %u and openid like '%%esg-dn1.nsc.liu.se%%'  
+			(Replace esg-dn1.nsc.liu.se with your myproxy server's name)  
+			This ensures than only the locally registered openid is selected for the password comparison.  
+
+-Next meeting: 4 September 2014, 0800 hrs PDT
+
+### 10 July 2014
+Dean, Luca, Stephen, Georgi, Prashanth, Nicolas
+
+- Release
+     - 1.7.1 has been cut in master. Dist master repo @IPSL, mirror@BADC More details: (https://github.com/ESGF/esgf-installer/wiki/ESGF-Release-Notes)
+     - Nicolas to contact Tony and Matthew to add put rainbow back in the loop
+     - Nicolas to send the mail and procedure to esgf-devel
+     - Prashanth to start cutting 1.7.2
+     - Nicolas to send details to Prashanth about compilation process
+
+- Installation at new sites
+     - PNL node up and running. pNl now need to learn how to publish
+
+- CentOS7 should be supported for 1.8
+
+- BADC need to join the test federation to test new security features. vesgint-data & vesgint-idx.ipsl.jussieu.fr test fed still operational.
+
+### 26 June 2014
+Alan, Dean, Eric, Katharina, Luca, Nicolas, Prashanth
+- IPSL dist-files mirror: Almost ready. SQLAlchemy download location hardcoded in Publisher code and is an obsolete version. Can this be bumped up to the current release and the hardcoding removed from the publisher code?  
+	- Prashanth to write to Carla, Stephen, Rachana and Dean, regarding way forward.
+	- Nicolas to write mail to Alan/Stephen and Prashanth, with mirroring particulars. 
+- Automated test environment: To explore the possibility of using automated test environment to test components on variety of os distributions/versions. 
+- Wget issues: Behavior of wget is observed to vary across distributions.  User environment not apparent from initial problem reports (Linux or Mac? CygWin? What distro of Linux?)
+	- Quickfix: get the wget script to log information which can then be sent to ESGF admins, in case of trouble.
+	- Long term: evaluate and develop replacement for get-cert and the wget script itself.
+- Release of 1.7.1: 
+	- Nicolas reports that main change is to use IPSL repo. Should be ready for release within two weeks.
+	- Luca to tag commits for changed esg-search and publisher resources, to ensure inclusion in 1.7.1.
+- CoG integration:
+	- Dependent on release of 1.8, with apache proxying for tomcat.
+	- CoG integration anticipated timeline: October 2014
+- Truststore pruning and intermediate CA certificates
+	- To reduce bloat of truststore, SimpleCAs of index nodes to get intermediate CA certificates, issued by existing federation CAs, eliminating need to have every SimpleCA cacert in the truststore.
+	- Prashanth to mail with further details and begin migration exercise. 
+- ESGF usage issue with Safari: 
+	- Luca requests user experiences/feedback with latest version of Safari browser while accessing ESGF. He observes failure when the client presents a user certificate which is not part of ESGF federation.
+- Post meeting comments:
+	- Stephen Pascoe:  
+		- wget issues: Part of the security team roadmap is to develop certificateless wget scripts and eventually to use OAuth (via OpenidConnect).  Once the download script doesn't need esoteric certificate features we
+		will have much more freedom to redesign the scripted download use case.  A couple of projects in Europe see this as a priority so we will be focussing on it.
+		- More generally on security:  We are developing upgrades to the security components which include OpenID IdentifierSelect and an HTTPS CA service (the latter would mean we don't call have to call myproxy).  We hope to
+		have components ready to try out in test nodes in August and would like to get it live, at least in some nodes, by the end of September.  This would be in addition to MyProxy so we don't break existing workflows.
+	
+- Next meeting: 0800 PDT, 10 July 2014
+
+### 5 June 2014
+Stephen, Luca, Matthew, Eric, Prashanth, Nicolas
+
+- New Online storage system for artifacts and dist files in ESGF 1.7.1 (End of June):
+  - It has been decided by the participants to install a new ESGF distrib  master repo hosting binaries as static files and as an RPM repo at IPSL. Have to send mail to the list for final GO.
+  - IPSL is already an official mirror of most linux distribs
+  - Repo will be started from what exist on rainbow
+  - Repo will be cleaned using the list provided by Alan at last sprint in Hamburg
+  - Mirrors at other sites will be set up in the future
+  - STFC commits to be a mirror and will be working within the IWT to enable installation from closest mirror.
+  - Rsync tools will be provided for mirroring
+  - ESGF Installer will the be adapted to get binaries from the closest mirror
+
+- Release Management Process has been clarified: Developers push and tag stable and releasable code into devel (https://github.com/ESGF/esgf-installer/wiki/ESGF-Release-Management-&-Installation-Process) 
+
+- Prashanth will work on setting up tomcat behind apache
+  -  1.8 to have Apache proxying connections to Tomcat. This is to allow for non java server side code as well as to enable transitioning to CoG
+  - Prashanth to seek help from Luca's colleague in this regard
+
+- LIU has a tool with fine-grained detail extraction and reporting capability for data download analysis, which also provides user details, for messaging purposes. This is currently LIU specific and is being made generic. Prashanth to work with Sandro to discuss integration with available GUI tools
+
+- RPMization
+  - Git will be the first component installed with a RPM in ESGF 1.8 (Nicolas) (https://github.com/ESGF/esgf-installer/issues/39)
+  - Globus Installation will be done with a RPM in ESGF 1.9 (Eric)
+
+- AccessLoggingFilter Issue
+  - Downloads count are not always quite accurate - False Negatives; Some downloads are marked as failed because the file size is not equal to the transfer size
+  - Some ESGF users perform partial downloads by specifying 'Range' in the header. This leads to HTTP response code 206 (success) but is marked failed by the AccessLoggingFilter because the file size is greater than the transfer size of this piece of file!
+  - A better way for the AccessLoggingFilter to set success or failure would be to use the HTTP reponse code 
+  - Volunteers are welcome to try to fix this issue (https://github.com/ESGF/esgf-node-manager/issues/7)
+
+### 15 May 2014
+
+- New Online storage system for artifacts and dist files:
+  - Need to check if repos bigger than 1GB can be handled by github (Nicolas)
+
+- RPMization
+  - Git will be the first component installed with a RPM in ESGF 1.8 (Nicolas) (Issue #39)
+  - Globus Installation will be done with a RPM in ESGF 1.9 (Eric)
+
+### 7 May 2014
+
+- Announcement of 1.7: Nicolas to send out email to devel list
+
+- Globus RPMS: EPEL has globus RPMS which may contain divergent commits. Eric to communicate with the EPEL maintainer to decide course of action.
+There also exists ESGF-specific globus code to be RPMed.  Since we intend to heavily RPMize the ESGF setup, we need to decide on how/where to host an ESGF specific RPM repository. Stephen's inputs sought.
+
+- To enable transition to CoG and allow for other non-java server side code, it's been decided to create a new 'feature branch' for ESGF components and have tomcat behind httpd/apache. Prashanth to work on this with inputs from Luca.
+
+- Test installations: On setting up a test machine, it is advised to peer it with itself, to have a self-contained setup which does not interfere with production environment. If testing federation features is desired, peering may be done with the test federation setup at IPSL.
+
+- All developers encouraged to visit github tickets and tackle what they can.
+
+- Prashanth to handle cutting of release 1.8. Will coordinate with Nicolas for binary-building particulars.
+
+- Next meeting will be in a week, on Tuesday 13 May 2014 9 AM PDT, instead of after two weeks, as yesterday was a rescheduled meeting. 
+
+### 17 April 2014
+
+- ESGF1.7.0
+    - UV-CDAT build failure fixed by Charles
+    - Matthew and Jeff will test 1.7.0 installation at PCMDI
+    - wget and curl calls  should use http and not https. Charles could not install from PCMDI.
+    - Final version of 1.7.0 will be cut in master next week
+    - Release Note and detailed installation procedure has to be written and given to admins
+    - Post installation manual test procedure has to be translated from the IPSL wiki into english on github ESGF-installer wiki
+    - Production nodes running ESGF 1.3 or 1.4 will try to upgrade, but they should be warned it might fail. (if yes -> again from scratch)
+- ESGF1.7.1
+    - Need to chose online storage system for dist files
+    - Need to chose how many past versions of ESGF the installer can handle
+    - Need to chose a release frequency: time based instead of feature based (proposed: every 3months is the minimum)
+- ESGF 1.8.0
+    - Upgrade slave solr to port 80
+    - Need to add node OS version to node ESGF version. (Need to fix the node manager and then ask Sandro)
+    - Globus RPM?
+    - UV-CDAT RPM?
+- ESGF TEST SUITE
+    - Should implement a port testing function
+    - Should implement federated search test, and server side tests (are files well deployed, publication test, ...)
+    - Has to be moved to ESGF repo, has to use ticket system
+- ESGF IWT
+    - Will work with github Milestones (1.7.1 and 1.8.0 have been created)
+    - Tickets will be assigned to milestones and people
