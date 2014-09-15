@@ -22,7 +22,7 @@ Barring gcc-gfortran, most of the other packages ought to be already installed, 
 **Download and Execute the Bootstrap Script**
 
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/esg-bootstrap --no-check-certificate
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/1.7/esg-bootstrap --no-check-certificate
     chmod 555 esg-bootstrap
     esg-bootstrap
 
