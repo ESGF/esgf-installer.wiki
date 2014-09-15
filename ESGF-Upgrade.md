@@ -2,7 +2,7 @@
 
 **Warning**
 
-This procedure has been validated to upgrade nodes running ESGF 1.4 or higher. Nodes running ESGF 1.3 or lower should be aware the upgrade might fail. It is recommended for this kind of nodes to backup before upgrade and be prepared to roll back. The ESGF 1.7.1 installation from scratch is validated and would be the solution in this case.
+This procedure has been validated to upgrade nodes running ESGF 1.4 or higher. Nodes running ESGF 1.3 or lower should be aware the upgrade might fail. It is recommended for this kind of nodes to backup before upgrade and be prepared to roll back. The ESGF 1.7.2 installation from scratch is validated and would be the solution in this case.
 
 **Unix User**
 
@@ -10,9 +10,9 @@ You must be root or effectively root to run this program, prefixing the command 
 
 **Prerequisites**
 
-Install gcc-gfortran
+Barring gcc-gfortran, most of the other packages ought to be already installed, but it doesn't hurt to make sure!
 
-     yum install gcc-gfortran
+     yum install autoconf automake bison file flex gcc gcc-c++ gettext-devel libtool uuid-devel libuuid-devel libxml2 libxml2-devel libxslt libxslt-devel lsof make openssl-devel pam-devel pax readline-devel tk-devel wget zlib-devel perl-Archive-Tar perl-XML-Parser libX11-devel libtool-ltdl-devel e2fsprogs-devel.x86_64 gcc-gfortran libicu-devel.x86_64 libgtextutils-devel.x86_64 '*ExtUtils*
 
 **Stop the Node**
 
@@ -29,7 +29,7 @@ Install gcc-gfortran
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v1.7.1-phoenix-release-master
+    Version: v1.7.2-phoenix-release-master
     Release: phoenix
     Earth Systems Grid Federation (http://esgf.org)
     ESGF Node Installation Script
