@@ -14,7 +14,7 @@ Dean, Alan, Stephen, Luca, Nicolas, Prashanth, Kleanthis
 - Prashanth release manager for 1.8
 - See if existing idp whitelist can be used for new idp version from ceda
 - Nicolas to modify LAS installation. Check with Roland.
-- Nicolas to integrate rpm based installation for git and curl
+- Nicolas to integrate rpm based installation for git
 - Nicolas and Alan to study Globus RPMs 
 
 -Next meeting: 16 October 2014, 0800 hrs PDT
