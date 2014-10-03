@@ -1,3 +1,24 @@
+### 2 October 2014
+Dean, Alan, Stephen, Luca, Nicolas, Prashanth, Kleanthis
+
+- Releases
+     - 1.7.2 Released and installed in production at several sites
+     - 1.8 Apache in front of tomcat planned by end of October
+     - 1.8 Integration of new development from ceda concerning idp 
+     - 1.8 RPMization of git and curl
+     - 1.8 Pre-compilation of LAS
+     - 2.0 Integration of CoG
+
+- Prashanth to send instructions concerning pam_pgsql.conf issue in 1.7.2
+- Prashanth to update the wiki with instructions to generate signing requests for production nodes
+- Prashanth release manager for 1.8
+- See if idp whitelist can be used for new idp version from ceda
+- Nicolas to modify LAS installation. Check with Roland
+- Nicolas to integrate rpm based installation for git and curl
+- Nicolas and Alan to study Globus RPMs 
+
+-Next meeting: 16 October 2014, 0800 hrs PDT
+
 ### 4 September 2014
 Dean, Zed, Luca, Matthew, Eric, Nicolas, Prashanth
 
