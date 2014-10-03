@@ -12,8 +12,8 @@ Dean, Alan, Stephen, Luca, Nicolas, Prashanth, Kleanthis
 - Prashanth to send instructions concerning pam_pgsql.conf issue in 1.7.2
 - Prashanth to update the wiki with instructions to generate signing requests for production nodes
 - Prashanth release manager for 1.8
-- See if idp whitelist can be used for new idp version from ceda
-- Nicolas to modify LAS installation. Check with Roland
+- See if existing idp whitelist can be used for new idp version from ceda
+- Nicolas to modify LAS installation. Check with Roland.
 - Nicolas to integrate rpm based installation for git and curl
 - Nicolas and Alan to study Globus RPMs 
 
