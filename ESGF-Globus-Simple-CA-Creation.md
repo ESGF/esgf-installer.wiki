@@ -5,7 +5,7 @@
 **Define a unique subject (ex: CN=Globus Simple CA, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid)**
 
      The unique subject name for this CA is:
-     cn=Globus Simple CA, ou=impleCA-esgf-node.ipsl.fr, ou=GlobusTest, o=Grid
+     cn=Globus Simple CA, ou=simpleCA-esgf-node.ipsl.fr, ou=GlobusTest, o=Grid
 
      Do you want to keep this as the CA subject (y/n) [y]:
 
