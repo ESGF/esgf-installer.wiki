@@ -2,7 +2,6 @@
 
      git clone https://github.com/ESGF/esgf-node-manager.git
      cd esgf-node-manager
-     git branch --set-upstream devel origin/devel
      git checkout (devel|master|...)
      ant pull
      ant make_dist
