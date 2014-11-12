@@ -1,4 +1,5 @@
 **Execute**
+
      source /etc/esg.env
      /usr/local/globus/setup/globus/setup-simple-ca
 
