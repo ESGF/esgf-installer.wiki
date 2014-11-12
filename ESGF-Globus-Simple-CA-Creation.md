@@ -1,5 +1,5 @@
 **Execute**
-
+     source /etc/esg.env
      /usr/local/globus/setup/globus/setup-simple-ca
 
 **Define a unique subject (ex: CN=Globus Simple CA, OU=simpleCA-esgf-node.ipsl.fr, OU=GlobusTest, O=Grid)**
