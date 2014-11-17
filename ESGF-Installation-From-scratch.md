@@ -131,3 +131,14 @@ After the installation successfully completes, restart the node to get all the s
     ./esg-node restart
 
 Then try some of the post-installation test to verify everything is working (https://github.com/ESGF/esgf-installer/wiki/ESGF-Post-Installation-Tests)
+
+**Troubleshooting**
+
+If you encounter errors during the installation process, here are some issues to check:
+
+- Are you having connection or firewall problems?
+- Does the error seem to be related to one of the prerequisite packages listed above? Perhaps one of its configuration files got corrupted. Try reinstallng the offending package:
+    yum reinstall [offending package]
+- If all else fails, consider doing a full uninstall (https://github.com/ESGF/esgf-installer/wiki/ESGF-Full-Uninstall), reboot your computer, and reinstall all prerequisites:
+
+    yum reinstall git curl-devel autoconf automake bison file flex gcc gcc-c++ gettext-devel libtool uuid-devel libuuid-devel libxml2 libxml2-devel libxslt libxslt-devel lsof make openssl-devel pam-devel pax readline-devel tk-devel wget zlib-devel perl-Archive-Tar perl-XML-Parser libX11-devel libtool-ltdl-devel e2fsprogs-devel.x86_64 gcc-gfortran libicu-devel.x86_64 libgtextutils-devel.x86_64 *ExtUtils*
