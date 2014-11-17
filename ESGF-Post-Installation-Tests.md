@@ -1,6 +1,7 @@
 ## Post Installation Tests
 
 After installation, make sure to restart the node using:
+
      ./esg-node restart
 
 **1/ Check Web front ends**
