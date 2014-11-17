@@ -33,7 +33,7 @@ Make sure epel repository is enabled and rpmforge is disabled, then run
 
 **Start the installation process**
 
-    script -a -c "esg-node --type [data|compute|idp|index|all] --install" /tmp/esgf_install.log
+    script -a -c "./esg-node --type [data|compute|idp|index|all] --install" /tmp/esgf_install.log
 
 Use script instead of tee to log the installation. tee can cause configuration files corruption. Make sure you specify  the type without square bracket or pipe.
 
@@ -120,3 +120,14 @@ DB publisher connection string
 
 
 Installation process continues...
+
+
+Note that the install process can be restarted in the same way if it gets interrupted (e.g. due to a connection problem):
+
+    script -a -c "./esg-node --type [data|compute|idp|index|all] --install" /tmp/esgf_install.log
+
+After the installation successfully completes, restart the node to get all the services running:
+
+    ./esg-node restart
+
+Then try some of the post-installation test to verify everything is working (https://github.com/ESGF/esgf-installer/wiki/ESGF-Post-Installation-Tests)
