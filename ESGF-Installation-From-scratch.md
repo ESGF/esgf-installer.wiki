@@ -138,6 +138,8 @@ If you encounter errors during the installation process, here are some issues to
 
 Are you having connection or firewall problems?
 
+Did you run into one of the Installer Known Issues (https://github.com/ESGF/esgf-installer/wiki/ESGF-Installer-Known-Issues)?
+
 Does the error seem to be related to one of the prerequisite packages listed above? Perhaps one of its configuration files got corrupted. Try reinstallng the offending package:
 
      yum reinstall [offending package]
