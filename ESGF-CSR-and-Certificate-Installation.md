@@ -1,3 +1,10 @@
+**CSR generation and certificate installation for production nodes**
+
+For production ESGF nodes, follow instructions listed here:
+[ CSR generation and certificate installation for production nodes](https://github.com/ESGF/esgf-installer.wiki/ESGF-CSR-and-Certificate-Installation-for-production-nodes)  
+
+For test federation notes, follow instructions listed further on this page  
+
 **Prerequisites**
 
      mkdir /etc/grid-security/workdir
