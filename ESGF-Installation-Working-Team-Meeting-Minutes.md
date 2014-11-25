@@ -10,6 +10,8 @@ Dean, Luca, Nicolas, Prashanth, Georgi
      - OpenId resolution issues from older data nodes if sslv3 has been disabled because of poodle on IDP peer. Mail sent out to esgf-devel to ask admins to either upgrade java to 1.7 or ESGF to 1.7.2.
      - Upgrading to Openssl v1 is still not finished, pb with myproxy-logon(Nicolas). Dirty fix exist for publisher issue by Katharina.
 
+-Next meeting: 27 November 2014, 0800 hrs PDT
+
 ### 2 October 2014
 Dean, Alan, Stephen, Luca, Nicolas, Prashanth, Kleanthis
 
