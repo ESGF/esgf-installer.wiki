@@ -1,3 +1,15 @@
+### 13 November 2014
+Dean, Luca, Nicolas, Prashanth, Georgi
+
+- Releases
+     - 1.8 should be out in devel by next week (Prashanth)
+     - 1.8 is being cut in a local git repo at NSC (Prashanth)
+     - 1.8 will still include changes that are in github devel branches 
+    
+- Issues
+     - OpenId resolution issues from older data nodes if sslv3 has been disabled because of poodle on IDP peer. Mail sent out to esgf-devel to ask admins to either upgrade java to 1.7 or ESGF to 1.7.2.
+     - Upgrading to Openssl v1 is still not finished, pb with myproxy-logon(Nicolas). Dirty fix exist for publisher issue by Katharina.
+
 ### 2 October 2014
 Dean, Alan, Stephen, Luca, Nicolas, Prashanth, Kleanthis
 
