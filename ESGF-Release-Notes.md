@@ -5,9 +5,7 @@
 - Tomcat Behind Apache to enable transition to Cog
 - Installation of git using a RPM
 
-### ESGF 1.7.2 (master) Released - September 15 2014
-
-### ESGF 1.7.2 (devel) Released - September 03 2014
+### ESGF 1.7.2 - Released - September 15 2014
 
 #### esgf-installer
 - Add targeted search query substitution for pam_pgsql.conf to prevent unauthorized credential retrievals. The regex in esg-globus and the file template (etc_pam_pgsql.conf) on the dist servers were modified.
