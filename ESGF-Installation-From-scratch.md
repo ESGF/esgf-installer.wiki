@@ -13,10 +13,12 @@ You must be root or effectively root to run this program, prefixing the command 
 Make sure epel repository is enabled:
 
 CentOS5
+
     wget http://download.fedoraproject.org/pub/epel/5/x86_64/epel-release-5-4.noarch.rpm
     sudo rpm -Uvh epel-release-5*.rpm
 
 CentOS6
+
     wget http://download.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
     sudo rpm -Uvh epel-release-6*.rpm
 
