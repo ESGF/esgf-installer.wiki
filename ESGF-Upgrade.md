@@ -10,7 +10,19 @@ You must be root or effectively root to run this program, prefixing the command 
 
 **Prerequisites**
 
-Barring gcc-gfortran, most of the other packages ought to be already installed, but it doesn't hurt to make sure!
+Make sure epel repository is already enabled:
+
+CentOS5
+
+    wget http://download.fedoraproject.org/pub/epel/5/x86_64/epel-release-5-4.noarch.rpm
+    sudo rpm -Uvh epel-release-5*.rpm
+
+CentOS6
+
+    wget http://download.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
+    sudo rpm -Uvh epel-release-6*.rpm
+
+then make sure you already have the following packages installed:
 
      yum install git curl-devel autoconf automake bison file flex gcc gcc-c++ gettext-devel libtool uuid-devel libuuid-devel libxml2 libxml2-devel libxslt libxslt-devel lsof make openssl-devel pam-devel pax readline-devel tk-devel wget zlib-devel perl-Archive-Tar perl-XML-Parser libX11-devel libtool-ltdl-devel e2fsprogs-devel.x86_64 gcc-gfortran libicu-devel.x86_64 libgtextutils-devel.x86_64 *ExtUtils*
 
