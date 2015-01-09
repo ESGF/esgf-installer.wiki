@@ -1,3 +1,15 @@
+### 9 January 2015
+Dean, Luca, Nicolas, Prashanth, Eric, Zed, Katharina, Stephan, Roland
+
+- 1.8 - Release is still in progress and should be cut soon (Prashanth)
+- 1.9 - CoG has been installed and tested on a test index node (Nicolas)
+- 1.9 - CoG install is not fully operational and has to be debugged (Luca and Nicolas)
+- 1.9 - Zed wrote a subscript template which implements new standard flags (--oldversion, --newversion, --installpath)
+- 1.9 - Eric to fix a bug in globus and adapt the ESGF scripts
+- 1.9 - Roland sent latest version of las for esgf: v8.3. Nicolas to test it and see if it can be pre-built.
+
+-Next meeting: 22 January 2015, 0800 hrs PDT
+
 ### 13 November 2014
 Dean, Luca, Nicolas, Prashanth, Georgi
 
