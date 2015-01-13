@@ -12,6 +12,16 @@ http://esgf-build.ipsl.upmc.fr/builds
 
 ### Pipelines
 
-#### Dev Pipeline
+esgf-build.ipsl.upmc.fr jenkins server defines 2 pipelines
 
-#### Prod Pipeline
+#### Devel Pipeline
+
+Builds ESGF projects from github devel branches
+
+http://esgf-build.ipsl.upmc.fr/jenkins/view/ESGF_devel/
+
+#### Master Pipeline
+
+Builds ESGF projects from github master branches
+
+http://esgf-build.ipsl.upmc.fr/jenkins/view/ESGF_master/
