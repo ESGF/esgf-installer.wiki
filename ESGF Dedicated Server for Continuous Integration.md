@@ -4,12 +4,6 @@ A jenkins server dedicated to ESGF build is available at
 
 http://esgf-build.ipsl.upmc.fr/jenkins
 
-### Binaries
-
-Built binairies are available at 
-
-http://esgf-build.ipsl.upmc.fr/builds
-
 ### Pipelines
 
 esgf-build.ipsl.upmc.fr jenkins server defines 2 pipelines:
@@ -25,3 +19,9 @@ http://esgf-build.ipsl.upmc.fr/jenkins/view/ESGF_devel/
 Builds ESGF projects from github master branches only on demand.
 
 http://esgf-build.ipsl.upmc.fr/jenkins/view/ESGF_master/
+
+### Built Binaries
+
+Built binairies are then available at 
+
+http://esgf-build.ipsl.upmc.fr/builds
