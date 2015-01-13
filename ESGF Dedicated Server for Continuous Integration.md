@@ -30,6 +30,6 @@ http://esgf-build.ipsl.upmc.fr/builds
 
 Notifications are being sent for every unstable build. Anyone can join the list
 
-#### Contact
+### Contact
 
 Nicolas Carenton
