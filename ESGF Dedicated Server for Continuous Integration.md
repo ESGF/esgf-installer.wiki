@@ -14,13 +14,13 @@ http://esgf-build.ipsl.upmc.fr/builds
 
 esgf-build.ipsl.upmc.fr jenkins server defines 2 pipelines:
 
-#### Devel Pipeline
+##### Devel Pipeline
 
 Builds ESGF projects from github devel branches automatically twice a day as well as every time someone pushes a new commit or tag. 
 
 http://esgf-build.ipsl.upmc.fr/jenkins/view/ESGF_devel/
 
-#### Master Pipeline
+##### Master Pipeline
 
 Builds ESGF projects from github master branches only on demand.
 
