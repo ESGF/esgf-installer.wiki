@@ -1,5 +1,5 @@
 
-## Don't waist time setting up a java build environment
+##### Do not waist time setting up a java build environment. Tag or push your code to github, and then download the freshly built binairy...
 
 ### Jenkins Server
 
