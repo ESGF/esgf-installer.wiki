@@ -25,3 +25,11 @@ http://esgf-build.ipsl.upmc.fr/jenkins/view/ESGF_master/
 Built binairies are then available at 
 
 http://esgf-build.ipsl.upmc.fr/builds
+
+#### Notifications
+
+Notifications are being sent for every unstable build. Anyone can join the list
+
+#### Contact
+
+Nicolas Carenton
