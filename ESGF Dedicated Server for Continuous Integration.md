@@ -28,7 +28,7 @@ http://esgf-build.ipsl.upmc.fr/builds
 
 ### Notifications
 
-Notifications are being sent for every unstable build. Anyone can join the list
+Notifications are being sent for every unstable build. Anyone interested can be added to the list
 
 ### Contact
 
