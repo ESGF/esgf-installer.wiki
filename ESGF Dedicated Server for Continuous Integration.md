@@ -32,4 +32,4 @@ Notifications are being sent for every unstable build. Anyone interested can be 
 
 ### Contact
 
-Nicolas Carenton @IPSL
+https://github.com/ncaripsl
