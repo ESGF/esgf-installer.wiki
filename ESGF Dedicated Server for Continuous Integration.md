@@ -1,5 +1,5 @@
 
-## Don't waist time setting up java build environment!
+## Don't waist time setting up a java build environment!
 
 ### Jenkins Server
 
