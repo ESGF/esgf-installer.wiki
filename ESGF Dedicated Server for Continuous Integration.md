@@ -12,7 +12,7 @@ http://esgf-build.ipsl.upmc.fr/builds
 
 ### Pipelines
 
-esgf-build.ipsl.upmc.fr jenkins server defines 2 pipelines
+esgf-build.ipsl.upmc.fr jenkins server defines 2 pipelines:
 
 #### Devel Pipeline
 
