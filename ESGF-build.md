@@ -1,4 +1,4 @@
-### ESGF components build procedure: (esgf-node-manager as an example)
+### ESGF build manual procedure: (esgf-node-manager as an example)
 
      git clone https://github.com/ESGF/esgf-node-manager.git
      cd esgf-node-manager
@@ -18,7 +18,12 @@ Remember the build order:
  * esgf-dashboard
  * esgf-desktop
 
-#### Packaging script for freshly built binaries
+### ESGF Dedicated Server for Continuous Integration
+
+https://github.com/ESGF/esgf-installer/wiki/ESGF-Dedicated-Server-for-Continuous-Integration
+
+
+### Packaging script for freshly built binaries
 
 The dist-repositories for ESGF contain more than just the wars and jars; they also contain scripts files and configuration files which are not present in the dist directory, and need to be manually copied, checksummed etc. A script is now available to do exactly this, and is available here:  
 <https://github.com/ESGF/esgf-utils/raw/master/misc/packagedists.sh>  
