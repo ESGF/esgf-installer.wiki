@@ -1,3 +1,6 @@
+
+## Don't waist time setting up java build environment!
+
 ### Jenkins Server
 
 A jenkins server dedicated to ESGF build is available at
