@@ -15,7 +15,7 @@
 ## ESGF Development and Release Procedures 
 
  * [ESGF Build](https://github.com/ESGF/esgf-installer/wiki/ESGF-build)
- * [ESGF Dedicated Server for Continuous Integration](https://github.com/ESGF/esgf-installer/wiki/ESGF-Dedicated-Server-for-Continuous-Integration)
+ * [ESGF Build Dedicated Server](https://github.com/ESGF/esgf-installer/wiki/ESGF-Build-Dedicated-Server)
  * [ESGF Artifacts Publication](https://github.com/ESGF/esgf-installer/wiki/ESGF-Artifacts-publication)
  * [ESGF Release Management & Installation Process](https://github.com/ESGF/esgf-installer/wiki/ESGF-Release-Management-&-Installation-Process)
 
