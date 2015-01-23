@@ -2,10 +2,12 @@
 Luca, Nicolas, Katharina, Georgi
 
 - 1.8 - Release is still in progress and should be cut soon (Prashanth)
-- CoG 
-      - It has been decided that CoG integration should be part of 1.8 instead of 1.9
-      - Zed to write a snippet for CoG and other component subscripts (Zed)
-- 1.9 - LAS 8.3 sent by Roland has been tested and fixed. Subscript has to be adapted so it can be executed independently (Nicolas)
+
+- 1.9 
+     - LAS 8.3 sent by Roland has been tested and fixed. Subscript has to be adapted so it can be executed independently (Nicolas)
+     - CoG 
+        - It has been decided that CoG integration should be part of 1.8 instead of 1.9
+        - Zed to write a snippet for CoG and other component subscripts (Zed)
 
 -Next meeting: 5 Ferbuary 2015, 0800 hrs PDT
 
