@@ -1,9 +1,30 @@
-### ESGF 1.8 - Scheduled - Planned September 2014
+### ESGF 1.8 - Scheduled - February 2015
 
-#### esgf-node-manager
+#### esgf-installer
 
-- Tomcat Behind Apache to enable transition to Cog
-- Installation of git using a RPM
+- Installation of git and curl and using a RPM
+- Implementation of new component installation script standard arguments
+- Global variables move from esg-node to esg-init
+- Global functions move from esg-node to esg-functions
+- New LAS installer
+- New CoG installer
+
+#### esgf-getcert
+
+- certificateless autentication and download
+- SSLv3 deactivation
+
+#### esg-security, esg-orp, esgf-idp
+
+- OpenID selector
+
+#### LAS
+
+- LAS 8.3
+
+#### CoG
+
+- CoG implementation running on port 8000
 
 ### ESGF 1.7.2 - Released - September 15 2014
 
