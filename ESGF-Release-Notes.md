@@ -12,11 +12,15 @@
 #### esgf-getcert
 
 - certificateless autentication and download
-- SSLv3 deactivation
+- Host certs with alt names bugfix
 
 #### esg-security, esg-orp, esgf-idp
 
 - OpenID selector
+
+#### esgf-publisher
+
+- publisher 2.12.2
 
 #### LAS
 
