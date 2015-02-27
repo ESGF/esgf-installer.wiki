@@ -20,7 +20,6 @@
 
 #### esgf-publisher
 
-- publisher 2.12.2
 - esgscan_directory reports an error when failure to scan
 - "--nodbwrite" option for esgpublish enables a "dry run" to read file headers
 - Additional utility scripts: metasynchro.py, gen_versions.py, add_checksums_to_map.sh (see README)
