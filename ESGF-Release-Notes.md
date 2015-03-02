@@ -2,7 +2,7 @@
 
 #### esgf-installer
 
-- Installation of git and curl and using a RPM
+- Installation of git and curl using a RPM
 - Implementation of new component installation script standard arguments
 - Global variables move from esg-node to esg-init
 - Global functions move from esg-node to esg-functions
