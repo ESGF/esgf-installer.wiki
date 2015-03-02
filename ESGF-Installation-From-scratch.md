@@ -30,7 +30,7 @@ then run:
 **Download and Execute the Bootstrap Script**
 
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/1.7/esg-bootstrap --no-check-certificate
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/1.8/esg-bootstrap --no-check-certificate
     chmod 555 esg-bootstrap
     ./esg-bootstrap
 
@@ -38,8 +38,8 @@ then run:
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v1.7.2-phoenix-release-master
-    Release: phoenix
+    Version: v1.8.0
+    Release: Griffin
     Earth Systems Grid Federation (http://esgf.org)
     ESGF Node Installation Script
 
