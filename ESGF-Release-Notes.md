@@ -1,4 +1,4 @@
-### ESGF 1.8 - Scheduled - February 2015
+### ESGF 1.8 - Released - February 27 2015
 
 #### esgf-installer
 
