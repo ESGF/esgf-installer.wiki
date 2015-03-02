@@ -2,7 +2,7 @@
 
 **Warning**
 
-This procedure has been validated to upgrade nodes running ESGF 1.4 or higher. Nodes running ESGF 1.3 or lower should be aware the upgrade might fail. It is recommended for this kind of nodes to backup before upgrade and be prepared to roll back. The ESGF 1.7.2 installation from scratch is validated and would be the solution in this case.
+This procedure has been validated to upgrade nodes running ESGF 1.4 or higher. Nodes running ESGF 1.3 or lower should be aware the upgrade might fail. It is recommended for this kind of nodes to backup before upgrade and be prepared to roll back. The ESGF 1.8.0 installation from scratch is validated and would be the solution in this case.
 
 **Unix User**
 
@@ -34,15 +34,15 @@ then make sure you already have the following packages installed:
 **Download and Execute the Bootstrap Script**
 
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/1.7/esg-bootstrap --no-check-certificate
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/1.8/esg-bootstrap --no-check-certificate
     chmod 555 esg-bootstrap
     esg-bootstrap
 
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v1.7.2-phoenix-release-master
-    Release: phoenix
+    Version: v1.8.0
+    Release: Griffin
     Earth Systems Grid Federation (http://esgf.org)
     ESGF Node Installation Script
 
