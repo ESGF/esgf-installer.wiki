@@ -1,3 +1,20 @@
+### 05 March 2015
+Dean, Luca, Nicolas, Katharina, Georgi, Matthew, Sasha, Prashanth, Lukasz
+
+- 1.8 - Release has been cut in master (Nicolas)
+- 1.8 - CEDA is preparing a hotfix for the wget template: forcing TLSv1 (Kleanthis)
+- 1.8 - Hotfix will include CDAT repo url fix: https instead of http git clone (Nicolas)
+- 1.8 - Hotfix will include LAS archives download from esgf dist mirrors instead of FTP at NOAA (Nicolas)
+- 1.8 - Issue with CoG login on nodes which have disabled SSLv3 reported by Katharina
+- 1.8 - Issue with latest getcert.jar from Karem. Rollback fixed ht issue. (Lukasz to continue devs on getcert?)
+- 1.8 - Issue with wget compiled against GnuTLS instead of openssl (Prashanth to update the wiki)
+
+- 1.9 - Prashanth to work on Apache in front of tomcat for 1.9
+- 1.9 - Lukasz to work on rpmize auth callout for 1.9
+
+-Next meeting: 19 March 2015, 0800 hrs PDT
+
+
 ### 23 January 2015
 Luca, Nicolas, Katharina, Georgi
 
