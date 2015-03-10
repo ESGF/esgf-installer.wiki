@@ -11,6 +11,7 @@
 - uvcdat alternative url changed from http to https
 - Ferret and LAS archives will be downloaded from ESGF dist mirrors instead of FTP @NOAA
 - Version check in new installation controller
+- keystore.alias can be specified in esgf.properties (Fixes https://github.com/ESGF/esgf-installer/issues/32)
 
 ### ESGF 1.8 - Released - February 27 2015
 
