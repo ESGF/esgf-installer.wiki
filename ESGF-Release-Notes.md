@@ -1,4 +1,4 @@
-### ESGF 1.8.1 - Planned for March 11 2015
+### ESGF 1.8.1 - Released - March 11 2015
 
 #### esg-search (wget script)
 
