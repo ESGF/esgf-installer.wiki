@@ -38,7 +38,7 @@ then run:
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v1.8.0
+    Version: v1.8.1
     Release: Griffin
     Earth Systems Grid Federation (http://esgf.org)
     ESGF Node Installation Script
