@@ -34,7 +34,7 @@ Chose any index node's web-fe of the federation and search for your data node's 
 
 After checking federated search, generate a wget script and try to execute it from your desktop
 
-**4/ Publication test
+**4/ Publication test**
 
 https://github.com/ESGF/esgf-installer/wiki/ESGF-Publication-Test
 
