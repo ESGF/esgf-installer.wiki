@@ -1,3 +1,17 @@
+### 19 March 2015
+Dean, Luca, Nicolas, Katharina, Georgi, Sasha, Prashanth, Lukasz
+
+- 1.8 - Postgresql 8.4.7 used by ESGF is no longer being supported. ESGF stack pgsql has to be upgraded and tested (Nicolas)
+- 1.8 - New OpenSSL patches pointed out (Georgi)
+- 1.9 - Globus RPMs packaged and tested on CentOS6, need to test on CentOS5 (Lukasz)
+- 1.9 - esg-globus subscript need to be modified (Lukasz)
+- 1.9 - Globus RPMs will use openssl from the system. 1.9 would be a good opportunity to upgrade openssl in ESGF
+- 1.9 - Testing Globus Connect CA - Need to update the truststore (Lukasz)
+- 1.9 - Apache in front of ESGF working in test env (Prashanth)
+- 1.9 - Release candidate has to be cut to test @JPL (Prashanth)
+
+-Next meeting: 1 April 2015, 0800 hrs PDT
+
 ### 05 March 2015
 Dean, Luca, Nicolas, Katharina, Georgi, Matthew, Sasha, Prashanth, Lukasz
 
