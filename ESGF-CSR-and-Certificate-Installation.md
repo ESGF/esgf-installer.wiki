@@ -26,7 +26,7 @@ Instructions to generate the CSRs (also present in the scripts themselves)
 
 
 	Tar all the generated .csr files and email them to the CA for signing.   
-	pchengi@nsc.liu.se/ncarenton@ipsl.jussieu (for production nodes)    
+	pchengi@nsc.liu.se (for production nodes)    
 	ncarenton@ipsl.jussiue.fr (for test-federation nodes)  
 
 Instructions for certificate installation  
@@ -39,7 +39,7 @@ Instructions for certificate installation
 		esg-node --install-keypair <certfile> <keyfile>  
 		You'll be prompted for the chain file.   
 		If signed by Prashanth, specify /etc/grid-security/certificates/02e7f0f4.0   
-		If signed by Nicolas, specify /etc/grid-security/certificates/9d0a75f2.0  
+		If signed by Nicolas, specify /etc/grid-security/certificates/6bd246fb.0    
 		Restart esg-node  
 
 	SimpleCA  
