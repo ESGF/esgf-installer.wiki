@@ -25,8 +25,9 @@ Instructions to generate the CSRs (also present in the scripts themselves)
 		./esgf-certreq [fqdn]
 
 
-	For test-federation certificates, tar all the generated .csr files and email them to Nicolas Carenton <ncarenton@ipsl.jussiue.fr>.    
-	For production certificates, tar all the .csr files and email them to Prashanth Dwarakanath <pchengi@nsc.liu.se> or Nicolas Carenton <ncarenton@ipsl.jussiue.fr>	
+	Tar all the generated .csr files and email them to the CA for signing.   
+	pchengi@nsc.liu.se/ncarenton@ipsl.jussieu (for production nodes)    
+	ncarenton@ipsl.jussiue.fr (for test-federation nodes)  
 
 Instructions for certificate installation  
  
