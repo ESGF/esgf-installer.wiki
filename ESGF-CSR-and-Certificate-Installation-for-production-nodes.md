@@ -9,7 +9,8 @@ The md5sums for the above mentioned tarballs are these:
 http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/ESGF-certreq.md5  
 http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/ESGF-careq.md5 
 
-Instructions to generate the CSRs (also present in the scripts themselves) 
+Instructions to generate the CSRs (also present in the scripts themselves)  
+
 	For index nodes 
 		tar -xf ESGF-certreq.tgz  
 		tar -xf ESGF-careq.tgz 
@@ -28,6 +29,7 @@ Instructions to generate the CSRs (also present in the scripts themselves)
 	For production certificates, tar all the .csr files and email them to Prashanth Dwarakanath <pchengi@nsc.liu.se> or Nicolas Carenton <ncarenton@ipsl.jussiue.fr>	
 
 Instructions for certificate installation  
+ 
 	Globus certificates  
 		Simply rename the certificate and key files as hostcert.pem and hostkey.pem and drop them in /etc/grid-security-certificates directory on the ESGF node.  
 		Restart esg-node  
