@@ -8,7 +8,8 @@ Georgi, Katharina, Luca, Lukasz, Prashanth
 - 1.9: Once compatibility with Centos5/RHEL5 is established, cut release in devel, to enable installation testing. 
 - 1.9: CoG to be served by Apache
 - 1.9: Solr will be reverse-proxied by Apache, to be served on both http and 8983 ports, to provide smooth transition to tomcat application.
-- 1.9: Luca to provide Apache configuration for CoG deployment, to be included with esgf-httpd configuration.  
+- 1.9: Luca to provide Apache configuration for CoG deployment, to be included with esgf-httpd configuration. 
+- Lukasz to look into ANL node myproxy certificate issue.  
 - To be discussed in the next meeting
 	- Globus RPM packaging status, and compatibility with Centos5 (Lukasz)
 	- Schedule for release of 1.9 in devel
