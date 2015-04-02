@@ -1,4 +1,18 @@
 Number: (925) 424-8105; Access code: 305757#
+### 02 April 2015
+Georgi, Katharina, Luca, Lukasz, Prashanth
+- Apache-Frontend: Package with test install script has been put up on github. 
+- Apache-Frontend: Tested by Katharina successfully on Centos6/RHEL6. Failure to install dependencies on Centos5/RHEL5. 
+- Apache-Frontend: More testing expected next week by IWT members.
+- 1.9: rpm installation of Apache,mod_wsgi, mod_ssl is to be initiated by esgf-installer, to ensure it uses ESGF python which is needed by CoG.
+- 1.9: Once compatibility with Centos5/RHEL5 is established, cut release in devel, to enable installation testing. 
+- 1.9: CoG to be served by Apache
+- 1.9: Solr will be reverse-proxied by Apache, to be served on both http and 8983 ports, to provide smooth transition to tomcat application.
+- 1.9: Luca to provide Apache configuration for CoG deployment, to be included with esgf-httpd configuration.  
+## To be discussed in the next meeting
+- Globus RPM packaging status, and compatibility with Centos5 (Lukasz)
+- Schedule for release of 1.9 in devel
+## Next meeting: 16 April 2015, 0800 hrs PDT
 ### 19 March 2015
 Dean, Luca, Nicolas, Katharina, Georgi, Sasha, Prashanth, Lukasz
 
