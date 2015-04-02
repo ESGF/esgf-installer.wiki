@@ -3,7 +3,8 @@ Number: (925) 424-8105; Access code: 305757#
 Georgi, Katharina, Luca, Lukasz, Prashanth
 - Apache-Frontend: Package with test install script has been put up on github. 
 - Apache-Frontend: Tested by Katharina successfully on Centos6/RHEL6. Failure to install dependencies on Centos5/RHEL5. 
-- Apache-Frontend: Tested successfully on Centos6 by Prashanth. Also, solr has been reverse-proxied, to be available on both 80 and 8983 ports. Can be tested here: http://esg-test.nsc.liu.se/solr/datasets/select/ and http://esg-test.nsc.liu.se:8983/solr/datasets/select/ 
+- Apache-Frontend: Tested successfully on Centos6 by Prashanth. Also, solr has been reverse-proxied, to be available on both 80 and 8983 ports. Can be tested here: http://esg-test.nsc.liu.se/solr/datasets/select/ and   
+http://esg-test.nsc.liu.se:8983/solr/datasets/select/ 
 - Apache-Frontend: More testing expected next week by IWT members.
 - 1.9: rpm installation of Apache,mod_wsgi, mod_ssl is to be initiated by esgf-installer, to ensure it uses ESGF python which is needed by CoG.
 - 1.9: Once compatibility with Centos5/RHEL5 is established, cut release in devel, to enable installation testing. 
