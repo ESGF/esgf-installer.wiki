@@ -8,23 +8,23 @@ After installation, make sure to restart the node using:
 
 Data Node:
 
-     https://data_node.xxx.xxx/esgf-node-manager
-     https://data_node.xxx.xxx/esg-orp
-     https://data_node.xxx.xxx/esgf-desktop
-     https://data_node.xxx.xxx/esgf-dashboard
-     https://data_node.xxx.xxx/thredds
+     https://[data_node_fqdn]/esgf-node-manager
+     https://[data_node_fqdn]/esg-orp
+     https://[data_node_fqdn]/esgf-desktop
+     https://[data_node_fqdn]/esgf-dashboard
+     https://[data_node_fqdn]/thredds
 
 Index Node:
 
-     https://index_node.xxx.xxx/esgf-web-fe
+     https://[index_node_fqdn]/esgf-web-fe
 
 IDP Node:
 
-     https://idp_node.xxx.xxx/esgf-idp
+     https://[idp_node_fqdn]/esgf-idp
 
 Compute Node:
 
-     https://compute_node.xxx.xxx/las
+     https://[compute_node_fqdn]/las
 
 **2/ Check Federated search service**
 
