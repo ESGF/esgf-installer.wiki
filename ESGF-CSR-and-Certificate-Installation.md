@@ -32,7 +32,7 @@ Instructions to generate the CSRs (also present in the scripts themselves)
 Instructions for certificate installation  
  
 	Globus certificates  
-		Simply rename the certificate and key files as hostcert.pem and hostkey.pem and drop them in /etc/grid-security-certificates directory on the ESGF node.  
+		Simply rename the certificate and key files as hostcert.pem and hostkey.pem and drop them in /etc/grid-security/certificates directory on the ESGF node. 
 		Restart esg-node  
 
 	Tomcat  
