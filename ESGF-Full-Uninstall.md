@@ -59,6 +59,7 @@ Remove the following:
 /usr/local/src/esgf  
 /usr/local/tomcat  
 /usr/local/uvcdat  
+/tmp/esg-saml-test-file.xml  
 
 If you did not set these up, prior to or post-install, you may want to remove the following:  
 /root/.gitconfig  
