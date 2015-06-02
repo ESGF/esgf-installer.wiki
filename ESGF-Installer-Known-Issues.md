@@ -20,3 +20,8 @@ Check that 'keyAlias' variable in /usr/local/tomcat/conf/server.xml is still acc
 Version 1.7.2 of the esg-node install script looks to download tomcat-7.0.55 from http://www.us.apache.org. However, only the latest version is stored there (currently 7.0.56). Need to edit the install script to download from the archive server instead:
 
    sed -i 's/www.us.apache.org/archive.apache.org/' esg-node
+
+---
+
+Also, check out the FAQ:
+https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ
