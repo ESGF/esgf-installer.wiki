@@ -1,4 +1,11 @@
 Number: (925) 424-8105; Access code: 305757#
+### 28 May 2015
+Dean, Katharina, Luca, Lukasz, Nicolas, Prashanth, Georgi, Sasha
+- Globus RPMs: ought to be ready in two weeks -Lukasz
+- Apache-Frontend: Luca to send recipe for CoG; Prashanth to create slimmer esgf-ca-bundle.crt for Luca to test.
+- 1.9 release: dependent on Globus RPMs and availability of slimmer esgf-ca-bundle that works for Luca.
+- Next meeting: 11 Jun 2015
+
 ### 02 April 2015
 Georgi, Katharina, Luca, Lukasz, Prashanth
 - Apache-Frontend: Package with test install script has been put up on github. 
