@@ -7,6 +7,7 @@ Luca, Lukasz, Nicolas, Prashanth, Sasha, Kai
 - UVCDAT and C5: Since UVCDAT is still not compatible with C5/RHEL5, we've decided to roll out release 1.9.0 with the older version of UVCDAT, with a hack to fix the sslv3 issue with the publisher. 
 - 1.9.x schedule: 1.9.0 devel is targeted for release by Wednesday, 17 June. A point release of 1.9.1 is set to closely follow 1.9.0, as soon as a C5 compatible UVCDAT is available. 
 - Standalone publisher: Sasha to explore the feasibility of decoupling the Publisher from UVCDAT, for future releases.
+- IDP Peering problem: Since IDP peering in IDP nodes is completely broken, choice of IDP peer for index nodes will be taken out.
 - Next meeting: 25 June 2015
 
 ### 28 May 2015
