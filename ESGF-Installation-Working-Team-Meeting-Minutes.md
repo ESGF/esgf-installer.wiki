@@ -1,10 +1,20 @@
 Number: (925) 424-8105; Access code: 305757#
+
+### 11 Jun 2015
+Luca, Lukasz, Nicolas, Prashanth, Sasha, Kai
+- Globus RPMS: RPMs for both C5 and C6 now ready. They will be served from the Globus RPM repository. Lukasz to work with Nicolas to modify installer.
+- Apache-Frontend: Lighter version of the esgf-ca-bundle tested by Luca; it works!
+- UVCDAT and C5: Since UVCDAT is still not compatible with C5/RHEL5, we've decided to roll out release 1.9.0 with the older version of UVCDAT, with a hack to fix the sslv3 issue with the publisher. 
+- 1.9.x schedule: 1.9.0 devel is targeted for release by Wednesday, 17 June. A point release of 1.9.1 is set to closely follow 1.9.0, as soon as a C5 compatible UVCDAT is available. 
+- Standalone publisher: Sasha to explore the feasibility of decoupling the Publisher from UVCDAT, for future releases.
+- Next meeting: 25 June 2015
+
 ### 28 May 2015
 Dean, Katharina, Luca, Lukasz, Nicolas, Prashanth, Georgi, Sasha
 - Globus RPMs: ought to be ready in two weeks -Lukasz
 - Apache-Frontend: Luca to send recipe for CoG; Prashanth to create slimmer esgf-ca-bundle.crt for Luca to test.
 - 1.9 release: dependent on Globus RPMs and availability of slimmer esgf-ca-bundle that works for Luca.
-- Next meeting: 11 Jun 2015
+- Next meeting: 11 June 2015
 
 ### 02 April 2015
 Georgi, Katharina, Luca, Lukasz, Prashanth
