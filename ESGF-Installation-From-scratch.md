@@ -45,7 +45,8 @@ then run:
 
 **Start the installation process**
 
-    script -a -c "./esg-node --type [data|compute|idp|index|all] --install" /tmp/esgf_install.log
+    esg-node --set-type [data|compute|idp|index|all]
+    esg-node --install
 
 Use script instead of tee to log the installation. tee can cause configuration files corruption. Make sure you specify  the type without square bracket or pipe.
 
