@@ -38,7 +38,7 @@ Instructions for certificate installation
 	Tomcat  
 		esg-node --install-keypair <certfile> <keyfile>  
 		You'll be prompted for the chain file.   
-		If signed by Prashanth, specify /etc/grid-security/certificates/02e7f0f4.0   
+		If signed by Prashanth, specify /etc/grid-security/certificates/cd6ccc41.0   
 		If signed by Nicolas, specify /etc/grid-security/certificates/6bd246fb.0    
 		Restart esg-node  
 
