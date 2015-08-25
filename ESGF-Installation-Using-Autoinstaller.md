@@ -23,42 +23,42 @@ CentOS6
     sudo rpm -Uvh epel-release-6*.rpm
 
 **Download and Execute the Bootstrap Script**
-To setup a 'devel' install
+To setup a 'devel' install  
     wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/esgf-installer/2.0/esg-bootstrap --no-check-certificate
     chmod 555 esg-bootstrap
     ./esg-bootstrap --devel   
  
-To setup a 'master' install (currently there is no usable 'master' install. Refer to 'devel' install above)
+To setup a 'master' install (currently there is no usable 'master' install. Refer to 'devel' install above)  
     wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.0/esg-bootstrap --no-check-certificate
     chmod 555 esg-bootstrap
     ./esg-bootstrap    
 
 **Start the auto-installer process**  
 You'll require two terminals for this. Either create two terminals or start up a 'screen' session and create two windows.  
-In terminal 1:
-	setup-autoinstall
-	Do you wish to save the answer file from this questionnaire for later use? (n/Y)
-	Your choices will be stored in /opt/esgf/answers
-	Do you wish to load in an answer file from an earlier run? (y/N)
-	Enter fqdn: esg-rc.local
-	Enter admin-password: somegoodpassword
-	Re-enter admin-password: somegoodpassword
-	Enter orgname: nsc
-	Enter shortname: esgrc
-	Enter longname: esgrc1
-	Enter revdomain: local
-	Enter peergroup: esgf-test
-	Enter defaultpeer: esg-rc.local
-	Enter publishendpoint: esg-rc.local
-	Enter admin-email: esg-admin@nsc.liu.se
-	Enter publisher password: somepasswordforpublisheruser
-	Enter globus-username: yourglobusconnectusername
-	Enter globus-password: yourglobusconnectpassword
-	Ready with the answers. You can now run the installer with a </tmp/inputpipe
-	Use CTRL-C at the end of the install, to cleanup.
+In terminal 1:  
+	setup-autoinstall  
+	Do you wish to save the answer file from this questionnaire for later use? (n/Y)  
+	Your choices will be stored in /opt/esgf/answers  
+	Do you wish to load in an answer file from an earlier run? (y/N)  
+	Enter fqdn: esg-rc.local  
+	Enter admin-password: somegoodpassword  
+	Re-enter admin-password: somegoodpassword  
+	Enter orgname: nsc  
+	Enter shortname: esgrc  
+	Enter longname: esgrc1  
+	Enter revdomain: local  
+	Enter peergroup: esgf-test  
+	Enter defaultpeer: esg-rc.local  
+	Enter publishendpoint: esg-rc.local  
+	Enter admin-email: esg-admin@nsc.liu.se  
+	Enter publisher password: somepasswordforpublisheruser  
+	Enter globus-username: yourglobusconnectusername  
+	Enter globus-password: yourglobusconnectpassword  
+	Ready with the answers. You can now run the installer with a </tmp/inputpipe  
+	Use CTRL-C at the end of the install, to cleanup.  
 In terminal 2:
 
-	esg-node --type all --install </tmp/inputpipe 2>&1|tee installation.log
+	esg-node --type all --install </tmp/inputpipe 2>&1|tee installation.log  
 
 At this point, the installer should be able to complete the installation without any further inputs from you. You should not close/kill the process in terminal 1 till the installation completes fully. When completed, simply do a ctrl-c in terminal 1, to clean-up.  
 If you had selected to save the answer file, it'll be saved as /opt/esgf/answers. You can store it some place safe and use it for your next install, or modify it and use it on another machine.
