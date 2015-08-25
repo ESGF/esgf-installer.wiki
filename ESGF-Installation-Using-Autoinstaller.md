@@ -55,7 +55,8 @@ In terminal 1:
     Enter globus-username: yourglobusconnectusername  
     Enter globus-password: yourglobusconnectpassword  
     Ready with the answers. You can now run the installer with a </tmp/inputpipe  
-    Use CTRL-C at the end of the install, to cleanup.  
+    Use CTRL-C at the end of the install, to cleanup. 
+ 
 In terminal 2:
     esg-node --type all --install </tmp/inputpipe 2>&1|tee installation.log  
 
