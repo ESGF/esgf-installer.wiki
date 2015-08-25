@@ -47,8 +47,8 @@ In terminal 1:
 	Enter shortname: shortnodename  
 	Enter longname: longernodename  
 	Enter revdomain: reversed-domain  
-	Enter peergroup: esgf-test (for a production node, this will be esgf-prod) 
-	Enter defaultpeer: yournode's fqdn    (for a production node, this will be pcmdi9.llnl.gov)
+	Enter peergroup: esgf-test (for a production node, this will be esgf-prod)   
+	Enter defaultpeer: yournode's fqdn    (for a production node, this will be pcmdi9.llnl.gov)  
 	Enter publishendpoint: yournode's fqdn    
 	Enter admin-email: admin email for your ESGF node    
 	Enter publisher password: somepasswordforpublisheruser  
