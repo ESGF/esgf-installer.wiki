@@ -1,0 +1,62 @@
+## Installation Procedure
+
+**Platform**
+
+RHEL5; RHEL6; CentOS5; CentOS6
+
+**Unix User**
+
+You must be root or effectively root to run this program, prefixing the command with sudo will not allow the use of needed environment variables! If you must use sudo, do so only to become root, using sudo su -.
+
+**Prerequisites**
+
+Make sure epel repository is enabled:
+
+CentOS5
+
+    wget http://download.fedoraproject.org/pub/epel/5/x86_64/epel-release-5-4.noarch.rpm
+    sudo rpm -Uvh epel-release-5*.rpm
+
+CentOS6
+
+    wget http://download.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
+    sudo rpm -Uvh epel-release-6*.rpm
+
+**Download and Execute the Bootstrap Script**
+
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.0/esg-bootstrap --no-check-certificate
+    chmod 555 esg-bootstrap
+    ./esg-bootstrap --devel    
+    (for installing a master release, leave out the --devel argument to esg-bootstrap)
+
+
+**Start the auto-installer process**
+You'll require two terminals for this. Either create two terminals or start up a 'screen' session and create two windows.  
+In terminal 1:
+
+	Do you wish to save the answer file from this questionnaire for later use? (n/Y)
+	Your choices will be stored in /opt/esgf/answers
+	Do you wish to load in an answer file from an earlier run? (y/N)
+	Enter fqdn: esg-rc.local
+	Enter admin-password: somegoodpassword
+	Re-enter admin-password: somegoodpassword
+	Enter orgname: nsc
+	Enter shortname: esgrc
+	Enter longname: esgrc1
+	Enter revdomain: local
+	Enter peergroup: esgf-test
+	Enter defaultpeer: esg-rc.local
+	Enter publishendpoint: esg-rc.local
+	Enter admin-email: esg-admin@nsc.liu.se
+	Enter publisher password: somepasswordforpublisheruser
+	Enter globus-username: yourglobusconnectusername
+	Enter globus-password: yourglobusconnectpassword
+	Ready with the answers. You can now run the installer with a </tmp/inputpipe
+	Use CTRL-C at the end of the install, to cleanup.
+In terminal 2:
+
+	esg-node --type all --install </tmp/inputpipe 2>&1|tee installation.log
+
+At this point, the installer should be able to complete the installation without any further inputs from you.  
+You should not close/kill the process in terminal 1 till the installation completes fully. When completed, simply do a ctrl-c in terminal 1, to clean-up.  
+If you had selected to save the answer file, it'll be saved as /opt/esgf/answers. You can store it some place safe and use it for your next install, or modify it and use it on another machine.
