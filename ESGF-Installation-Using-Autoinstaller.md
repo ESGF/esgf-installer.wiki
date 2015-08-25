@@ -37,9 +37,9 @@ To setup a 'master' install (currently there is no usable 'master' install. Refe
 You'll require two terminals for this. Either create two terminals or start up a 'screen' session and create two windows.  
 In terminal 1:  
 	setup-autoinstall  
-	Do you wish to save the answer file from this questionnaire for later use? (n/Y)  
+	Do you wish to save the answer file from this questionnaire for later use? (n/Y) y  
 	Your choices will be stored in /opt/esgf/answers  
-	Do you wish to load in an answer file from an earlier run? (y/N)  
+	Do you wish to load in an answer file from an earlier run? (y/N) n  
 	Enter fqdn: esg-rc.local  
 	Enter admin-password: somegoodpassword  
 	Re-enter admin-password: somegoodpassword  
