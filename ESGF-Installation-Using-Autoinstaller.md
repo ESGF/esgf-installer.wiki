@@ -23,12 +23,14 @@ CentOS6
     sudo rpm -Uvh epel-release-6*.rpm
 
 **Download and Execute the Bootstrap Script**
-To setup a 'devel' install  
+To setup a 'devel' install 
+ 
     wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/esgf-installer/2.0/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
-To setup a 'master' install (currently there is no usable 'master' install. Refer to 'devel' install above)  
+To setup a 'master' install (currently there is no usable 'master' install. Refer to 'devel' install above) 
+ 
     wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.0/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
