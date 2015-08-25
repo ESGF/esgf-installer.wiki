@@ -43,14 +43,14 @@ In terminal 1:
 	Enter fqdn: esg-rc.local  
 	Enter admin-password: somegoodpassword  
 	Re-enter admin-password: somegoodpassword  
-	Enter orgname: nsc  
-	Enter shortname: esgrc  
-	Enter longname: esgrc1  
-	Enter revdomain: local  
-	Enter peergroup: esgf-test  
-	Enter defaultpeer: esg-rc.local  
-	Enter publishendpoint: esg-rc.local  
-	Enter admin-email: esg-admin@nsc.liu.se  
+	Enter orgname: yourorgname  
+	Enter shortname: shortnodename  
+	Enter longname: longernodename  
+	Enter revdomain: reversed-domain  
+	Enter peergroup: esgf-test (for a production node, this will be esgf-prod) 
+	Enter defaultpeer: yournode's fqdn    (for a production node, this will be pcmdi9.llnl.gov)
+	Enter publishendpoint: yournode's fqdn    
+	Enter admin-email: admin email for your ESGF node    
 	Enter publisher password: somepasswordforpublisheruser  
 	Enter globus-username: yourglobusconnectusername  
 	Enter globus-password: yourglobusconnectpassword  
