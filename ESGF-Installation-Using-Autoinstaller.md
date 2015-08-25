@@ -35,7 +35,8 @@ To setup a 'master' install (currently there is no usable 'master' install. Refe
 
 **Start the auto-installer process**  
 You'll require two terminals for this. Either create two terminals or start up a 'screen' session and create two windows.  
-In terminal 1:
+In terminal 1:  
+
     setup-autoinstall  
     Do you wish to save the answer file from this questionnaire for later use? (n/Y) y  
     Your choices will be stored in /opt/esgf/answers  
@@ -57,7 +58,8 @@ In terminal 1:
     Ready with the answers. You can now run the installer with a </tmp/inputpipe  
     Use CTRL-C at the end of the install, to cleanup. 
  
-In terminal 2:
+In terminal 2:  
+
     esg-node --type all --install </tmp/inputpipe 2>&1|tee installation.log  
 
 At this point, the installer should be able to complete the installation without any further inputs from you. You should not close/kill the process in terminal 1 till the installation completes fully. When completed, simply do a ctrl-c in terminal 1, to clean-up.  
