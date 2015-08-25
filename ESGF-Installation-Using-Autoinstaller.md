@@ -2,7 +2,7 @@
 
 **Platform**
 
-RHEL5; RHEL6; CentOS5; CentOS6
+RHEL6,CentOS6
 
 **Unix User**
 
