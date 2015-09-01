@@ -24,7 +24,7 @@ Port | Direction | Type | Application | Description
 443|out|tcp|esg-publisher|Local secure connection to THREDDS server (e.g., to restart the application) and to the idp
 
 ##  Installer
-* The installer further requires outbound ports 20 and 21 to be open so it can download the required libraries.
+* The installer further requires outbound ports 20, 21, 80 and 443 to be open so it can download the required libraries.  Note that 443 traffic that is subject to root CA replacement by firewalls will cause parts of the installer to fail.
 
 ###  Some notes
   *  BDM  (  B  ulk  D  ata  M  over): It is used for moving data from one node to other ( [ Use cases ](https://github.com/ESGF/esgf.github.io/wiki/|display|esgcet|Bulk+Data+Movement) , [ Security Architecture ](http://esg-pcmdi.llnl.gov/internal/security-documents-meetings-action-items/bdm) ) 
