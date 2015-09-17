@@ -1,5 +1,21 @@
 Number: (925) 424-8105; Access code: 305757#
 
+### 17 Sep 2015
+Dean, Luca, Lukasz, Nicolas, Prashanth, Sasha, Katharina, Alan, Sandro
+- RC4.4 out
+  - Tomcat 8/Thredds4.3 OK
+  - myproxy-logon issue. Prashanth to investigate.
+  - Katharina and Sasha to test a data only node installation.
+- RC4.5 to include:
+  - AuthorizationTokenFilter removal (Nicolas)
+  - TDS5 integration (Luca to send installation information to Nicolas)
+  - LAS 8.4 ? (Roland to send installation information to Nicolas and Prashanth)
+  - Dashboard/Desktop (Sandro to send installation information to Prashanth )
+
+RC4.5 to be cut by the end of next week and sent to Goddard
+
+-Next meeting: 24 September 2015, 0800 hrs PDT
+
 ### 11 Jun 2015
 Luca, Lukasz, Nicolas, Prashanth, Sasha, Kai
 - Globus RPMS: RPMs for both C5 and C6 now ready. They will be served from the Globus RPM repository. Lukasz to work with Nicolas to modify installer.
