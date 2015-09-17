@@ -5,6 +5,7 @@ Dean, Luca, Lukasz, Nicolas, Prashanth, Sasha, Katharina, Alan, Sandro
 - RC4.4 out
   - Tomcat 8/Thredds4.3 OK
   - myproxy-logon issue. Prashanth to investigate.
+  - wget downloads have "trust anchors" issue.  Someone to investigate?
   - Katharina and Sasha to test a data only node installation.
 - RC4.5 to include:
   - AuthorizationTokenFilter removal (Nicolas)
