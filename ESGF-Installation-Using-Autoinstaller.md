@@ -1,4 +1,4 @@
-The ESGF Autoinstaller provides a full installation on a clean linux system without the need to answer questions during the course of the installation.   This procedure assumes installation of all four ESGF node subtypes: Data, Index, IDP, Compute.  If you desire to install a subset of the subtypes, e.g. index and IDP or only data, please perform a traditional installation without the aid of the Autoinstaller.
+The ESGF Autoinstaller provides a full installation on a clean linux system without the need to answer questions during the course of the installation.   This procedure assumes either (1) installation of all four ESGF node subtypes: Data, Index, IDP, Compute; or (2)  a Data-only node.  If you desire to install some other combination of the subtypes, e.g. index and IDP, please perform a traditional installation without the aid of the Autoinstaller.
 
 ## Installation Procedure
 
