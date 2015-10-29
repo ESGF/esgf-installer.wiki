@@ -63,3 +63,17 @@ In terminal 2:
 
 At this point, the installer should be able to complete the installation without any further inputs from you. You should not close/kill the process in terminal 1 till the installation completes fully. When completed, simply do a ctrl-c in terminal 1, to clean-up.  
 If you had selected to save the answer file, it'll be saved as /opt/esgf/answers. You can store it some place safe and use it for your next install, or modify it and use it on another machine.
+
+## Post installation 
+
+You'll need to install the self generated certificates.  If you have signed certificates, use those instead.
+
+cp /etc/tmpcerts/*  /etc/esgfcerts
+./esg-node --install-local-certs
+./esg-node --install-keypair /etc/esgfcerts/hostcert.pem /etc/esgfcerts/hostkey.pem
+  --> for the CA chain question, use /etc/esgfcert/cacert.pem
+
+
+
+
+
