@@ -75,7 +75,7 @@ You'll need to install the self generated certificates.  If you have signed cert
     ./esg-node --install-keypair /etc/esgfcerts/hostcert.pem /etc/esgfcerts/hostkey.pem
     ./esg-node start
 
- For the CA chain question, use /etc/esgfcert/cacert.pem
+ For the CA chain question, use /etc/esgfcerts/cacert.pem
 
 
 
