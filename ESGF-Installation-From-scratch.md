@@ -35,7 +35,7 @@ Create an account on https://www.globus.org/
 
 Use script instead of tee to log the installation. tee can cause configuration files corruption. Make sure you specify  the type without square bracket or pipe.
 
-Please select the ESGF distribution mirror for this installation (fastest to slowest): 
+    Please select the ESGF distribution mirror for this installation (fastest to slowest): 
 	-------------------------------------------
 	 [1] http://distrib-coffee.ipsl.jussieu.fr/pub/esgf 
 	 [2] http://dist.ceda.ac.uk/esgf 
