@@ -34,12 +34,15 @@ To setup a 'master' install (currently there is no usable 'master' install. Refe
 
 **Start the auto-installer process**  
 You'll require two terminals for this. Either create two terminals or start up a 'screen' session and create two windows.  
+A setup of type 'all' is shown below. For a 'data' type install, you'll be asked to provide the idp peer's FQDN. Note that this idp peer should already be installed with ESGF and must be having proper certificates (issued by a federation CA, not temporary certificates) in order to work.    
 In terminal 1:  
 
     setup-autoinstall  
     Do you wish to save the answer file from this questionnaire for later use? (n/Y) y  
     Your choices will be stored in /opt/esgf/answers  
-    Do you wish to load in an answer file from an earlier run? (y/N) n  
+    Do you wish to load in an answer file from an earlier run? (y/N) n 
+    setup-autoinstall supports type 'all' and type 'data' installs. Which type do you want to install (all/data)   
+    all 
     Enter fqdn: esg-rc.local  
     Enter admin-password: somegoodpassword  
     Re-enter admin-password: somegoodpassword  
@@ -60,6 +63,7 @@ In terminal 1:
 In terminal 2:  
 
     esg-node --type all --install </tmp/inputpipe 2>&1|tee installation.log  
+    (if you are doing a 'data' type install, you should specify --type data, instead of --type all)   
 
 At this point, the installer should be able to complete the installation without any further inputs from you. You should not close/kill the process in terminal 1 till the installation completes fully. When completed, simply do a ctrl-c in terminal 1, to clean-up.  
 If you had selected to save the answer file, it'll be saved as /opt/esgf/answers. You can store it some place safe and use it for your next install, or modify it and use it on another machine.
