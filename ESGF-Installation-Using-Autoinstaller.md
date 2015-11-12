@@ -26,7 +26,7 @@ To setup a 'devel' install
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
-To setup a 'master' install (currently there is no usable 'master' install. Refer to 'devel' install above) 
+To setup a 'master' install  
  
     wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.0/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
