@@ -12,12 +12,6 @@ You must be root or effectively root to run this program, prefixing the command 
 
 **Prerequisites**
 During the installation process, you'll be asked for a globus username and password. You'll need to sign up for a globusonline account beforehand, and provide the username and password when asked for it. You can sign up for an account at [https://www.globus.org/SignUp](https://www.globus.org/SignUp)    
-Make sure epel repository is enabled:
-
-CentOS6
-
-    wget http://download.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
-    sudo rpm -Uvh epel-release-6*.rpm
 
 **Download and Execute the Bootstrap Script**
 To setup a 'devel' install 
