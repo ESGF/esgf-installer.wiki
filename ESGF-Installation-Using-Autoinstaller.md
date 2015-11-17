@@ -4,7 +4,7 @@ The ESGF Autoinstaller provides a full installation on a clean linux system with
 
 **Platform**
 
-RHEL6,CentOS6
+RHEL6,CentOS6,Scientific Linux 6
 
 **Unix User**
 
