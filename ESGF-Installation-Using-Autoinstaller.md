@@ -16,7 +16,8 @@ During the installation process, you'll be asked for a globus username and passw
 **Download and Execute the Bootstrap Script**
 To setup a 'devel' install 
  
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/esgf-installer/2.0/esg-bootstrap --no-check-certificate  
+    cd /usr/local/bin
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/esgf-installer/2.1/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
