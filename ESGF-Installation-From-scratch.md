@@ -15,7 +15,7 @@ Create an account on https://www.globus.org/
 **Download and Execute the Bootstrap Script**
 
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.1/esg-bootstrap --no-check-certificate
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.0/esg-bootstrap --no-check-certificate
     chmod 555 esg-bootstrap
     ./esg-bootstrap
 
