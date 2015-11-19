@@ -23,7 +23,7 @@ Create an account on https://www.globus.org/
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v2.1
+    Version: v2.0
     Release: Centaur
     Earth Systems Grid Federation (http://esgf.org)
     ESGF Node Installation Script
