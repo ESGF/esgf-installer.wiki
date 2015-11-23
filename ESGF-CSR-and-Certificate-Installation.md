@@ -1,51 +1,26 @@
-If you are running a data/compute node, download this:  
-http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/ESGF-certreq.tgz  
+If you want to install a commercial CA issued certificate:    
+esg-node --install-keypair <certificate file> <key file>
+When prompted for the cachain file, specify the chain file provided by your CA    
+    
+If you wish to generate CSRs for a simpleCA CA certificate and/or web container certificate:    
+esg-node --generate-esgf-csrs    
+    
+If you wish to install ESGF certificates:    
+1. untar the entire contents of the tarball you received from Nicolas/Prashanth into /etc/esgfcerts    
+2. esg-node --install-local-certs    
+3. If you also have locally issued certificates for the webcontainer:    
+esg-node --install-keypair /etc/esgfcerts/hostcert.pem /etc/esgfcerts/hostkey.pem    
+When prompted for the cachain file, specify /etc/esgfcerts/cachain.pem    
+4. If you have certificates for your webcontainer, issued by a commercial CA, ensure you have the following:    
+	a) Certificate and key files.    
+	b) CA chain file.    
+Ensure that your CA chain file is complete with this command:    
+openssl verify -verbose -purpose sslserver -CAfile <cachainfile> <certificate file>    
+You should simply get a one line response that looks like this:    
+<certificate file: OK>
+If you have errors, your chain file is not complete. Contact your certificate provider for assistance, or email esgf_iwt@llnl.gov with 'Help needed with CA chainfile construction'    
+in the subject line, attaching your public certificate (NOT KEY!!!) and the CA's certificate or the chain file that you have.   
 
-If you are running an index node, download these:  
-http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/ESGF-certreq.tgz  
-http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/ESGF-careq.tgz  
+    
+You can get this help text when you execute esg-node --cert-howto     
 
-The md5sums for the above mentioned tarballs are these:  
-http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/ESGF-certreq.md5  
-http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/ESGF-careq.md5 
-
-Instructions to generate the CSRs (also present in the scripts themselves)  
-
-	For index nodes 
-		tar -xf ESGF-certreq.tgz  
-		tar -xf ESGF-careq.tgz 
-		cd esgf-certreq  
-		./esgf-certreq [fqdn]
-		cd ../esgf-careq
-		./esgf-careq [fqdn]
-
-	For data and compute nodes (no index)  
-		tar -xf ESGF-certreq.tgz  
-		cd esgf-certreq  
-		./esgf-certreq [fqdn]
-
-
-	Tar all the generated .csr files and email them to the CA for signing.   
-	pchengi@nsc.liu.se (for production nodes)    
-	ncarenton@ipsl.jussiue.fr (for test-federation nodes)  
-
-Instructions for certificate installation  
- 
-	Globus certificates  
-		Simply rename the certificate and key files as hostcert.pem and hostkey.pem and drop them in /etc/grid-security directory on the ESGF node. 
-		Restart esg-node  
-
-	Tomcat  
-		esg-node --install-keypair <certfile> <keyfile>  
-		You'll be prompted for the chain file.   
-		If signed by Prashanth, specify /etc/grid-security/certificates/cd6ccc41.0   
-		If signed by Nicolas, specify /etc/grid-security/certificates/6bd246fb.0    
-		Restart esg-node  
-
-	SimpleCA  
-		Copy the keyfile as /root/.globus/simpleCA/private/cakey.pem  
-		Copy the signed certificate as /root/.globus/simpleCA/cacert.pem  
-		Copy the globus_simple_ca_xxx_setup-0.tar.gz file, as it is, to /root/.globus/simpleCA directory.  
-		Ensure that the /etc/myproxy-server.conf file has the following line:  
-			certificate_issuer_subca_certfile /root/.globus/simpleCA/cacert.pem  
-		Restart esg-node  
