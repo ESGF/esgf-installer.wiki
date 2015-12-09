@@ -39,8 +39,8 @@ In terminal 1:
     setup-autoinstall supports type 'all' and type 'data' installs. Which type do you want to install (all/data)   
     all 
     Enter fqdn: esg-rc.local  
-    Enter admin-password: somegoodpassword  
-    Re-enter admin-password: somegoodpassword  
+    Enter admin-password: somegoodpassword-6chars-or-longer-but-no-quotes-or-exclamation  
+    Re-enter admin-password: THESAMEgoodpassword  
     Enter orgname: yourorgname  
     Enter shortname: shortnodename  
     Enter longname: longernodename  
