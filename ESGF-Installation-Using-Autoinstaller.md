@@ -70,16 +70,19 @@ If you had selected to save the answer file, it'll be saved as /opt/esgf/answers
 
 ## Post installation 
 
-You'll need to install the self generated certificates.  (If you have signed certificates, use those instead.)
-
+**For self-generated certificates, install them like this (Note: Do not worry about warnings/errors during the node stop):**
 
     ./esg-node stop
-    cp /etc/tempcerts/*  /etc/esgfcerts
-    ./esg-node --install-local-certs
-    ./esg-node --install-keypair /etc/esgfcerts/hostcert.pem /etc/esgfcerts/hostkey.pem
+    ./esg-node --install-keypair /etc/tempcerts/hostcert.pem /etc/tempcerts/hostkey.pem
     ./esg-node start
 
- For the CA chain question, use /etc/esgfcerts/cacert.pem
+**If you have signed certificates, use those instead:**
+
+    ./esg-node stop
+    ./esg-node --install-local-certs
+    ./esg-node --install-keypair /etc/esgfcerts/hostcert.pem /etc/esgfcerts/hostkey.pem
+ For the CA chain question, use /etc/esgfcerts/cachain.pem
+    ./esg-node start
 
 
 
