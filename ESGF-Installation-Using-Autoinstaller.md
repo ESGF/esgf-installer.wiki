@@ -70,7 +70,8 @@ If you had selected to save the answer file, it'll be saved as /opt/esgf/answers
 
 ## Post installation 
 
-**For self-generated certificates, install them like this (Note: Do not worry about warnings/errors during the node stop):**
+**For self-generated certificates, install them like this:**   
+(Note: Do not worry about warnings/errors during the node stop)
 
     ./esg-node stop
     ./esg-node --install-keypair /etc/tempcerts/hostcert.pem /etc/tempcerts/hostkey.pem
@@ -81,7 +82,9 @@ If you had selected to save the answer file, it'll be saved as /opt/esgf/answers
     ./esg-node stop
     ./esg-node --install-local-certs
     ./esg-node --install-keypair /etc/esgfcerts/hostcert.pem /etc/esgfcerts/hostkey.pem
- For the CA chain question, use /etc/esgfcerts/cachain.pem
+
+For the CA chain question, use /etc/esgfcerts/cachain.pem
+
     ./esg-node start
 
 
