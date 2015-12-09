@@ -70,7 +70,7 @@ If you had selected to save the answer file, it'll be saved as /opt/esgf/answers
 
 ## Post installation 
 
-You'll need to install the self generated certificates.  If you have signed certificates, use those instead.
+You'll need to install the self generated certificates.  (If you have signed certificates, use those instead.)
 
 
     ./esg-node stop
