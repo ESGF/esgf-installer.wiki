@@ -50,6 +50,11 @@ In terminal 1:
     Enter publishendpoint: yournode's fqdn    
     Enter admin-email: admin email for your ESGF node    
     Enter publisher password: somepasswordforpublisheruser  
+    Enter a single ip address which would be cleared to access admin restricted pages.
+    You will be prompted if you want to enter more ip-addresses
+    <IP address> 
+    Do you wish to allow further ips? y/n
+    n
     Enter globus-username: yourglobusconnectusername  
     Enter globus-password: yourglobusconnectpassword  
     Ready with the answers. You can now run the installer with a </tmp/inputpipe  
