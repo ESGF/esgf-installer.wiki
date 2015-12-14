@@ -14,9 +14,7 @@ Port | Direction | Type | Application | Description
 443|in|tcp|Tomcat|SSL - Secure Web Server Access.
 5432|in|tcp|Postgres|Postgres Access. *(not external: by default bound ONLY TO LOCAL INTERFACE)*
 2811|in|tcp|GridFTP|user-configured GridFTP Server control channel
-(60000-61000)|in/out|tcp|GridFTP|user-configured GridFTP Server data channel (or as defined in the global variable GLOBUS_TCP_PORT_RANGE)
-2812|in|tcp|GridFTP|BDM-configured GridFTP Server control channel. May run together with the user-configured one though  not  recommended - system resource intensive!
-(60000-61000)|in/out|tcp|GridFTP|BDM-configured GridFTP Server data channel. May run together with the user-configured one though  not  recommended - system resource intensive!
+(50000-51000)|in/out|tcp|GridFTP|user-configured GridFTP Server data channel (or as defined in the global variable GLOBUS_TCP_PORT_RANGE)
 7512|out|tcp|MyProxy|MyProxy client access to the certificate repository
 8984|-|tcp|esgf-search (Tomcat)|local connection to the Solr master instance *(not external!)*
 8983|in/out|tcp|esgf-search (Tomcat)|Connection to remotes Solr slave instance. Used in distributed search (shard).
@@ -25,6 +23,3 @@ Port | Direction | Type | Application | Description
 
 ##  Installer
 * The installer further requires outbound ports 20, 21, 80 and 443 to be open so it can download the required libraries.  Note that 443 traffic that is subject to root CA replacement by firewalls will cause parts of the installer to fail.
-
-###  Some notes
-  *  BDM  (  B  ulk  D  ata  M  over): It is used for moving data from one node to other ( [ Use cases ](https://github.com/ESGF/esgf.github.io/wiki/|display|esgcet|Bulk+Data+Movement) , [ Security Architecture ](http://esg-pcmdi.llnl.gov/internal/security-documents-meetings-action-items/bdm) ) 
