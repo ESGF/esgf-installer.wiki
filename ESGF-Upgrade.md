@@ -34,16 +34,16 @@ then run:
 **Download and Execute the Bootstrap Script**
 
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/1.8/esg-bootstrap --no-check-certificate
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.2/esg-bootstrap --no-check-certificate
     chmod 555 esg-bootstrap
     esg-bootstrap
 
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v1.8.1
-    Release: Griffin
-    Earth Systems Grid Federation (http://esgf.org)
+    Version: v2.2.0-master-release
+    Release: Centaur
+    Earth Systems Grid Federation (http://esgf.llnl.gov)
     ESGF Node Installation Script
 
 **Start the installation process**
@@ -54,10 +54,12 @@ Use script instead of tee to log the installation. tee can cause configuration f
 
 **Primary Configuration**
 
-    Please select the ESGF distribution mirror for this installation (fastest to slowest):
-        -------------------------------------------
-         [1] http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist
-         [2] http://dist.ceda.ac.uk/esgf/dist
-        -------------------------------------------
+   Please select the ESGF distribution mirror for this installation (fastest to slowest): 
+	-------------------------------------------
+	 [1] http://dist.ceda.ac.uk/esgf 
+	 [2] http://esg-dn2.nsc.liu.se/esgf 
+	 [3] http://distrib-coffee.ipsl.jussieu.fr/pub/esgf 
+	 [4] http://aims1.llnl.gov/esgf 
+	-------------------------------------------
 
     Are you ready to begin the installation? [Y/n] Y
