@@ -6,7 +6,7 @@ RHEL6; CentOS6; Scientific Linux 6
 
 **Unix User**
 
-You must be root or effectively root to run this program, prefixing the command with sudo will not allow the use of needed environment variables! If you must use sudo, do so only to become root proper then source your user's .[bash]rc file so that root has its envronment set accordingly!  Or you can more simply become root using sudo's "-s" flag.
+You must be root or effectively root to run this program, prefixing the command with sudo will not allow the use of needed environment variables! If you must use sudo, do so only to become root proper then source your user's .[bash]rc file so that root has its environment set accordingly!  Or you can more simply become root using sudo's "-s" flag.
 
 **Prerequisites**
 
@@ -15,7 +15,7 @@ Create an account on https://www.globus.org/
 **Download and Execute the Bootstrap Script**
 
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.0/esg-bootstrap --no-check-certificate
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.2/esg-bootstrap --no-check-certificate
     chmod 555 esg-bootstrap
     ./esg-bootstrap
 
@@ -23,9 +23,9 @@ Create an account on https://www.globus.org/
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v2.0
+    Version: v2.2.0-master-release
     Release: Centaur
-    Earth Systems Grid Federation (http://esgf.org)
+    Earth Systems Grid Federation (http://esgf.llnl.gov)
     ESGF Node Installation Script
 
 **Start the installation process**
