@@ -54,7 +54,7 @@ Use script instead of tee to log the installation. tee can cause configuration f
 
 **Primary Configuration**
 
-   Please select the ESGF distribution mirror for this installation (fastest to slowest): 
+    Please select the ESGF distribution mirror for this installation (fastest to slowest): 
 	-------------------------------------------
 	 [1] http://dist.ceda.ac.uk/esgf 
 	 [2] http://esg-dn2.nsc.liu.se/esgf 
