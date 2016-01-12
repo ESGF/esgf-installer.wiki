@@ -8,15 +8,12 @@ After installation, make sure to restart the node using:
 
 Data Node:
 
-     https://[data_node_fqdn]/esgf-node-manager
      https://[data_node_fqdn]/esg-orp
-     https://[data_node_fqdn]/esgf-desktop
-     https://[data_node_fqdn]/esgf-dashboard
-     https://[data_node_fqdn]/thredds
+     https://[data_node_fqdn]/thredds/catalog/catalog.html
 
 Index Node:
 
-     https://[index_node_fqdn]/esgf-web-fe
+     https://[index_node_fqdn]
 
 IDP Node:
 
@@ -28,7 +25,7 @@ Compute Node:
 
 **2/ Check Federated search service**
 
-Chose any index node's web-fe of the federation and search for your data node's dataset by using the facet 'Data Node'
+Chose any index node's CoG of the federation and search for your data node's dataset by using the facet 'Data Node'
 
 **3/ Check wget service**
 
