@@ -10,7 +10,7 @@ You must be root or effectively root to run this program, prefixing the command 
 
 **Prerequisites**
 
-Create an account on https://www.globus.org/
+During the installation process, you'll be asked for a globus username and password. You'll need to sign up for a globusonline account beforehand, and provide the username and password when asked for it. You can sign up for an account at [https://www.globus.org/SignUp](https://www.globus.org/SignUp)    
 
 **Download and Execute the Bootstrap Script**
 
