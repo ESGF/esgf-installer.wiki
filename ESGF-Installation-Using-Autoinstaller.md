@@ -79,7 +79,7 @@ If you had selected to save the answer file, it'll be saved as /opt/esgf/answers
     ./esg-node start
 
 
-For the CA chain question, use /etc/tempcerts/cachain.pem
+For the CA chain question, use /etc/tempcerts/cacert.pem
 
 **If you have signed certificates, use those instead:**
 
