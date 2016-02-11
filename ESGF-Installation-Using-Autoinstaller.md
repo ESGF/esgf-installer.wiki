@@ -4,7 +4,7 @@ The ESGF Autoinstaller provides a full installation on a clean linux system with
 
 **Platform**
 
-RHEL6, CentOS6, Scientific Linux 6
+RHEL 6, CentOS 6, Scientific Linux 6
 
 **Unix User**
 
@@ -42,7 +42,7 @@ In terminal 1:
     setup-autoinstall supports type 'all' and type 'data' installs. Which type do you want to install (all/data)   
     all 
     Enter fqdn: esg-rc.local  
-    Enter admin-password: somegoodpassword-6chars-or-longer-but-no-quotes-or-exclamation  
+    Enter admin-password: somegoodpassword-6chars-or-longer-but-no-quotes-dashes-or-exclamation  
     Re-enter admin-password: THESAMEgoodpassword  
     Enter orgname: yourorgname  
     Enter shortname: shortnodename  
