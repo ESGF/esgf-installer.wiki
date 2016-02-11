@@ -76,10 +76,8 @@ If you had selected to save the answer file, it'll be saved as /opt/esgf/answers
 
     ./esg-node stop
     ./esg-node --install-keypair /etc/tempcerts/hostcert.pem /etc/tempcerts/hostkey.pem
+        For the CA chain question, use /etc/tempcerts/cacert.pem
     ./esg-node start
-
-
-For the CA chain question, use /etc/tempcerts/cacert.pem
 
 **If you have signed certificates, use those instead:**
 
