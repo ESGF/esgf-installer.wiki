@@ -4,14 +4,16 @@ The ESGF Autoinstaller provides a full installation on a clean linux system with
 
 **Platform**
 
-RHEL6,CentOS6,Scientific Linux 6
+RHEL6, CentOS6, Scientific Linux 6
 
 **Unix User**
 
 You must be root or effectively root to run this program, prefixing the command with sudo will not allow the use of needed environment variables! If you must use sudo, do so only to become root, using sudo su -.
 
 **Prerequisites**
-During the installation process, you'll be asked for a globus username and password. You'll need to sign up for a globusonline account beforehand, and provide the username and password when asked for it. You can sign up for an account at [https://www.globus.org/SignUp](https://www.globus.org/SignUp)    
+
+* You will need _wget_ and _git_ installed.
+* During the installation process, you'll be asked for a globus username and password. You'll need to sign up for a globusonline account beforehand, and provide the username and password when asked for it. You can sign up for an account at [https://www.globus.org/SignUp](https://www.globus.org/SignUp)    
 
 **Download and Execute the Bootstrap Script**
 
