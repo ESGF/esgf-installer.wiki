@@ -6,6 +6,7 @@ Before running the ESGF Installer script, it is recommended that the following s
 * /esg/solr-index (contains the Solr indexes for the local and remote shards)
 * /etc/grid-security (contains trusted X509 certificates)
 * /esg/content/thredds/catalog.xml (Thredds Master Catalog XML File)
+* /usr/local/cog/cog_config (Local CoG configuration not in the pg database)
 
 Additionally, the content of the Postgres database (containing the user accounts, and the data catalogs) can be backed up with the following command:
 
