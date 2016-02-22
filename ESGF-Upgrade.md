@@ -49,3 +49,8 @@ Use script instead of tee to log the installation. tee can cause configuration f
 	-------------------------------------------
 
     Are you ready to begin the installation? [Y/n] Y
+
+
+**Post-upgrade**
+
+Recommended to run esg-node --install-local-certs if you have your signed certs in place for gridftp/myproxy as the certificates might be replaced by temporary ones, as frequently observed to happen after upgrades.  (TODO when this is fixed in the installer, we can remove this manual step)
