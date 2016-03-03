@@ -59,6 +59,6 @@ It has been observed that on data-only node upgrades that several .xml files in 
 
 For upgrades to 2.2.3, following steps are required.
 
-    esg-node --upgrade-apache-conf
+    esg-node --update-apache-conf
     touch /etc/httpd/conf/esgf-httpd-local.conf /etc/httpd/conf/esgf-httpd-locals.conf
     esg-node restart
