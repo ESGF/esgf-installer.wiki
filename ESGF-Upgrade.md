@@ -53,9 +53,14 @@ Use script instead of tee to log the installation. tee can cause configuration f
 
 **Post-upgrade**
 
-Recommended to run esg-node --install-local-certs if you have your signed certs in place for gridftp/myproxy as the certificates might be replaced by temporary ones, as frequently observed to happen after upgrades.  (TODO when this is fixed in the installer, we can remove this manual step)
+* Recommended to run esg-node --install-local-certs if you have your signed certs in place for gridftp/myproxy as the certificates might be replaced by temporary ones, as frequently observed to happen after upgrades.  (TODO when this is fixed in the installer, we can remove this manual step)
 
-It has been observed that on data-only node upgrades that several .xml files in /esg/config are overwritten.  Suggested to check that these files contain the correct properties vs those in the [https://github.com/ESGF/config] repo.
+* It has been observed that on data-only node upgrades that several .xml files in /esg/config are overwritten.  Suggested to check that these files contain the correct properties vs those in the [https://github.com/ESGF/config] repo.  
+
+* An (additional) localhost shard may have be written to esgf_shards_static.xml.  This will result in 
+
+* the AccessLoggingFilter should be manually disabled until further notice.  edit the web.xml for the thredds web app in tomcat, and change the filter path from /* to /*xyz
+
 
 For upgrades to 2.2.3, following steps are required.
 
