@@ -5,7 +5,7 @@ https://github.com/ESGF/esgf-installer/files/165420/ESGF-2.2.3-ReleaseNoteandMan
 ### ESGF 2.2 - Released - Dec 15 2015
 
 Here are the release notes and manifests, for versions 2.0, 2.1 and 2.2. 
-[https://github.com/ESGF/esgf-installer/files/63424/ESGF-2.2-relnotes.pdf](https://github.com/ESGF/esgf-installer/files/634)  
+[https://github.com/ESGF/esgf-installer/files/63424/ESGF-2.2-relnotes.pdf](https://github.com/ESGF/esgf-installer/files/634/ESGF-2.2-relnotes.pdf)  
 
 ### ESGF 1.8.1 - Released - March 11 2015
 
