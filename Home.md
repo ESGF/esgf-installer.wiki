@@ -3,7 +3,7 @@
   * [ESGF Full Uninstall](https://github.com/ESGF/esgf-installer/wiki/ESGF-Full-Uninstall)
   * [ESGF Pre Installation Backup](https://github.com/ESGF/esgf-installer/wiki/ESGF-Pre-Installation-Backup)
   * [ESGF Installation From Scratch](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installation-From-scratch)
-  * [ESGF Upgrade](https://github.com/ESGF/esgf-installer/wiki/ESGF-Upgrade)
+  * [ESGF Upgrade](https://github.com/ESGF/esgf-installer/wiki/ESGF-Upgrade)  **This page also contains post-installation instructions, so please read.**
   * [ESGF Installation Using Autoinstaller](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installation-Using-Autoinstaller)
   * [ESGF Post Installation Tests](https://github.com/ESGF/esgf-installer/wiki/ESGF-Post-Installation-Tests)
   * [ESGF Installer Known Issues](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installer-Known-Issues)
