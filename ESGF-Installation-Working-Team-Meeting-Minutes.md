@@ -1,4 +1,13 @@
-Number: (925) 424-8105; Access code: 305757#
+### 15 Apr 2016
+Luca, Lukasz, Nicolas, Prashanth, Sasha, Katharina
+- 2.2.4
+  - Will be cut by Prashanth - End of April
+  - Will include new publisher, CoG, AccessLoggingFilter, esgf-security and installer apache conf upgrade
+- Tier 1 nodes status
+  - Every node is up and running except NCI which is still testing publication and configuring search
+- Tier 2 nodes installation
+  - Prashanth to create a wiki or confluence page to lists tier 2 nodes back to operations checklist (Need to move UNICAN node to this new page)
+  - Once ready, Luca to send an email to esgf-devel to ask admins to chose an existing index and idp peer and to install a data/compute only node.
 
 ### 17 Sep 2015
 Dean, Luca, Lukasz, Nicolas, Prashanth, Sasha, Katharina, Alan, Sandro
