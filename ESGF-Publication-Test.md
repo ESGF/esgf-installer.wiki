@@ -36,7 +36,7 @@ chmod -R g+rw /esg/content/thredds/esgcet/
 
      esgpublish --service fileservice --map test_mapfile.txt --project test --thredds
 
-Then check http://my-data-node/thredds/esgcet/catalog.html
+Then check http://my-data-node/thredds/catalog/esgcet/catalog.html
 
 **Publication step 2 - Peer Index Node**
 
