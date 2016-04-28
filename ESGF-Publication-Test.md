@@ -48,7 +48,8 @@ Publish
 
      esgpublish --service fileservice --map test_mapfile.txt --project test --publish
 
-Then check http://my-index-node/esgf-web-fe/
+Then check the cog site - http://my-index-node/ 
+
 
 Unpublish
 
