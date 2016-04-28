@@ -40,7 +40,7 @@ Then check http://my-data-node/thredds/catalog/esgcet/catalog.html
 
 **Publication step 2 - Peer Index Node**
 
-Authenticate with an ESGF user which has publisher permissions (or rootAdmin). See http://my-index-node/esgf-web-fe/adminview logged as rootAdmin for managing roles and permissions.
+Authenticate with an ESGF user which has publisher permissions (or rootAdmin).  See the CoG site administration guide for managing user permissions: https://www.earthsystemcog.org/projects/cog/esgf_cog_data_access_control_setup
 
      myproxy-logon -T -s [idp_node] -p 7512 -l [login] -o ~/.globus/certificate-file -b
 
@@ -49,6 +49,9 @@ Publish
      esgpublish --service fileservice --map test_mapfile.txt --project test --publish
 
 Then check the cog site - http://my-index-node/ 
+If you are testing a site with both index and data for the first time, please refer to the CoG setup guide:
+
+https://www.earthsystemcog.org/projects/cog/esgf_cog_data_search_configuration
 
 
 Unpublish
