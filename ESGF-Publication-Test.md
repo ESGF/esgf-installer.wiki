@@ -2,7 +2,7 @@
 
 Verify you have a test project in /esg/config/esgcet/esg.ini, eg.
 
-   project_options = 
+    project_options = 
         cmip5 | CMIP5 | 1
         ipcc4 | IPCC Fourth Assessment Report | 2
         test | Test Project | 3
