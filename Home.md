@@ -1,3 +1,9 @@
+## New and returning installations
+
+Regardless of whether you have installed and administered an ESGF node previously, please read the following document on ESGF policies, as this should influence what type on installation you should do:
+
+http://esgf.llnl.gov/media/pdf/ESGF-Policies-and-Guidelines-V1.0.pdf
+
 ## ESGF Node Administration Procedures 
 
   * [ESGF Full Uninstall](https://github.com/ESGF/esgf-installer/wiki/ESGF-Full-Uninstall)
@@ -23,4 +29,3 @@
 ## ESGF IWT Meeting Minutes
 
  * [ESGF Installation Working Team Meeting Minutes](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installation-Working-Team-Meeting-Minutes)
-
