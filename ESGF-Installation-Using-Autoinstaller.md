@@ -1,3 +1,9 @@
+## New and returning installations
+
+Regardless of whether you have installed and administered an ESGF node previously, please read the following document on ESGF policies, as this should influence what type on installation you should do:
+
+http://esgf.llnl.gov/media/pdf/ESGF-Policies-and-Guidelines-V1.0.pdf
+
 The ESGF Autoinstaller provides a full installation on a clean linux system without the need to answer questions during the course of the installation.   This procedure assumes either (1) installation of all four ESGF node subtypes: Data, Index, IDP, Compute; or (2)  a Data-only node.  If you desire to install some other combination of the subtypes, e.g. index and IDP, please perform a traditional installation without the aid of the Autoinstaller.
 
 ## Installation Procedure
@@ -91,7 +97,6 @@ If you had selected to save the answer file, it'll be saved as /opt/esgf/answers
 If Prashanth signed your certificate, use /etc/grid-security/certificates/cd6ccc41.0
 
     ./esg-node start
-
 
 
 
