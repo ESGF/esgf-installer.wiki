@@ -59,7 +59,6 @@ Use script instead of tee to log the installation. tee can cause configuration f
 
 * An (additional) localhost shard may have be written to esgf_shards_static.xml.  This will result in datasets listed twice in the facet counts.
 
-* the AccessLoggingFilter should be manually disabled until further notice.  edit the web.xml for the thredds web app in tomcat, and change the filter path from /* to /*xyz
 
 
 For upgrades to 2.2.3, following steps are required.
