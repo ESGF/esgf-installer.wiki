@@ -1,8 +1,8 @@
 ### 09 June 2016
 Luca, Lukasz, Prashanth, Sasha, Alan, Nicolas
-- 2.3.8
+- 2.3.8 (Current master release)
   - Roland and Luca identified the issue with LAS. Rebuild the link to /esg/content/las in /usr/local/tomcat/content/
-- 2.4 
+- 2.4 (Next release)
   - Nicolas to be release manager
   - Release to be cut beginning/mid july
   - Will include CoG, publisher, Globus feature to make registration optional, New TDS library for search, ... and more? 
