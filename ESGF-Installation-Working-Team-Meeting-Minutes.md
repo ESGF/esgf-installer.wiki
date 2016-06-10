@@ -1,3 +1,19 @@
+### 09 June 2016
+Luca, Lukasz, Prashanth, Sasha, Alan, Nicolas
+- 2.3.8
+  - Roland and Luca identified the issue with LAS. Rebuild the link to /esg/content/las in /usr/local/tomcat/content/
+- 2.4 
+  - Nicolas to be release manager
+  - Release to be cut beginning/mid july
+  - Will include CoG, publisher, Globus feature to make registration optional, New TDS library for search, ... and more? 
+- Solr6
+  - Luca mentioned the need to upgrade to Solr6. Solr5 index nodes will not be forward compatible. 
+- Tier 2 Nodes
+  - Prashanth to finalize the tier 2 nodes setup document
+- Test fed
+  - Need to have a worldwide test fed on the internet
+  - IPSL has one. The firewall will be open in a few days
+
 ### 15 Apr 2016
 Luca, Lukasz, Nicolas, Prashanth, Sasha, Katharina
 - 2.2.4
