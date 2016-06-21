@@ -34,7 +34,7 @@ To upgrade a 'master' install
 
 **Start the installation process**
 
-    esg-node --install
+    esg-node --update
 
 Use script instead of tee to log the installation. tee can cause configuration files corruption. Make sure you specify  the type without square bracket or pipe.
 
