@@ -1,5 +1,9 @@
 ### ESGF 2.3.8 - Released - May 25 2016
 
+
+ESGF 2.3.x Release Note and Manifests
+Skip to end of metadata
+Created by pchengi, last modified on Jun 08, 2016 Go to start of metadata
 CoG : 
 Updated to version 3.5.2
 Updated Globus dependencies to Oauth2 client, removed dependency form Globus Nexus
@@ -1026,6 +1030,7 @@ Tomcat webapps libraries (and downloaded dependencies)
 ./esg-search/lib/fetched/xom-1.0.jar
 ./esg-search/lib/fetched/XSGroupRole-1.0.0.jar
 ./esg-search/lib/ivy-2.3.0.jar
+
 
 ### ESGF 2.2.3 - Released - Feb 15 2016
 
