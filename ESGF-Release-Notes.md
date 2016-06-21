@@ -1,6 +1,7 @@
 ### ESGF 2.3.8 - Released - May 25 2016
 
 
+
 ESGF 2.3.x Release Note and Manifests
 Skip to end of metadata
 Created by pchengi, last modified on Jun 08, 2016 Go to start of metadata
@@ -28,6 +29,7 @@ esgunpublish supports --no-thredds-reinit
 Installer: 
 Makes apache configuration version checks mandatory at startup and upgrade. 
 Prerequisites for upgrading older version: ESGF version 2.2.3. Older versions cannot upgrade directly to 2.2.4.
+
 Globus: 
 Build-time dependencies (ivy)
 /cache/edu.ucar/opendap/jars/opendap-2.2.2.jar
