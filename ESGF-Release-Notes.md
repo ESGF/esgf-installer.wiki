@@ -1,5 +1,7 @@
 ### ESGF 2.3.8 - Released - May 25 2016
 
+https://github.com/ESGF/esgf-installer/files/325894/ESGF-2.3.8-ReleaseNoteandManifests.pdf
+
 ### ESGF 2.2.3 - Released - Feb 15 2016
 
 https://github.com/ESGF/esgf-installer/files/165420/ESGF-2.2.3-ReleaseNoteandManifests.pdf
