@@ -31,9 +31,9 @@ Makes apache configuration version checks mandatory at startup and upgrade.
 Prerequisites for upgrading older version: ESGF version 2.2.3. Older versions cannot upgrade directly to 2.2.4.
 
 Globus: 
-Build-time dependencies (ivy)
-/cache/edu.ucar/opendap/jars/opendap-2.2.2.jar
-./cache/avalon-framework/avalon-framework/jars/avalon-framework-4.1.3.jar
+Build-time dependencies (ivy)  
+/cache/edu.ucar/opendap/jars/opendap-2.2.2.jar  
+./cache/avalon-framework/avalon-framework/jars/avalon-framework-4.1.3.jar  
 ./cache/avalon-framework/avalon-framework/jars/avalon-framework-4.1.5.jar
 ./cache/xalan/xalan/jars/xalan-2.7.2.jar
 ./cache/xalan/serializer/jars/serializer-2.9.1.jar
