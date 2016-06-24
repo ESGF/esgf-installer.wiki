@@ -3,7 +3,12 @@ Dean, Lukasz, Prashanth, Sasha, Alan, Nicolas
 - 2.4 (Next release)
   - Nicolas to be release manager
   - Release to be cut beginning/mid july
-  - Will include CoG, publisher, Globus feature to make registration optional, New TDS library for search, ... and more? 
+  - Will include 
+    - CoG
+    - publisher
+    - Globus feature to make registration optional
+    - New TDS library for search
+    - backfill_logs cron job setup in the installer?
 - Tier 1 and 2 nodes
   - NCI node status?
 - Test fed
