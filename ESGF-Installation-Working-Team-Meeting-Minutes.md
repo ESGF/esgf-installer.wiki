@@ -1,3 +1,14 @@
+### 23 June 2016
+Dean, Lukasz, Prashanth, Sasha, Alan, Nicolas
+- 2.4 (Next release)
+  - Nicolas to be release manager
+  - Release to be cut beginning/mid july
+  - Will include CoG, publisher, Globus feature to make registration optional, New TDS library for search, ... and more? 
+- Tier 1 and 2 nodes
+  - NCI node status?
+- Test fed
+  - IPSL test fed is now reachable from the internet. It is always prod like, 2.3.8 right now.
+
 ### 09 June 2016
 Luca, Lukasz, Prashanth, Sasha, Alan, Nicolas
 - 2.3.8 (Current master release)
