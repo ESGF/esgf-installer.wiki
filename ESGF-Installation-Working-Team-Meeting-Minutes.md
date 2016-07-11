@@ -1,3 +1,19 @@
+### 7 July 2016
+Prashanth, Sasha, Katharina, Nicolas
+- 2.4 (Next release)
+  - Proposed date for code freeze: friday july 15
+  - Proposed date for first RC cut in devel: monday july 18
+  - Will include 
+    - CoG
+    - publisher
+    - Globus feature to make registration optional
+    - New TDS library for search
+    - backfill_logs cron job setup in the installer
+- Tier 1 and 2 nodes
+  - NCI node is up but still trying to get the publication process working
+- New node manager
+  - has been tested across PCMDI and IPSL test nodes
+
 ### 23 June 2016
 Dean, Lukasz, Prashanth, Sasha, Alan, Nicolas
 - 2.4 (Next release)
