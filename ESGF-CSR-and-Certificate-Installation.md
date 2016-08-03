@@ -21,6 +21,7 @@ You should simply get a one line response that looks like this:
 If you have errors, your chain file is not complete. Contact your certificate provider for assistance, or email esgf_iwt@llnl.gov with 'Help needed with CA chainfile construction'    
 in the subject line, attaching your public certificate (NOT KEY!!!) and the CA's certificate or the chain file that you have.   
 
-    
 You can get this help text when you execute esg-node --cert-howto     
 
+**Note:** once you have a signed certificate for a node registered under a FQDN, it is valid for that FQDN until the expiry date.  You may reuse the keypair (your private key and signed cert) even if you have to reinstall the node from scratch.  However, you will need to generate a new CSR in advance of the certificates expiration or were to migrate your node installation to a different FQDN.
+ 
