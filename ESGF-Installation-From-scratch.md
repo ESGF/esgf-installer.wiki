@@ -42,7 +42,7 @@ To setup a 'master' install
 
 **Check Installer Script Version**
 
-    esg-node --version
+    ./esg-node --version
     Version: v2.3.8-master-release
     Release: Centaur
     Earth Systems Grid Federation (http://esgf.llnl.gov)
