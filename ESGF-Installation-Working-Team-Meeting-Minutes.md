@@ -1,3 +1,13 @@
+### 29 September 2016
+Luca, Lukasz, Sasha, William, Zed
+- Time to advise sites to put manual updates into production
+- Get information about how to cut releases available; check with IPSL on their progress with Nicolas notes
+- Docker discussion
+  - Luca is working on Docker demo
+  - Question of how OS security updates are applied to Docker containers: do they automatically update or will node admins need to update containers frequently for patches?  Some updates need to be applied in a day's notice
+  - Plan for a discussion at the F2F based on progress by then
+- Zed will re-post his notes on plans for the next-gen installer 
+
 ### 7 July 2016
 Prashanth, Sasha, Katharina, Nicolas
 - 2.4 (Next release)
