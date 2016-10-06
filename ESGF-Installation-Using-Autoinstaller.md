@@ -72,8 +72,8 @@ In terminal 1:
  
 In terminal 2:  
 
-    esg-node --type all --install </tmp/inputpipe 2>&1|tee installation.log  
-    (if you are doing a 'data' type install, you should specify --type data, instead of --type all)   
+    esg-node --type data --install </tmp/inputpipe 2>&1|tee installation.log  
+    (if you are doing a 'full' type install, you should specify --type all, instead of --type data)   
 
 At this point, the installer should be able to complete the installation without any further inputs from you. You should not close/kill the process in terminal 1 till the installation completes fully. When completed, simply do a ctrl-c in terminal 1, to clean-up.  
 If you had selected to save the answer file, it'll be saved as /opt/esgf/answers. You can store it some place safe and use it for your next install, or modify it and use it on another machine.
