@@ -19,7 +19,7 @@ and may have been tampered with.  In this case you want to continue
 anyway.  
   - continue with the installation as instructed
   
-This is a list of know issues that might be encountered after an ESGF 2.X installation or upgrade:
+## This is a list of know issues that might be encountered after an ESGF 2.X installation or upgrade:
 
 - For compute nodes: Issue with LAS in 2.3.8. LAS is broken after installation due to tomcat upgrade. The fix is the following:
 
@@ -27,6 +27,11 @@ This is a list of know issues that might be encountered after an ESGF 2.X instal
 ` rm -Rf /usr/local/tomcat/content/las`  
  `ln -s /esg/content/las /usr/local/tomcat/content/las`  
  `esg-node restart`  
+
+- On freshly installed datanodes, your esg.ini file may contain globus:#DEFAULTENDPONTNAME#
+   - #DEFAULTENDPONTNAME# needs to be replaced with the UUID for your endpoint (assigned automatically to the gridftp server instance)
+   - You can log into globus.org and find the endpoint associated with your node's FQDN.  The UUID should be listed in a the endpoints properties page
+   - or you can remove the entry from esg.ini altogether (not recommended) but globus urls can be added to existing publications later (once an endpoint has been established)
 
 ---
 
