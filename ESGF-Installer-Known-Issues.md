@@ -31,7 +31,7 @@ anyway.
 - On freshly installed datanodes, your esg.ini file may contain globus:#DEFAULTENDPONTNAME#
    - #DEFAULTENDPONTNAME# needs to be replaced with the UUID for your endpoint (assigned automatically to the gridftp server instance)
    - You can log into globus.org and find the endpoint associated with your node's FQDN.  The UUID should be listed in a the endpoints properties page
-   - or you can remove the entry from esg.ini altogether (not recommended) but globus urls can be added to existing publications later (once an endpoint has been established)
+   - or you can remove the entry from esg.ini altogether **(not recommended)** but globus urls can be added to existing publications later (once an endpoint has been established)
 
 ---
 
