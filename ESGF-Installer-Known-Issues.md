@@ -7,7 +7,7 @@
   - ./esg-node stop  - stop all services
   - yum remove myproxy   -  ensure it is not installed as this package
 contributes to the conflict
-  - source esg-purge.sg & esg-purge all - remove installed components
+  - source esg-purge.sh & esg-purge all - remove installed components
 
 * Once done (or if you are starting from scratch) do the following (note that auto-installation will not work in this case) using the installation instructions [ESGF Installation From Scratch](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installation-From-scratch):
   - download and run esg-bootstrap as indicated
