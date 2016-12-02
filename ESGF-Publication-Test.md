@@ -36,6 +36,14 @@ chmod -R g+rw /esg/content/thredds/esgcet/
      su esg-user
      source /etc/esg.env
      export ESGINI=/esg/config/esgcet/esg.ini
+
+If you have a newer (>=3) of the publisher, use esgprep.  Automatically names your mapfile (
+
+     esgprep mapfile --dataset ipsl.fr.test.mytest --project test /esg/data/test
+     mv ipsl.fr.test.mytest.map test_mapfile.txt
+
+Older versions:
+
      esgscan_directory --dataset ipsl.fr.test.mytest --project test /esg/data/test > test_mapfile.txt 
 
 **Publication step 1 - Data Node Local Thredds Server**
