@@ -12,6 +12,7 @@ And the default dataroot is set up:
      thredds_dataset_roots =
          esg_dataroot |  /esg/data
      
+****Make sure that in esg.ini you either comment/remove the Globus service line or replace the #DEFAULTENDPOINT# with your actual endpoint uuid.  If you don't know yet, then best to comment/remove the line.****
 
 Download test dataset
 
