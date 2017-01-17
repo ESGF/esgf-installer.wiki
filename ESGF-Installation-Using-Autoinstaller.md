@@ -72,7 +72,7 @@ In terminal 1:
  
 In terminal 2:  
 
-    esg-node --type data --install </tmp/inputpipe 2>&1|tee installation.log  
+    esg-node --type all --install </tmp/inputpipe 2>&1|tee installation.log  
     (if you are doing a 'full' type install, you should specify --type all, instead of --type data)   
 
 At this point, the installer should be able to complete the installation without any further inputs from you. You should not close/kill the process in terminal 1 till the installation completes fully. When completed, simply do a ctrl-c in terminal 1, to clean-up.  
