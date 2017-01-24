@@ -1,5 +1,9 @@
 ## Upgrade Procedure
 
+Instructions specific to upgrading to version 2.4.24 Master release is available here:
+https://github.com/ESGF/esgf-installer/files/726362/ESGF-Upgrading-to-2.4.24-master.pdf
+Please read that carefully and also refer to instructions here.
+
 **Unix User**
 
 You must be root or effectively root to run this program, prefixing the command with sudo will not allow the use of needed environment variables! If you must use sudo, do so only to become root proper then source your user's .[bash]rc file so that root has it's envronment set accordingly!  Or you can more simply become root using sudo's "-s" flag.
