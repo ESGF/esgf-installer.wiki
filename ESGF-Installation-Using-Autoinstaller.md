@@ -26,7 +26,7 @@ You must be root or effectively root to run this program, prefixing the command 
 To setup a 'devel' install 
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/esgf-installer/2.3/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/esgf-installer/2.4/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
@@ -72,10 +72,10 @@ In terminal 1:
  
 In terminal 2:  
 
-    esg-node --type all --install </tmp/inputpipe 2>&1|tee installation.log  
+    script -c 'esg-node --type all --install </tmp/inputpipe' installation.log  
     (if you are doing a 'full' type install, you should specify --type all, instead of --type data)   
 
-At this point, the installer should be able to complete the installation without any further inputs from you. You should not close/kill the process in terminal 1 till the installation completes fully. When completed, simply do a ctrl-c in terminal 1, to clean-up.  
+At this point, the installer should be able to complete the installation without any further inputs from you. You should not close/kill the process in terminal 1 till the installation completes fully. When completed, it will auto-terminate.  
 If you had selected to save the answer file, it'll be saved as /opt/esgf/answers. You can store it some place safe and use it for your next install, or modify it and use it on another machine.
 
 ## Post installation 
