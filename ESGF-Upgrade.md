@@ -1,7 +1,7 @@
 ## Upgrade Procedure
 
 Instructions specific to upgrading to version 2.4.24 Master release is available here:
-https://github.com/ESGF/esgf-installer/files/726362/ESGF-Upgrading-to-2.4.24-master.pdf  
+https://github.com/ESGF/esgf-installer/files/730182/ESGF-upgrading-to-2.4-stable.pdf
 Please read that carefully and also refer to instructions here.
 
 **Unix User**
