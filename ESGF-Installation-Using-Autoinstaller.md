@@ -51,12 +51,12 @@ In terminal 1:
     Enter fqdn: esg-rc.local  
     Enter admin-password: somegoodpassword-6chars-or-longer-and-alphanumeric-only  
     Re-enter admin-password: THESAMEgoodpassword  
-    Enter orgname: yourorgname  
-    Enter shortname: shortnodename  
-    Enter longname: longernodename  
+    Enter orgname: your organization's initials  
+    Enter shortname: short identifier for your node  
+    Enter longname: longer identifier for your node 
     Enter revdomain: reversed-domain  
     Enter peergroup: esgf-test (for a production node, this will be esgf-prod)   
-    Enter defaultpeer: yournode's fqdn    (for a production node, this will be pcmdi9.llnl.gov)  
+    Enter defaultpeer: yournode's fqdn    (for a production node, this will be the node you peer with)  
     Enter publishendpoint: yournode's fqdn    
     Enter admin-email: admin email for your ESGF node    
     Enter publisher password: somepasswordforpublisheruser  
