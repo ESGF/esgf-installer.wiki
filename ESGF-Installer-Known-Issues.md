@@ -21,6 +21,8 @@
    - You can log into globus.org and find the endpoint associated with your node's FQDN.  The UUID should be listed in a the endpoints properties page
    - or you can remove the entry from esg.ini altogether **(not recommended)** but globus urls can be added to existing publications later (once an endpoint has been established)
 
+- Publishing: upgrading to TLS v1.2.  If your site requires TLS v1.2 to be configured in apache, then you also will need to modify the publisher.  With sudo privs, edit /usr/local/uvcdat/2.2.0/lib/python2.7/site-packages/esgcet-3.0.1-py2.7.egg/esgcet/publish/thredds.py.  Change ssl.PROTOCOL_TLSv1 to ssl.PROTOCOL_TLSv1_2.  For older versions of the publisher, find the latest esgcet-2.X.X instead of 3.0.1.
+
 ---
 
 Also, check out the FAQ:
