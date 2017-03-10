@@ -1,4 +1,4 @@
-### ESGF 2.4.24 - Released - Jan 20 2016
+### ESGF 2.4.24 - Released - Jan 20 2017
 
 https://github.com/ESGF/esgf-installer/files/726330/ESGF-ESGF2.4.24MasterReleaseNoteandManifests-240117-0220.pdf
 
