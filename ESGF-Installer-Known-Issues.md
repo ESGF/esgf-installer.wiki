@@ -3,7 +3,7 @@
   
 ## This is a list of know issues that might be encountered after an ESGF 2.X installation or upgrade:
 
-- v2.4.X  ez_setup deprecated.  pip won't install as a prerequisite for the esgpublisher installation.  We will work on a fix for this.  Also apache_frontend is impacted but a correction may already be in place.
+- v2.4.24  ez_setup deprecated.  pip won't install as a prerequisite for the esgpublisher installation.  We will work on a fix for this.  Also apache_frontend is impacted but a correction may already be in place.
 
 - v2.3.8 - CoG doesn't load (500 error, sanitizer error reported in httpd error_log)
 
