@@ -1,4 +1,4 @@
-**Prerequisites**
+## **Prerequisites**
 
 Verify you have a test project in /esg/config/esgcet/esg.ini, eg.
 
