@@ -44,6 +44,10 @@ After checking federated search, generate a wget script and try to execute it fr
 
 https://github.com/ESGF/esgf-installer/wiki/ESGF-Publication-Test
 
-**5/ Eventually run the esgf-test-suite**
+**5/ Node manager test**
+
+./esg-node status  # verify service is running, if not check logs in /esg/log, more detailed check for registration.xml coming soon
+
+**6/ Eventually run the esgf-test-suite**
 
 https://github.com/ESGF/esgf-test-suite
