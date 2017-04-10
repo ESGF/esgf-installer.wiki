@@ -20,11 +20,10 @@ and you have /esg/config/esgcet/esg.test.ini (if not you can fetch from github E
 ## NEW to ESGF 2.5.1 ##
 
 ### Automated publication test only requires two steps 
-          (run as root for basic publishing test):
+(run as root for basic publishing test):
 
-   (1)  source /usr/local/conda/bin/activate esgf-pub
-
-   (2)  esgtest_publish #  additonal instructions may follow
+    source /usr/local/conda/bin/activate esgf-pub
+    esgtest_publish #  additonal instructions may follow
 
 
 ## Detailed manual publication test
