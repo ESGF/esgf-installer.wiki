@@ -1,10 +1,19 @@
 ## Post Installation Tests
 
-After installation, make sure to restart the node using:
+After installation, install your keypair.  If you don't have a web-cert already from a third-party or signed by an ESGF CA, do the following:
+
+./esg-node --install-keypair /etc/tempcerts/hostcert.pem /etc/tempcerts/hostkey.pem
+/etc/tempcerts/cacert.pem is your chain 
+
+Make sure to restart the node using:
 
      ./esg-node restart
 
 **1/ Check Web front ends**
+
+All Nodes (new to 2.5.1 devel):
+
+     https://[data_node_fqdn]/esgf-nm
 
 Data Node:
 
