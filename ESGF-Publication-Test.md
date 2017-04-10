@@ -23,6 +23,7 @@ and you have /esg/config/esgcet/esg.test.ini (if not you can fetch from github E
           (run as root for basic publishing test):
 
    (1)  source /usr/local/conda/bin/activate esgf-pub
+
    (2)  esgtest_publish #  additonal instructions may follow
 
 
