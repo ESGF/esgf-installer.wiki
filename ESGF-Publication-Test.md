@@ -7,12 +7,26 @@ Verify you have a test project in /esg/config/esgcet/esg.ini, eg.
         ipcc4 | IPCC Fourth Assessment Report | 2
         test | Test Project | 3
 
-And the default dataroot is set up:
+the default dataroot is set up:
 
      thredds_dataset_roots =
          esg_dataroot |  /esg/data
+
+and you have /esg/config/esgcet/esg.test.ini (if not you can fetch from github ESGF/config repo).
      
 ****Make sure that in esg.ini you either comment/remove the Globus service line or replace the #DEFAULTENDPOINT# with your actual endpoint uuid.  If you don't know yet, then best to comment/remove the line.****
+
+
+## NEW to ESGF 2.5.1 ##
+
+### Automated publication test only requires two steps 
+          (run as root for basic publishing test):
+
+   (1)  source /usr/local/conda/bin/activate esgf-pub
+   (2)  esgtest_publish #  additonal instructions may follow
+
+
+## Detailed manual publication test
 
 Download test dataset
 
