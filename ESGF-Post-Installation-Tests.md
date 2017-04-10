@@ -42,6 +42,8 @@ After checking federated search, generate a wget script and try to execute it fr
 
 **4/ Publication test**
 
+_****2.5.1 - automated publish test available and recommended to try.****_
+
 https://github.com/ESGF/esgf-installer/wiki/ESGF-Publication-Test
 
 **5/ Node manager test**
