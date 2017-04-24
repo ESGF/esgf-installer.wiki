@@ -30,13 +30,13 @@ One way to clear previous installations is via the [esg-purge.sh](https://github
 To setup a 'devel' install 
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/esgf-installer/2.3/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/esgf-installer/2.4/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
 To setup a 'master' install  
  
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.3/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.4/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
 
