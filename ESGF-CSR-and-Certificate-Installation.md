@@ -6,7 +6,7 @@ If you wish to generate CSRs for a simpleCA CA certificate and/or web container 
 esg-node --generate-esgf-csrs    
     
 If you wish to install ESGF certificates:    
-1. untar the entire contents of the tarball you received from Nicolas/Prashanth into /etc/esgfcerts    
+1. untar the entire contents of the tarball you received from Lukasz/Prashanth/Sébastien into /etc/esgfcerts    
 2. esg-node --install-local-certs    
 3. If you also have locally issued certificates for the webcontainer:    
 esg-node --install-keypair /etc/esgfcerts/hostcert.pem /etc/esgfcerts/hostkey.pem    
