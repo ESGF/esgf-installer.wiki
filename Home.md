@@ -25,6 +25,7 @@ http://esgf.llnl.gov/media/pdf/ESGF-Policies-and-Guidelines-V1.0.pdf
  * [ESGF Build Dedicated Server](https://github.com/ESGF/esgf-installer/wiki/ESGF-Build-Dedicated-Server)
  * [ESGF Artifacts Publication](https://github.com/ESGF/esgf-installer/wiki/ESGF-Artifacts-publication)
  * [ESGF Release Management & Installation Process](https://github.com/ESGF/esgf-installer/wiki/ESGF-Release-Management-&-Installation-Process)
+ * [ESGF Issue Tracking Guidelines](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installer-Issue-Tracking-Guidelines)
 
 ## ESGF IWT Meeting Minutes
 
