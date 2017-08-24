@@ -1,3 +1,7 @@
+### ESGF 2.5.13 - Released - Aug 24 2017
+
+Manifest coming soon!
+
 ### ESGF 2.4.24 - Released - Jan 20 2017
 
 https://github.com/ESGF/esgf-installer/files/726330/ESGF-ESGF2.4.24MasterReleaseNoteandManifests-240117-0220.pdf
