@@ -3,7 +3,7 @@
   
 ## This is a list of know issues that might be encountered after an ESGF 2.X installation or upgrade:
 
-- v2.5.13   
+**v2.5.13**   
    - Error encountered during installation of esgf_dashboard schema.  
       - You will need to manually remove the old schema first:
          psql -U dbsuper esgcet  # enter your database password
