@@ -52,6 +52,14 @@ To upgrade a 'master' install
 
     Are you ready to begin the installation? [Y/n] Y
 
+** Release 2.5.x specific questions **
+
+  If you plan to publish CMIP6 data make sure you answer Y to the question regarding that (not a default).
+
+  Most sites should automatically "peer with supernode" (this is Node Manager module specific).  Exceptions are the several Tier 1 sites yet to install their supernode (answer N)  which should run n the index node at LLNL, JPL, CEDA, DKRZ, and IPSL. 
+
+  Tier 1 IDP only - We encourage all sites to deploy the SLCS service so please answer Y.
+
 
 **Post-upgrade**
 
