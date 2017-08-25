@@ -7,13 +7,13 @@
    - Error encountered during installation of esgf_dashboard schema.  
       - You will need to manually remove the old schema first:
 
-   psql -U dbsuper esgcet  # enter your database password
+>    psql -U dbsuper esgcet  # enter your database password
 
-   drop schema esgf_dashboard cascade;
+>    drop schema esgf_dashboard cascade;
 
-   delete from esgf_migrate_version where repository_id like 'ESGF Dashboard%';
+>    delete from esgf_migrate_version where repository_id like 'ESGF Dashboard%';
 
-   drop LANGUAGE plpgsql;  
+>    drop LANGUAGE plpgsql;  
 
 
    
