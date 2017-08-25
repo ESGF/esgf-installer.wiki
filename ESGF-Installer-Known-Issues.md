@@ -7,12 +7,17 @@
    - Error encountered during installation of esgf_dashboard schema.  
       - You will need to manually remove the old schema first:
 
-> >    psql -U dbsuper esgcet  # enter your database password
-> >    drop schema esgf_dashboard cascade;
-> >    delete from esgf_migrate_version where repository_id like 'ESGF Dashboard%';
-> >    drop LANGUAGE plpgsql;  
+   psql -U dbsuper esgcet  # enter your database password
+
+   drop schema esgf_dashboard cascade;
+
+   delete from esgf_migrate_version where repository_id like 'ESGF Dashboard%';
+
+   drop LANGUAGE plpgsql;  
+
+
    
-       - Retry the installation
+   *  Retry the installation
 
    - esgprep appears to hang during mapfile generation
    (as root) source /usr/local/conda/bin/activate esgf-pub
@@ -44,3 +49,4 @@
 
 Also, check out the FAQ:
 https://github.com/ESGF/esgf.github.io/wiki/ESGFNode|FAQ
+***
