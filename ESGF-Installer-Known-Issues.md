@@ -7,15 +7,15 @@
    - Error encountered during installation of esgf_dashboard schema.  
       - You will need to manually remove the old schema first:
 
-         psql -U dbsuper esgcet  # enter your database password
-         drop schema esgf_dashboard cascade;
-         delete from esgf_migrate_version where repository_id like 'ESGF Dashboard%';
-         drop LANGUAGE plpgsql;  
+   psql -U dbsuper esgcet  # enter your database password
+   drop schema esgf_dashboard cascade;
+   delete from esgf_migrate_version where repository_id like 'ESGF Dashboard%';
+   drop LANGUAGE plpgsql;  
 
        - Retry the installation
    - esgprep appears to hang during mapfile generation
-     - (as root) source /usr/local/conda/bin/activate esgf-pub
-     - pip install esgprep==2.7.9
+   (as root) source /usr/local/conda/bin/activate esgf-pub
+   pip install esgprep==2.7.9
 
 - v2.4.24  ez_setup deprecated.  pip won't install as a prerequisite for the esgpublisher installation.  We will work on a fix for this.  Also apache_frontend is impacted but a correction may already be in place.  [this appears to be corrected]
 
