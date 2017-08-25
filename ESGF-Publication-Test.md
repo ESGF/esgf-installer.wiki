@@ -17,7 +17,7 @@ and you have /esg/config/esgcet/esg.test.ini (if not you can fetch from github E
 ****Make sure that in esg.ini you either comment/remove the Globus service line or replace the #DEFAULTENDPOINT# with your actual endpoint uuid.  If you don't know yet, then best to comment/remove the line.****
 
 
-## NEW to ESGF 2.5.1 ##
+## NEW to ESGF 2.5.x ##
 
 ### Automated publication test only requires two steps 
 (run as root for basic publishing test):
