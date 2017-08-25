@@ -52,7 +52,7 @@ To upgrade a 'master' install
 
     Are you ready to begin the installation? [Y/n] Y
 
-** Release 2.5.x specific questions **
+**Release 2.5.x specific questions**
 
   If you plan to publish CMIP6 data make sure you answer Y to the question regarding that (not a default).
 
