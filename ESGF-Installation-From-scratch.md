@@ -27,7 +27,7 @@ One way to clear previous installations is via the [esg-purge.sh](https://github
     
 **Download and Execute the Bootstrap Script**
 
-First, of all:
+First of all:
 
     cd /usr/local/bin
 
