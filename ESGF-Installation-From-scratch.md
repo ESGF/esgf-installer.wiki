@@ -27,6 +27,10 @@ One way to clear previous installations is via the [esg-purge.sh](https://github
     
 **Download and Execute the Bootstrap Script**
 
+First, of all:
+
+    cd /usr/local/bin
+
 To setup a 'devel' install 
  
     cd /usr/local/bin
@@ -42,7 +46,7 @@ To setup a 'master' install
 
 **Check Installer Script Version**
 
-    /usr/local/bin/esg-node --version
+    esg-node --version
     Version: v2.5.13-devel-release
     Release: Helheim
     Earth Systems Grid Federation (http://esgf.llnl.gov)
@@ -50,7 +54,6 @@ To setup a 'master' install
 
 **Start the installation process**
 
-    export PATH=/usr/local/bin/esg-node:$PATH
     esg-node --set-type [data|compute|idp|index|all]
     esg-node --install
 
