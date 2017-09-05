@@ -42,7 +42,7 @@ To setup a 'master' install
 
 **Check Installer Script Version**
 
-    ./esg-node --version
+    /usr/local/bin/esg-node --version
     Version: v2.5.13-devel-release
     Release: Helheim
     Earth Systems Grid Federation (http://esgf.llnl.gov)
@@ -50,8 +50,8 @@ To setup a 'master' install
 
 **Start the installation process**
 
-    ./esg-node --set-type [data|compute|idp|index|all]
-    ./esg-node --install
+    /usr/local/bin/esg-node --set-type [data|compute|idp|index|all]
+    /usr/local/bin/esg-node --install
 
 Use script instead of tee to log the installation. tee can cause configuration files corruption. Make sure you specify  the type without square bracket or pipe.
 
