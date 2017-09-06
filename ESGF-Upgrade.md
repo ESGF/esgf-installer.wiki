@@ -6,12 +6,17 @@ Please read that carefully and also refer to instructions here.
 
 **Unix User**
 
-You must be root or effectively root to run this program, prefixing the command with sudo will not allow the use of needed environment variables! If you must use sudo, do so only to become root proper then source your user's .[bash]rc file so that root has it's envronment set accordingly!  Or you can more simply become root using sudo's "-s" flag.
+You must be root or effectively root to run this program, prefixing the command with sudo will not allow the use of needed environment variables! If you must use sudo, do so only to become root proper then source your user's .[bash]rc file so that root has it's environment set accordingly!  Or you can more simply become root using sudo's "-s" flag.
 
 **Stop the Node**
 
     cd /usr/local/bin
     esg-node stop
+
+**Clean the webapps directory**
+Some time, after upgrading ESGF, tomcat fails to initialize the servlet context (e.g. thredds is not available). Wipe out the webapps content before upgrading, is a good practice.
+
+    rm -fr /usr/local/tomcat/webapps/*
 
 **Download and Execute the Bootstrap Script**
 
@@ -63,6 +68,6 @@ To upgrade a 'master' install
 
 **Post-upgrade**
 
-* Recommended to run esg-node --install-local-certs if you have your signed certs in place for gridftp/myproxy as the certificates might be replaced by temporary ones, as frequently observed to happen after upgrades.  (TODO when this is fixed in the installer, we can remove this manual step)
+* Recommended to run esg-node --install-local-certs if you have your signed certs in place for gridftp/myproxy as the certificates might be replaced by temporary ones (they last only 1 month and some services will be unavailable without clear message), as frequently observed to happen after upgrades.  (TODO when this is fixed in the installer, we can remove this manual step)
 
 * An (additional) localhost shard may have be written to esgf_shards_static.xml.  This will result in datasets listed twice in the facet counts.
