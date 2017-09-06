@@ -14,7 +14,8 @@ You must be root or effectively root to run this program, prefixing the command 
     esg-node stop
 
 **Clean the webapps directory**
-Some time, after upgrading ESGF, tomcat fails to initialize the servlet context (e.g. thredds is not available). Wipe out the webapps content before upgrading, is a good practice.
+
+Some time, after upgrading ESGF, tomcat fails to initialize the servlet context (e.g. thredds is not available). Wipe out the webapps content **before** upgrading, is a good practice.
 
     rm -fr /usr/local/tomcat/webapps/*
 
