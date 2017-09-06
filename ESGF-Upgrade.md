@@ -69,6 +69,8 @@ To upgrade a 'master' install
 
 **Post-upgrade**
 
+* Recommended to restart the node after upgrading: esg-node restart
+
 * Recommended to run esg-node --install-local-certs if you have your signed certs in place for gridftp/myproxy as the certificates might be replaced by temporary ones (they last only 1 month and some services will be unavailable without clear message), as frequently observed to happen after upgrades.  (TODO when this is fixed in the installer, we can remove this manual step)
 
 * An (additional) localhost shard may have be written to esgf_shards_static.xml.  This will result in datasets listed twice in the facet counts.
