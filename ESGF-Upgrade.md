@@ -37,8 +37,8 @@ To upgrade a 'master' install
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v2.4.24-master-release
-    Release: Bifrost
+    Version: v2.5.13-master-release
+    Release: Helheim
     Earth Systems Grid Federation (http://esgf.llnl.gov)
     ESGF Node Installation Script
 
