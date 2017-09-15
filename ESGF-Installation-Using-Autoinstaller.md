@@ -27,24 +27,24 @@ You must be root or effectively root to run this program, prefixing the command 
 To setup a 'devel' install 
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/esgf-installer/2.4/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/esgf-installer/2.5/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
 To setup a 'master' install  
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.4/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.5/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
 
 **Start the auto-installer process**  
-The autoinstaller consists of two files, esg-autoinstall and esg-autoinstall.conf. The autoinstaller uses Expect to glean configuration answers from the esg-autoinstall.conf file.
+The autoinstaller consists of two files, ```esg-autoinstall``` and ```esg-autoinstall.conf```. The ```esg-autoinstall``` file uses Expect to glean configuration answers from the ```esg-autoinstall.conf``` file.
 
-When the bootstrap is run, the esg-autoinstall script gets placed at /usr/local/bin and the esg-autoinstall.conf file gets placed at /usr/local/etc.
+When the bootstrap is run, the ```esg-autoinstall``` script gets placed at ```/usr/local/bin``` and the ```esg-autoinstall.conf``` file gets placed at ```/usr/local/etc```.
 
-1) Edit the esg-autoinstall.conf file with your node's configuration options.  See release specific questions below.  Additionally check the expect script.  
-2) Run the esg-autoinstall script.  If you would like a log file of the installation output, you can optionally type ```script <name_of_log_file> ``` before running the autoinstall script.  Press ctrl+d to end the capture of the output to the log file when the installation completes.
+1) Edit the ```esg-autoinstall.conf``` file with your node's configuration options.  See release specific questions below.  Additionally check the expect script.  
+2) Run the ```esg-autoinstall``` script.  If you would like a log file of the installation output, you can optionally type ```script <name_of_log_file> ``` before running the autoinstall script.  Press ctrl+d to end the capture of the output to the log file when the installation completes.
 
 ** Release 2.5.x specific questions **
 
