@@ -46,6 +46,9 @@ When the bootstrap is run, the ```esg-autoinstall``` script gets placed at ```/u
 1) Edit the ```esg-autoinstall.conf``` file with your node's configuration options.  See release specific questions below.  Additionally check the expect script.  
 2) Run the ```esg-autoinstall``` script.  If you would like a log file of the installation output, you can optionally type ```script <name_of_log_file> ``` before running the autoinstall script.  Press ctrl+d to end the capture of the output to the log file when the installation completes.
 
+** MAKE SURE you back up the esg-autoinstall.conf file for future use.  The bootstrapper will overwrite this file with the default settings ***
+
+
 ** Release 2.5.x specific questions **
 
   If you plan to publish CMIP6 data make sure you answer Y to the question regarding that (not a default).
