@@ -29,6 +29,7 @@ One way to clear previous installations is via the [esg-purge.sh](https://github
 
 First of all:
 
+    script -a install.log # don't forget to issue exit at the end of the installation. 
     cd /usr/local/bin
 
 To setup a 'devel' install 
