@@ -75,4 +75,4 @@ Use script instead of tee to log the installation. tee can cause configuration f
 
 **Post installation**
 
-* Recommended to restart the node after upgrading: esg-node restart
+* Recommended to restart the node after installing: esg-node restart
