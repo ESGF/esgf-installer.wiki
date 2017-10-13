@@ -3,7 +3,7 @@
   
 ## This is a list of know issues that might be encountered after an ESGF 2.X installation or upgrade:
 
-**v2.5.13**   
+**v2.5.13-16**   
    - Error encountered during installation of esgf_dashboard schema.  
       - You will need to manually remove the old schema first:
 
@@ -22,6 +22,25 @@
    - esgprep appears to hang during mapfile generation
    (as root) source /usr/local/conda/bin/activate esgf-pub
    pip install esgprep==2.7.9
+
+ - After installing the latest 2.5.14 release, and fixing the ORP problem, data download from the TDS would not work: the TDS kept asking for username/password through the basic authentication pop-up dialog.
+
+The problem can be solved by editing the TDS application configuration file:
+
+  /usr/local/tomcat/webapps/thredds/WEB-INF/applicationContext.xml
+
+commenting out this section:
+
+  <bean id="restrictedDatasetAuthorizer" class="thredds.servlet.restrict.TomcatAuthorizer">
+    <property name="useSSL" value="false"/>
+    <property name="sslPort" value="8443"/>
+  </bean> 
+
+and uncommenting this section:
+
+  <bean id="restrictedDatasetAuthorizer" class="esg.orp.app.tds.TDSAuthorizer" />
+
+
 
 - v2.4.24  ez_setup deprecated.  pip won't install as a prerequisite for the esgpublisher installation.  We will work on a fix for this.  Also apache_frontend is impacted but a correction may already be in place.  [this appears to be corrected]
 
