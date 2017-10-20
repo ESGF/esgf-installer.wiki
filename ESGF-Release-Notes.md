@@ -1,3 +1,5 @@
+### ESGF 2.5.17 - Released - Oct 20 2017
+
 ### ESGF 2.5.13 - Released - Aug 24 2017
 
 Manifest coming soon!
