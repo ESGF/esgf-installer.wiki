@@ -1,5 +1,7 @@
 ### ESGF 2.5.17 - Released - Oct 20 2017
 
+https://aims1.llnl.gov/ESGF-Manifest-2.5.17.pdf
+
 ### ESGF 2.5.13 - Released - Aug 24 2017
 
 Manifest coming soon!
