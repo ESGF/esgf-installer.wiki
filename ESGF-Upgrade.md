@@ -1,5 +1,7 @@
 ## Upgrade Procedure
 
+2.5.17 - Make sure that answer 'Y' to the questions regarding SOLR installation of replica shards for both you MASTER and SLAVE shards.  This is the only way that the installer will upgrade SOLR.  
+
 Instructions specific to upgrading to version 2.4.24 Master release is available here:
 https://github.com/ESGF/esgf-installer/files/730182/ESGF-upgrading-to-2.4-stable.pdf
 Please read that carefully and also refer to instructions here.
