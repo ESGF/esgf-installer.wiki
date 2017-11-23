@@ -20,6 +20,7 @@ You must be root or effectively root to run this program, prefixing the command 
 Some time, after upgrading ESGF, tomcat fails to initialize the servlet context (e.g. thredds is not available). Wipe out the webapps content **before** upgrading, is a good practice.
 
     rm -fr /usr/local/tomcat/webapps/*
+    rm -fr /usr/local/src
 
 **Download and Execute the Bootstrap Script**
 
