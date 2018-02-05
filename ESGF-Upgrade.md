@@ -61,7 +61,9 @@ To upgrade a 'master' install [FIXME]
 
     Are you ready to begin the installation? [Y/n] Y
 
-**Some other notes**
+**Some notes on choices during the upgrade process** 
+
+  You may see questions related to adding of replica shards. If prompted whether you'd like to add a NEW replica shard for port 8983/8984, please answer 'Y'. 
 
   If you plan to publish CMIP6 data make sure you answer Y to the question regarding that (not a default).
 
