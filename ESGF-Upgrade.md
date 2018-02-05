@@ -27,21 +27,21 @@ Some time, after upgrading ESGF, tomcat fails to initialize the servlet context 
 To upgrade a 'devel' install 
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/esgf-installer/2.5/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.6/2/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
-To upgrade a 'master' install  
+To upgrade a 'master' install [FIXME]      
  
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.5/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/2/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
 
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v2.5.13-master-release
-    Release: Helheim
+    Version: v2.6.2-devel-release
+    Release: Asgard
     Earth Systems Grid Federation (http://esgf.llnl.gov)
     ESGF Node Installation Script
 
@@ -61,13 +61,17 @@ To upgrade a 'master' install
 
     Are you ready to begin the installation? [Y/n] Y
 
-**Release 2.5.x specific questions**
+**Some other notes**
 
   If you plan to publish CMIP6 data make sure you answer Y to the question regarding that (not a default).
 
   Most sites should automatically "peer with supernode" (this is Node Manager module specific).  Exceptions are the several Tier 1 sites yet to install their supernode (answer N)  which should run n the index node at LLNL, JPL, CEDA, DKRZ, and IPSL. 
 
   Tier 1 IDP only - We encourage all sites to deploy the SLCS service so please answer Y.
+
+**Expert Options**
+
+  You can specify a local mirror for use, by specifying the --use-local-mirror option. You'll be then prompted interactively for a mirror url.
 
 
 **Post-upgrade**
