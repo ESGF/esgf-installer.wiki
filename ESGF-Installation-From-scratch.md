@@ -4,6 +4,11 @@ Regardless of whether you have installed and administered an ESGF node previousl
 
 http://esgf.llnl.gov/media/pdf/ESGF-Policies-and-Guidelines-V1.0.pdf
 
+## Latest version of ESGF available in devel
+2.6.4-devel-release
+
+## Latest version of ESGF available in master
+2.5.17-master-release
 
 ## Installation Procedure
 
