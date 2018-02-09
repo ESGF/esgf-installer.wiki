@@ -1,4 +1,4 @@
-## New and returning installations
+# New and returning installations
 
 Regardless of whether you have installed and administered an ESGF node previously, please read the following document on ESGF policies, as this should influence what type on installation you should do:
 
@@ -6,35 +6,43 @@ http://esgf.llnl.gov/media/pdf/ESGF-Policies-and-Guidelines-V1.0.pdf
 
 The ESGF Autoinstaller provides a full installation on a clean linux system without the need to answer questions during the course of the installation.   This procedure assumes either (1) installation of all four ESGF node subtypes: Data, Index, IDP, Compute; or (2)  a Data-only node.  If you desire to install some other combination of the subtypes, e.g. index and IDP, please perform a traditional installation without the aid of the Autoinstaller.
 
-## Installation Procedure
+# Installation Procedure
 
-**Platform**
+## Latest release of ESGF available in devel
 
-RHEL 6, CentOS 6, Scientific Linux 6
+2.6.4-devel-release
 
-**Unix User**
+## Latest release of ESGF available in master
 
-You must be root or effectively root to run this program, prefixing the command with sudo will not allow the use of needed environment variables! If you must use sudo, do so only to become root, using sudo su -.
+2.5.17-master-release
 
-**Prerequisites**
+## Platform
 
-* Ports to open: 80, 443, (GridFTP: 2811, 50000-51000), (MyProxy: 7512)
-* The Expect command is required to use the autoinstaller.  Expect can be installed using ```yum install expect ```
-* During the installation process, you'll be asked for a globus username and password. You'll need to sign up for a globusonline account beforehand, and provide the username and password when asked for it. You can sign up for an account at [https://www.globus.org/SignUp](https://www.globus.org/SignUp)    
+- RHEL 6, CentOS 6, Scientific Linux 6
 
-**Download and Execute the Bootstrap Script**
+## Unix User
+
+- You must be root or effectively root to run this program, prefixing the command with sudo will not allow the use of needed environment variables! If you must use sudo, do so only to become root, using sudo su -.
+
+## Prerequisites
+
+- Ports to open: 80, 443, (GridFTP: 2811, 50000-51000), (MyProxy: 7512)
+- The Expect command is required to use the autoinstaller.  Expect can be installed using `yum install expect`
+- During the installation process, you'll be asked for a globus username and password. You'll need to sign up for a globusonline account beforehand, and provide the username and password when asked for it. You can sign up for an account at [https://www.globus.org/SignUp](https://www.globus.org/SignUp)    
+
+## Download and Execute the Bootstrap Script
 
 To setup a 'devel' install 
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/esgf-installer/2.5/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.6/4/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
 To setup a 'master' install  
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.5/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.6/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
 
