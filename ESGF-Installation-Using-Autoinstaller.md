@@ -14,7 +14,7 @@ The ESGF Autoinstaller provides a full installation on a clean linux system with
 
 ## Latest release of ESGF available in master
 
-2.5.17-master-release
+2.6.5-master-release
 
 ## Platform
 
@@ -42,7 +42,7 @@ To setup a 'devel' install
 To setup a 'master' install  
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.6/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/esgf-installer/2.6/5/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
 
