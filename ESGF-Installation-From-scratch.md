@@ -42,13 +42,13 @@ First of all:
     script -a install.log # don't forget to issue exit at the end of the installation. 
     cd /usr/local/bin
 
-To setup a 'devel' install 
+To setup the latest 'devel' install 
  
     wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.6/4/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
-To setup a 'master' install      
+To setup the latest 'master' install      
  
     wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/5/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  

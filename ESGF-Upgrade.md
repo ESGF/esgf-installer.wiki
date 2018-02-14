@@ -18,14 +18,14 @@ Please do this compulsorily, in order to have consistent behavior upon upgrading
 
 **Download and Execute the Bootstrap Script**
 
-To upgrade to a 'devel' install 
+To upgrade to the latest 'devel' install 
  
     cd /usr/local/bin
     wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.6/4/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
-To upgrade to a 'master' install      
+To upgrade to the latest 'master' install      
  
     wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/5/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
