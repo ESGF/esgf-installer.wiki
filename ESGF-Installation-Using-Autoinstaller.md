@@ -84,6 +84,9 @@ script -c '/usr/local/bin/esg-autoinstall' installation.log
     ./esg-node --install-local-certs
     ./esg-node --install-keypair /etc/esgfcerts/hostcert.pem /etc/esgfcerts/hostkey.pem
 
-If Prashanth signed your certificate, use /etc/grid-security/certificates/cd6ccc41.0
-
-    ./esg-node start
+If your certificates were signed by:     
+The IPSL CA, use `/etc/grid-security/certificates/0597e90c.0`.       
+The NSC CA, use `/etc/grid-security/certificates/cd6ccc41.0`.    
+The ANL CA, use `/etc/grid-security/certificates/99eb76fc.0`.    
+    
+When prompted, restart the node with `./esg-node restart`.
