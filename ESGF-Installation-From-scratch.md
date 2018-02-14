@@ -12,7 +12,7 @@ http://esgf.llnl.gov/media/pdf/ESGF-Policies-and-Guidelines-V1.0.pdf
 
 # Important Note
 
-* ESGF has an auto-installer which is capable of automating installs for all known valid combinations of roles (all, data, data+compute+index,...), and you are **strongly** advised to use the auto-installer, in order to eliminate problems due to due to errant keystrokes etc. You can find the page providing [details about the autoinstaller here.](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installation-Using-Autoinstaller) If this doesn't work for you, or if you prefer to do an expert-install, follow the documentation given below.
+ESGF has an auto-installer which is capable of automating installs for all known valid combinations of roles (all, data, data+compute+index,...), and you are **strongly** advised to use the auto-installer, in order to eliminate problems due to due to errant keystrokes etc. You can find the page providing [details about the autoinstaller here.](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installation-Using-Autoinstaller) If this doesn't work for you, or if you prefer to do an expert-install, follow the documentation given below.
     
 
 ## Installation Procedure
