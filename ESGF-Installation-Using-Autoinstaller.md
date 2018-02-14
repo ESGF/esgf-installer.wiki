@@ -52,19 +52,21 @@ The autoinstaller consists of two files, ```esg-autoinstall``` and ```esg-autoin
 When the bootstrap is run, the ```esg-autoinstall``` script gets placed at ```/usr/local/bin``` and the ```esg-autoinstall.conf``` file gets placed at ```/usr/local/etc```.
 
 1) Edit the ```esg-autoinstall.conf``` file with your node's configuration options.  See release specific questions below.  Additionally check the expect script.  
-   --> **THIS STEP IS IMPORTANT!**  Make sure you at least review all questions in the .conf file.  For instance, there is at present no comment for the THREDDS option.  This should be Y for new installations, upgrades from 2.5.9 or earlier.  For 2.5.13 or later, the question can be left N.  For custom/advance configurations it is suggested that you review all questions
-2) Run the ```esg-autoinstall``` script.  If you would like a log file of the installation output, you can optionally type ```script <name_of_log_file> ``` before running the autoinstall script.  Press ctrl+d to end the capture of the output to the log file when the installation completes.
+   --> **THIS STEP IS IMPORTANT!**  Make sure you at least review all questions in the .conf file.  For THREDDS, this should be Y for new installations, else N.  For custom/advance configurations it is suggested that you review all questions.
+2) Run the ```esg-autoinstall``` script.  You could save a transcript of the installation, if you run it so:
+
+````
+script -c '/usr/local/bin/esg-autoinstall' installation.log
+````
 
 ** MAKE SURE you back up the esg-autoinstall.conf file for future use.  The bootstrapper will overwrite this file with the default settings ***
 
 
-** Release 2.5.x specific questions **
+** Additional notes **
 
-  If you plan to publish CMIP6 data make sure you answer Y to the question regarding that (not a default).
+* If you plan to publish CMIP6 data make sure you answer Y to the question regarding that (not a default).
 
-  Most sites should automatically "peer with supernode" (this is Node Manager module specific).  Exceptions are the several Tier 1 sites yet to install their supernode (answer N)  which should run n the index node at LLNL, JPL, CEDA, DKRZ, and IPSL. 
-
-  Tier 1 IDP only - We encourage all sites to deploy the SLCS service so please answer Y.
+* Tier 1 IDP only - We encourage all sites to deploy the SLCS service so please answer Y.
 
 ## Post installation 
 
@@ -85,7 +87,3 @@ When the bootstrap is run, the ```esg-autoinstall``` script gets placed at ```/u
 If Prashanth signed your certificate, use /etc/grid-security/certificates/cd6ccc41.0
 
     ./esg-node start
-
-
-
-
