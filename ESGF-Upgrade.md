@@ -70,9 +70,9 @@ To upgrade to a 'master' install
 * You can specify a local mirror for use, by specifying the --use-local-mirror option. You'll be then prompted interactively for a mirror url.
 * Due to any transient network/system-availability issue, if you are not able to download the bootstrap from the primary mirror, you can obtain them from other mirrors i.e. CEDA, LIU, or AIMS. The bootstrap scripts specific to the mirrors are called esg-bootstrap.ceda, esg-bootstrap.liu, and esg-bootstrap.aims respectively. Note that you have to save them with their original names, as their checksums differ. For instance, to download the bootstrap from AIMS, and execute it, you would do the following:
 
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/5/esgf-installer/esg-bootstrap --no-check-certificate 
-    chmod 555 esg-bootstrap.aims
-    ./esg-bootstrap.aims
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/5/esgf-installer/esg-bootstrap --no-check-certificate     
+    chmod 555 esg-bootstrap.aims    
+    ./esg-bootstrap.aims    
 
 **Post-upgrade**
 
@@ -114,5 +114,3 @@ Installing collected packages: esgprep
       Successfully uninstalled esgprep-2.7.37
 Successfully installed esgprep-2.7.35
 ````
-
-
