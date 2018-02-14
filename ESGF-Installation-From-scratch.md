@@ -10,6 +10,11 @@ http://esgf.llnl.gov/media/pdf/ESGF-Policies-and-Guidelines-V1.0.pdf
 ## Latest version of ESGF available in master
 2.6.5-master-release
 
+# Important Note
+
+* ESGF has an auto-installer which is capable of automating installs for all known valid combinations of roles (all, data, data+compute+index,...), and you are **strongly** advised to use the auto-installer, in order to eliminate problems due to due to errant keystrokes etc. You can find the page providing [details about the autoinstaller here.](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installation-Using-Autoinstaller) If this doesn't work for you, or if you prefer to do an expert-install, follow the documentation given below.
+    
+
 ## Installation Procedure
 
 **Platform**
@@ -30,10 +35,6 @@ One way to clear previous installations is via the [esg-purge.sh](https://github
     cd /usr/local/bin
     source /usr/local/bin/esg-purge.sh && esg-purge all && rm -f /etc/yum.repos.d/esgf.repo
 
-# Important Note
-
-* ESGF has an auto-installer which is capable of automating installs for all known valid combinations of roles (all, data, data+compute+index,...), and you are **strongly** advised to use the auto-installer, in order to eliminate problems due to due to errant keystrokes etc. You can find the page providing [details about the autoinstaller here.](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installation-Using-Autoinstaller) If this doesn't work for you, or if you prefer to do an expert-install, follow the documentation given below.
-    
 **Download and Execute the Bootstrap Script**
 
 First of all:
