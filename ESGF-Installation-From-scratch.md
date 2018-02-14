@@ -146,15 +146,11 @@ To upgrade to a 'master' install
 
     Are you ready to begin the installation? [Y/n] Y
 
-**Some notes on choices during the upgrade process** 
+**Additional Notes** 
 
-  You may see questions related to adding of replica shards. If prompted whether you'd like to add a NEW replica shard for port 8983/8984, please answer 'Y'. 
+* If you plan to publish CMIP6 data make sure you answer Y to the question regarding that (not a default).
 
-  If you plan to publish CMIP6 data make sure you answer Y to the question regarding that (not a default).
-
-As we are refactoring the node manager, the "peer with "supernode" question is no longer relevant. Everyone can answer 'N' to the question, but it would not be harmful if the question is skipped.
-
-  Tier 1 IDP only - We encourage all sites to deploy the SLCS service so please answer Y.
+* **Tier 1 IDP only**  - We encourage all sites to deploy the SLCS service so please answer Y.
 
 **Expert Options**
 
@@ -167,13 +163,28 @@ chmod 555 esg-bootstrap.aims
 ./esg-bootstrap.aims
 ````
 
-**Post-upgrade**
+**Post-installation**
 
-* Please restart the node after upgrading: esg-node restart
+**For self-generated certificates, install them like this:**   
+(Note: Do not worry about warnings/errors during the node stop)
 
-* Recommended to run esg-node --install-local-certs if you have your signed certs in place for gridftp/myproxy as the certificates might be replaced by temporary ones (they last only 1 month and some services will be unavailable without clear message), as frequently observed to happen after upgrades.  (TODO when this is fixed in the installer, we can remove this manual step)
+    ./esg-node stop
+    ./esg-node --install-keypair /etc/tempcerts/hostcert.pem /etc/tempcerts/hostkey.pem
+        For the CA chain question, use /etc/tempcerts/cacert.pem
+    ./esg-node start
 
-* An (additional) localhost shard may have be written to esgf_shards_static.xml.  This will result in datasets listed twice in the facet counts.
+**If you have signed certificates, use those instead:**
+
+    ./esg-node stop
+    ./esg-node --install-local-certs
+    ./esg-node --install-keypair /etc/esgfcerts/hostcert.pem /etc/esgfcerts/hostkey.pem
+
+If your certificates were signed by:     
+The IPSL CA, use `/etc/grid-security/certificates/0597e90c.0`.       
+The NSC CA, use `/etc/grid-security/certificates/cd6ccc41.0`.    
+The ANL CA, use `/etc/grid-security/certificates/99eb76fc.0`.    
+    
+When prompted, restart the node with `./esg-node restart`.
 
 
 * If your installation/upgrade is NOT related to the Data Challenge 2 (DC2) of CDNOT, please downgrade esgprep to version 2.7.37, like this:
