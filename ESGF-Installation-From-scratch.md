@@ -5,10 +5,10 @@ Regardless of whether you have installed and administered an ESGF node previousl
 http://esgf.llnl.gov/media/pdf/ESGF-Policies-and-Guidelines-V1.0.pdf
 
 ## Latest version of ESGF available in devel
-2.6.4-devel-release
+2.6.6-devel-release
 
 ## Latest version of ESGF available in master
-2.6.5-master-release
+2.6.7-master-release
 
 # Important Note
 
@@ -48,20 +48,20 @@ First of all:
 
 To setup the latest 'devel' install 
  
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.6/4/esgf-installer/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.6/6/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
 To setup the latest 'master' install      
  
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/5/esgf-installer/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/7/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
 
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v2.6.5-master-release
+    Version: v2.6.7-master-release
     Release: Asgard
     Earth Systems Grid Federation (http://esgf.llnl.gov)
     ESGF Node Installation Script
@@ -129,7 +129,7 @@ To upgrade to a 'master' install
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v2.6.5-master-release
+    Version: v2.6.7-master-release
     Release: Asgard
     Earth Systems Grid Federation (http://esgf.llnl.gov)
     ESGF Node Installation Script
@@ -189,37 +189,3 @@ The NSC CA, use `/etc/grid-security/certificates/cd6ccc41.0`.
 The ANL CA, use `/etc/grid-security/certificates/99eb76fc.0`.    
     
 When prompted, restart the node with `./esg-node restart`.
-
-
-* If your installation/upgrade is NOT related to the Data Challenge 2 (DC2) of CDNOT, please downgrade esgprep to version 2.7.37, like this:
-
-````
-[root@esg-idx ~]# source /usr/local/conda/bin/activate esgf-pub
-(esgf-pub) [root@esg-idx ~]#
-(esgf-pub) [root@esg-idx ~]# pip install esgprep===2.7.35
-Collecting esgprep===2.7.35
-  Downloading esgprep-2.7.35.tar.gz
-Requirement already satisfied: lockfile>=0.12.2 in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from esgprep===2.7.35)
-Requirement already satisfied: esgconfigparser>=0.1.7 in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from esgprep===2.7.35)
-Requirement already satisfied: requests>=2.17.3 in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from esgprep===2.7.35)
-Requirement already satisfied: fuzzywuzzy>=0.15.0 in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from esgprep===2.7.35)
-Requirement already satisfied: netCDF4<=1.3.1,>=1.2.0 in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from esgprep===2.7.35)
-Requirement already satisfied: hurry.filesize>=0.9 in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from esgprep===2.7.35)
-Requirement already satisfied: treelib<=1.4.0,>=1.3.5 in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from esgprep===2.7.35)
-Requirement already satisfied: tqdm>=4.11.2 in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from esgprep===2.7.35)
-Requirement already satisfied: chardet<3.1.0,>=3.0.2 in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from requests>=2.17.3->esgprep===2.7.35)
-Requirement already satisfied: idna<2.7,>=2.5 in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from requests>=2.17.3->esgprep===2.7.35)
-Requirement already satisfied: urllib3<1.23,>=1.21.1 in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from requests>=2.17.3->esgprep===2.7.35)
-Requirement already satisfied: certifi>=2017.4.17 in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from requests>=2.17.3->esgprep===2.7.35)
-Requirement already satisfied: numpy>=1.7 in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from netCDF4<=1.3.1,>=1.2.0->esgprep===2.7.35)
-Requirement already satisfied: setuptools in /usr/local/conda/envs/esgf-pub/lib/python2.7/site-packages (from hurry.filesize>=0.9->esgprep===2.7.35)
-Building wheels for collected packages: esgprep
-  Running setup.py bdist_wheel for esgprep ... done
-  Stored in directory: /root/.cache/pip/wheels/87/db/59/6e341941532d56a2e3918d8f8530c917d6d9fc9bd000f1d72b
-Successfully built esgprep
-Installing collected packages: esgprep
-  Found existing installation: esgprep 2.7.37
-    Uninstalling esgprep-2.7.37:
-      Successfully uninstalled esgprep-2.7.37
-Successfully installed esgprep-2.7.35
-````
