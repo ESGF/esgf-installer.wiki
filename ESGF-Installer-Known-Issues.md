@@ -20,8 +20,9 @@
    *  Retry the installation
 
    - esgprep appears to hang during mapfile generation
-   (as root) source /usr/local/conda/bin/activate esgf-pub
-   pip install esgprep==2.7.9
+   (as root) 
+`     source /usr/local/conda/bin/activate esgf-pub
+`     pip install esgprep==2.7.9
 
  - After installing the latest 2.5.14 release, and fixing the ORP problem, data download from the TDS would not work: the TDS kept asking for username/password through the basic authentication pop-up dialog.
 
@@ -31,14 +32,14 @@ The problem can be solved by editing the TDS application configuration file:
 
 commenting out this section:
 
-  <bean id="restrictedDatasetAuthorizer" class="thredds.servlet.restrict.TomcatAuthorizer">
-    <property name="useSSL" value="false"/>
-    <property name="sslPort" value="8443"/>
-  </bean> 
+`  <bean id="restrictedDatasetAuthorizer" class="thredds.servlet.restrict.TomcatAuthorizer">
+`    <property name="useSSL" value="false"/>
+`    <property name="sslPort" value="8443"/>
+`  </bean> 
 
 and uncommenting this section:
 
-  <bean id="restrictedDatasetAuthorizer" class="esg.orp.app.tds.TDSAuthorizer" />
+`  <bean id="restrictedDatasetAuthorizer" class="esg.orp.app.tds.TDSAuthorizer" />
 
 
 
