@@ -3,6 +3,16 @@
   
 ## This is a list of know issues that might be encountered after an ESGF 2.X installation or upgrade:
 
+**v2.6.7**
+   - The issue with the esgf_dashboard schema listed under v2.5.13-16 remains unchanged. Refer to the fix there.
+
+   - Some users noted a libssh2 error while attempting to publish data; this is due to manually sourcing the /etc/esg.env file which is now deprecated. Please activate the conda virtual-env by executing `source /usr/local/conda/bin/activate esgf-pub` instead.
+
+   - The latest version of the Publisher requires trust-certificates to be present in $HOME/.globus/certificates directory. If this directory exists, remove it. When you are sure there is no directory called 'certificates' under $HOME/.globus, create a symbolic link called certificates, under $HOME/.globus, and point it to /etc/grid-security/certificates
+
+   - Some users noted a publication-time error about missing 'hessian_service_certificates_location'. To fix this, place the following line in your /esg/config/esgcet/esg.ini file:
+`hessian_service_certs_location = %(home)s/.globus/certificates`
+
 **v2.5.13-16**   
    - Error encountered during installation of esgf_dashboard schema.  
       - You will need to manually remove the old schema first:
