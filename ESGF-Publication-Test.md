@@ -54,8 +54,10 @@ chmod -R g+rw /esg/content/thredds/esgcet/
 
 If you have a newer (>=3) of the publisher, use esgprep.  Automatically names your mapfile to the dataset name + .map
 
+
+
      esgprep mapfile --dataset ipsl.fr.test.mytest --project test /esg/data/test
-     mv ipsl.fr.test.mytest.map test_mapfile.txt
+     mv mapfiles/ipsl.fr.test.mytest.map test_mapfile.txt
 
 Older versions:
 
