@@ -13,6 +13,8 @@
    - Some users noted a publication-time error about missing 'hessian_service_certificates_location'. To fix this, place the following line in your /esg/config/esgcet/esg.ini file:
 `hessian_service_certs_location = %(home)s/.globus/certificates`
 
+   - "yum clean all" will break the esgf.repo file used by the installer.  This becomes an issue after trying to install on a node following a purge.  
+
 **v2.5.13-16**   
    - Error encountered during installation of esgf_dashboard schema.  
       - You will need to manually remove the old schema first:
