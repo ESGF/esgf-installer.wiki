@@ -53,17 +53,17 @@ chmod -R g+rw /esg/content/thredds/esgcet/
      export ESGINI=/esg/config/esgcet/esg.ini
 
 If you have a newer (>=3) of the publisher, use esgprep.  Automatically names your mapfile to the dataset name + .map
-The esgprep command to generate the mapfile is additionally version dependent.  In esgprep >=2.8 the command line is esgmapfile.  Earlier versions use "esgprep mapfile"
+The esgprep command to generate the mapfile is additionally version dependent.  In esgprep >=2.8 the command line is esgmapfile.  Earlier versions use "esgprep mapfile".  Note that the dataset name for esgprep must begin with "test".
 
-     esgmapfile --dataset ipsl.fr.test.mytest --project test /esg/data/test
+     esgmapfile --dataset test.ipsl.fr.mytest --project test /esg/data/test
 
 --or--
 
-     esgprep mapfile --dataset ipsl.fr.test.mytest --project test /esg/data/test
+     esgprep mapfile --dataset test.ipsl.fr.mytest --project test /esg/data/test
 
 followed by:
 
-     mv mapfiles/ipsl.fr.test.mytest.map test_mapfile.txt
+     mv mapfiles/test.ipsl.fr.mytest.map test_mapfile.txt
 
 Older versions (esg-publisher 2.x.x):
 
