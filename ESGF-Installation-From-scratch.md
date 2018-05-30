@@ -5,10 +5,10 @@ Regardless of whether you have installed and administered an ESGF node previousl
 http://esgf.llnl.gov/media/pdf/ESGF-Policies-and-Guidelines-V1.0.pdf
 
 ## Latest version of ESGF available in devel
-2.6.6-devel-release
+A devel release which is more current than 2.6.8b-master-release is not available at this point, so please do a master install instead.
 
 ## Latest version of ESGF available in master
-2.6.7-master-release
+2.6.8b-master-release
 
 # Important Note
 
@@ -61,7 +61,7 @@ To setup the latest 'master' install
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v2.6.7-master-release
+    Version: v2.6.8b-master-release
     Release: Asgard
     Earth Systems Grid Federation (http://esgf.llnl.gov)
     ESGF Node Installation Script
@@ -116,20 +116,20 @@ Please do this compulsorily, in order to have consistent behavior upon upgrading
 To upgrade to a 'devel' install 
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.6/4/esgf-installer/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.6/6/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
 To upgrade to a 'master' install      
  
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/5/esgf-installer/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/8x/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
 
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v2.6.7-master-release
+    Version: v2.6.8b-master-release
     Release: Asgard
     Earth Systems Grid Federation (http://esgf.llnl.gov)
     ESGF Node Installation Script
