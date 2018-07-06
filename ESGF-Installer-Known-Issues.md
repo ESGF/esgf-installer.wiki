@@ -7,8 +7,11 @@
   -  Failure during installation:  ERROR: Could not load CDMS (cdms2) module
   - or error in publication "import cdtime"
   We are waiting on a fix to cdms to reflect a change to netcdf.  In the meantime you can manually downgrade netcdf.
+
 `    $ source /usr/local/conda/bin/activate esgf-pub`
+
 `    (esgf-pub) $ conda install -c conda-forge libnetcdf==4.4.1.1`
+
   Either re-run the installation if error encountered during installation or try publication again
 
 
