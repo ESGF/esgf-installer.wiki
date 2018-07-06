@@ -2,6 +2,15 @@
 
   
 ## This is a list of know issues that might be encountered after an ESGF 2.X installation or upgrade:
+**v2.6.8c**
+
+  -  Failure during installation:  ERROR: Could not load CDMS (cdms2) module
+  - or error in publication "import cdtime"
+  We are waiting on a fix to cdms to reflect a change to netcdf.  In the meantime you can manually downgrade netcdf.
+`    $ source /usr/local/conda/bin/activate esgf-pub`
+`    (esgf-pub) $ conda install -c conda-forge libnetcdf==4.4.1.1`
+  Either re-run the installation if error encountered during installation or try publication again
+
 
 **v2.6.7**
    - The issue with the esgf_dashboard schema listed under v2.5.13-16 remains unchanged. Refer to the fix there.
