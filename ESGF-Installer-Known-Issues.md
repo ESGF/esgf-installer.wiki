@@ -18,6 +18,7 @@ If there's this error:
 Do the following:
 
 `  (esgf-pub)  $conda remove cdms2 cdtime cmor cdutil`
+
 `  (esgf-pub) $ conda install -c pcmdi/label/nightly -c conda-forge cmor cdms2 cdtime`
 
 
