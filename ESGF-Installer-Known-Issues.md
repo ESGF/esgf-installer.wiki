@@ -7,6 +7,20 @@
 
 `      (esgf-pub) # conda install -c conda-forge libiconv`
 
+ -  If you have a KeyError with the cmip6_handler then you'll need to manually upgrade correct both cdms and cmor installations. First You can test the cause of the KeyError with this:
+
+`  (esgf-pub) $ python -c "import esgcet.config.cmip6_handler"`
+
+If there's this error:
+
+`    ImportError: libnetcdf.so.11: cannot open shared object file: No such file or directory`
+
+Do the following:
+
+`  (esgf-pub)  $conda remove cdms2 cdtime cmor cdutil`
+`  (esgf-pub) $ conda install -c pcmdi/label/nightly -c conda-forge cmor cdms2 cdtime`
+
+
 **v2.6.7**
    - The issue with the esgf_dashboard schema listed under v2.5.13-16 remains unchanged. Refer to the fix there.
 
