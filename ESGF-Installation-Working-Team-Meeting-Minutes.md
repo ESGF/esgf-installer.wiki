@@ -20,4 +20,4 @@ Sasha, Katharina, Lina, Prashanth, William, Luca
 - Solr
    - Should upgrade to 6.x or 7.x
    - Luca to investigate
-   - Will be a federation-coordinated effort
+   - Will be a federation-coordinated effort - enlist CDNOT to coordinate
