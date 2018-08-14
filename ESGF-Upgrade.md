@@ -1,8 +1,8 @@
 ## Latest version of ESGF available in devel
-2.6.6-devel-release. Currently, a devel version more current than 2.6.8b-master-release is not available, so please do a master installation instead.
+2.7.0-devel-release. 
 
 ## Latest version of ESGF available in master
-2.6.8b-master-release
+2.6.9-master-release
 
 ## Upgrade Procedure
 
@@ -31,20 +31,20 @@ Please do this compulsorily, in order to have consistent behavior upon upgrading
 To upgrade to the latest 'devel' install 
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.6/6/esgf-installer/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.7/0/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
 To upgrade to the latest 'master' install      
  
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/8b/esgf-installer/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/9/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
 
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v2.6.8b-master-release
+    Version: v2.6.9-master-release
     Release: Asgard
     Earth Systems Grid Federation (http://esgf.llnl.gov)
     ESGF Node Installation Script
@@ -81,7 +81,7 @@ To upgrade to the latest 'master' install
 * Due to any transient network/system-availability issue, if you are not able to download the bootstrap from the primary mirror, you can obtain them from other mirrors i.e. CEDA, LIU, or AIMS. The bootstrap scripts specific to the mirrors are called esg-bootstrap.ceda, esg-bootstrap.liu, and esg-bootstrap.aims respectively. Note that you have to save them with their original names, as their checksums differ. For instance, to download the bootstrap from AIMS, and execute it, you would do the following:
 
 ````
-wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/8b/esgf-installer/esg-bootstrap --no-check-certificate     
+wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/9/esgf-installer/esg-bootstrap --no-check-certificate     
 chmod 555 esg-bootstrap.aims    
 ./esg-bootstrap.aims
 ````
