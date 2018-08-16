@@ -67,7 +67,9 @@ To upgrade to the latest 'master' install
 
 **Some notes on choices during the upgrade process** 
 
-  You may see questions related to adding of replica shards. If prompted whether you'd like to add a NEW replica shard for port 8983/8984, please answer 'Y'. 
+   If prompted "Do you want to continue with CDAT installation and setup?"  recommended to answer Y even though the default is N.  The upgrade solves a known issue where libnetcdf.11.so is not found after other packages are updated.
+
+You may see questions related to adding of replica shards. If prompted whether you'd like to add a NEW replica shard for port 8983/8984, please answer 'Y'. 
 
   If you plan to publish CMIP6 data make sure you answer Y to the question regarding that (not a default).
 
