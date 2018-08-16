@@ -19,13 +19,13 @@ Do the following:
 
 `  (esgf-pub)  $conda remove cdms2 cdtime cmor cdutil`
 
-`  (esgf-pub) $ conda install -c pcmdi/label/nightly -c conda-forge cmor cdms2 cdtime`
+`  (esgf-pub) $ conda install -c conda-forge cmor cdms2 cdtime`
 
 
 **v2.6.7**
    - The issue with the esgf_dashboard schema listed under v2.5.13-16 remains unchanged. Refer to the fix there.
 
-   - Some users noted a libssh2 error while attempting to publish data; this is due to manually sourcing the /etc/esg.env file which is now deprecated. Please activate the conda virtual-env by executing `source /usr/local/conda/bin/activate esgf-pub` instead.
+   - Some users noted a libssh2 error while attempting to publish data; this is due to manually sourcing the /etc/esg.env file which is now deprecated. Please activate the conda virtual-env by executing `source /usr/local/conda/bin/activate esgf-pub` instead, after initializing a "clean" shell environment.
 
    - The latest version of the Publisher requires trust-certificates to be present in $HOME/.globus/certificates directory. If this directory exists, remove it. When you are sure there is no directory called 'certificates' under $HOME/.globus, create a symbolic link called certificates, under $HOME/.globus, and point it to /etc/grid-security/certificates
 
