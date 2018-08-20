@@ -3,7 +3,7 @@
   
 ## This is a list of know issues that might be encountered after an ESGF 2.X installation or upgrade:
 **v2.6.9** 
- - The publisher doesn't give any output.  This is due to a correction to the logging settings to allow for `INFO` level messages to be suppressed.  the `log_level` setting in `esg.ini` under `[DEFAULT]` should be changed to `INFO` in order to continue with messages.  
+ - The publisher doesn't give any output, but is actually running.  This is due to a correction to the logging settings to allow for `INFO` level messages to be suppressed.  The `log_level` setting in `esg.ini` under `[DEFAULT]` should be changed to `INFO` in order to continue with messages.  
 
 **v2.6.8c**
  - lxml ImportError for libiconv.  
