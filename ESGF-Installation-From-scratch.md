@@ -8,7 +8,7 @@ http://esgf.llnl.gov/media/pdf/ESGF-Policies-and-Guidelines-V1.0.pdf
 2.7.0-devel-release
 
 ## Latest version of ESGF available in master
-2.6.9-master-release
+2.7.1-master-release
 
 # Important Note
 
@@ -54,14 +54,14 @@ To setup the latest 'devel' install
  
 To setup the latest 'master' install      
  
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/9/esgf-installer/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.7/1/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
 
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v2.6.9-master-release
+    Version: v2.7.1-master-release
     Release: Asgard
     Earth Systems Grid Federation (http://esgf.llnl.gov)
     ESGF Node Installation Script
@@ -116,20 +116,20 @@ Please do this compulsorily, in order to have consistent behavior upon upgrading
 To upgrade to a 'devel' install 
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.6/6/esgf-installer/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.7/0/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
 To upgrade to a 'master' install      
  
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/8c/esgf-installer/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.7/1/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
 
 **Check Installer Script Version**
 
     esg-node --version
-    Version: v2.6.9-master-release
+    Version: v2.7.1-master-release
     Release: Asgard
     Earth Systems Grid Federation (http://esgf.llnl.gov)
     ESGF Node Installation Script
@@ -162,7 +162,7 @@ To upgrade to a 'master' install
 * Due to any transient network/system-availability issue, if you are not able to download the bootstrap from the primary mirror, you can obtain them from other mirrors i.e. CEDA, LIU, or AIMS. The bootstrap scripts specific to the mirrors are called esg-bootstrap.ceda, esg-bootstrap.liu, and esg-bootstrap.aims respectively. Note that you have to save them with their original names, as their checksums differ. For instance, to download the bootstrap from AIMS, and execute it, you would do the following:
 
 ````
-wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.6/5/esgf-installer/esg-bootstrap --no-check-certificate 
+wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.7/1/esgf-installer/esg-bootstrap --no-check-certificate 
 chmod 555 esg-bootstrap.aims
 ./esg-bootstrap.aims
 ````
