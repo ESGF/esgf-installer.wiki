@@ -49,8 +49,7 @@ chmod -R g+rw /esg/content/thredds/esgcet/
 **Mapfile generation**
 
      su esg-user
-     source /etc/esg.env
-     export ESGINI=/esg/config/esgcet/esg.ini
+     source /usr/local/conda/bin/activate esgf-pub  # if you are running esgf v2.4.x or earlier, please upgrade. Otherwise you'll be missing Conda
 
 If you have a newer (>=3) of the publisher, use esgprep.  Automatically names your mapfile to the dataset name + .map
 The esgprep command to generate the mapfile is additionally version dependent.  In esgprep >=2.8 the command line is esgmapfile.  Earlier versions use "esgprep mapfile".  Note that the dataset name for esgprep must begin with "test".
@@ -83,7 +82,7 @@ Authenticate with an ESGF user which has publisher permissions (or rootAdmin).  
 
 Publish
 
-     esgpublish --service fileservice --map test_mapfile.txt --project test --publish
+     esgpublish --service fileservice --map test_mapfile.txt --project test --noscan --publish 
 
 Then check the cog site - http://my-index-node/ 
 If you are testing a site with both index and data for the first time, please refer to the CoG setup guide:
