@@ -32,6 +32,7 @@ You must be root or effectively root to run this program, prefixing the command 
 **Prerequisites**
 
 * Ports to open: 80, 443, (GridFTP: 2811, 50000-51000), (MyProxy: 7512)
+* Outgoing connections: 7512  RabbitMQ 5671 or 32272
 * During the installation process, you'll be asked for a globus username and password. You'll need to sign up for a globusonline account beforehand, and provide the username and password when asked for it. You can sign up for an account at [https://www.globus.org/SignUp](https://www.globus.org/SignUp)
 
 One way to clear previous installations is via the [esg-purge.sh](https://github.com/ESGF/esgf-installer/blob/master/esg-purge.sh) script.  For example, to do a full uninstall (don't forget to exit the root shell afterwards in order to drop remaining ESGF-related environment variables and functions, before starting the new install):
