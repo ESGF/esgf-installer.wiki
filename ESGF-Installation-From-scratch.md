@@ -182,11 +182,20 @@ chmod 555 esg-bootstrap.aims
 
     ./esg-node stop
     ./esg-node --install-local-certs
+    # Only if you don't have a commercial/third-party web-container certificate (eg Verisign, DigiCert, LetsEncrypt)
+    # Use those in this step instead.  
     ./esg-node --install-keypair /etc/esgfcerts/hostcert.pem /etc/esgfcerts/hostkey.pem
 
 If your certificates were signed by:     
 The IPSL CA, use `/etc/grid-security/certificates/0597e90c.0`.       
 The NSC CA, use `/etc/grid-security/certificates/cd6ccc41.0`.    
 The ANL CA, use `/etc/grid-security/certificates/99eb76fc.0`.    
+
+**If you have a web-container certificate provided by a commercial entity (see above) you will install those using those
+ 
+    ./esg-node --install-keypair <cert-file> <key-file>
+
+Your provider should have provided you with the CA chain.  Additionally contact IWT to ensure that the CA root cert is in the ESGF truststore.
+
     
 When prompted, restart the node with `./esg-node restart`.
