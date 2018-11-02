@@ -191,7 +191,7 @@ The IPSL CA, use `/etc/grid-security/certificates/0597e90c.0`.
 The NSC CA, use `/etc/grid-security/certificates/cd6ccc41.0`.    
 The ANL CA, use `/etc/grid-security/certificates/99eb76fc.0`.    
 
-**If you have a web-container certificate provided by a commercial entity (see above) you will install those using those
+**If you have a web-container certificate provided by a commercial entity (see above) you will install those using those.**
  
     ./esg-node --install-keypair <cert-file> <key-file>
 
