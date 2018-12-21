@@ -10,11 +10,11 @@ The ESGF Autoinstaller provides a full installation on a clean linux system with
 
 ## Latest release of ESGF available in devel
 
-2.7.0-devel-release
+Currently, there is no devel release of ESGF available. Please install 2.8.1 master instead.
 
 ## Latest release of ESGF available in master
 
-2.7.1-master-release
+2.8.1-master-release
 
 ## Platform
 
@@ -35,14 +35,14 @@ The ESGF Autoinstaller provides a full installation on a clean linux system with
 To setup a 'devel' install 
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.7/0/esgf-installer/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/devel/2.8/0/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap --devel   
  
 To setup a 'master' install  
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.7/1/esgf-installer/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.8.1/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
 
