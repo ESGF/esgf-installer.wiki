@@ -42,7 +42,7 @@ To setup a 'devel' install
 To setup a 'master' install  
  
     cd /usr/local/bin
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.8.1/esgf-installer/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.8/1/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
 
