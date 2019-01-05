@@ -2,6 +2,9 @@
 
   
 ## This is a list of know issues that might be encountered after an ESGF 2.X installation or upgrade:
+**v2.8.1**
+ - OpenIds from esgf-node.llnl.gov (namely the LLNL selection) are not recognized in the esg-orp on a datanode.  An old version of /esg/config/esgf_idp_static.xml is included in this release that has the old domain name for llnl.  **Solution:** Please clone https://github.com/ESGF/config and copy the file from esgf-prod.
+
 **v2.6.9** 
  - The publisher doesn't give any output, but is actually running.  This is due to a correction to the logging settings to allow for `INFO` level messages to be suppressed.  The `log_level` setting in `esg.ini` under `[DEFAULT]` should be changed to `INFO` in order to continue with messages.  
 
