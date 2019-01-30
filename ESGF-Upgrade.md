@@ -2,7 +2,7 @@
 Currently, no ESGF devel releases are available. Kindly install 2.8.2 instead.
 
 ## Latest version of ESGF available in master
-2.8.2-master-release
+2.8.3-master-release
 
 ## Upgrade Procedure
 
@@ -37,7 +37,7 @@ To upgrade to the latest 'devel' install
  
 To upgrade to the latest 'master' install      
  
-    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.8/2/esgf-installer/esg-bootstrap --no-check-certificate  
+    wget -O esg-bootstrap http://distrib-coffee.ipsl.jussieu.fr/pub/esgf/dist/2.8/3/esgf-installer/esg-bootstrap --no-check-certificate  
     chmod 555 esg-bootstrap  
     ./esg-bootstrap    
 
