@@ -1,5 +1,5 @@
 ## Latest version of ESGF available in devel
-Currently, no ESGF devel releases are available. Kindly install 2.8.2 instead.
+Currently, no ESGF devel releases are available. Kindly install 2.8.3 instead.
 
 ## Latest version of ESGF available in master
 2.8.3-master-release
