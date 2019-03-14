@@ -17,7 +17,7 @@ Port | Direction | Type | Application | Description
 (50000-51000)|in/out|tcp|GridFTP|user-configured GridFTP Server data channel (or as defined in the global variable GLOBUS_TCP_PORT_RANGE)
 7512|out|tcp|MyProxy|MyProxy client access to the certificate repository
 8984|-|tcp|esgf-search (Tomcat)|local connection to the Solr master instance *(not external!)*
-8983|in/out|tcp|esgf-search (Tomcat)|Connection to remotes Solr slave instance. Used in distributed search (shard).
+8983|in/out|tcp|esgf-search (Tomcat)|local connection to Solr slave instance.  *(not external!)*
 80|out|tcp|esg-publisher|Local connection to THREDDS server (e.g., to check catalogs) and other nodes (node-manager)
 443|out|tcp|esg-publisher|Local secure connection to THREDDS server (e.g., to restart the application) and to the idp
 
