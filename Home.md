@@ -6,7 +6,7 @@ http://esgf.llnl.gov/media/pdf/ESGF-Policies-and-Guidelines-V1.0.pdf
 
 ## ESGF Ansible Installation
 
-We have migrated the ESGF installation procedure to use Ansible.  Please see the following:
+We have migrated the ESGF installation procedure to use [Ansible](https://www.ansible.com/).  Please see the following:
 
 * [ESGF Ansible Documentation site](https://esgf.github.io/esgf-ansible)
 * [ESGF Ansible playbooks source repository](https://github.com/ESGF/esgf-ansible)
