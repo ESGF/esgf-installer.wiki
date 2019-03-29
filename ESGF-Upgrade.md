@@ -1,3 +1,14 @@
+# ESGF Ansible Installation
+
+We have migrated the ESGF installation procedure to use [Ansible](https://www.ansible.com/).  Please see the following:
+
+* [ESGF Ansible Documentation site](https://esgf.github.io/esgf-ansible)
+* [ESGF Ansible playbooks source repository](https://github.com/ESGF/esgf-ansible)
+ 
+Information on the use of esgf-installer scripts are below, though maintenance of these scripts will be discontinued on April 1, 2019, pending unforeseen circumstances that require an exception.
+
+# Previous Information
+
 ## Latest version of ESGF available in devel
 Currently, no ESGF devel releases are available. Kindly install 2.8.3 instead.
 
