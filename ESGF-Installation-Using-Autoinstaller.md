@@ -7,6 +7,14 @@ http://esgf.llnl.gov/media/pdf/ESGF-Policies-and-Guidelines-V1.0.pdf
 The ESGF Autoinstaller provides a full installation on a clean linux system without the need to answer questions during the course of the installation.   This procedure assumes either (1) installation of all four ESGF node subtypes: Data, Index, IDP, Compute; or (2)  a Data-only node.  If you desire to install some other combination of the subtypes, e.g. index and IDP, please perform a traditional installation without the aid of the Autoinstaller.
 
 # Installation Procedure
+## ESGF Ansible Installation
+
+We have migrated the ESGF installation procedure to use [Ansible](https://www.ansible.com/).  Please see the following:
+
+* [ESGF Ansible Documentation site](https://esgf.github.io/esgf-ansible)
+* [ESGF Ansible playbooks source repository](https://github.com/ESGF/esgf-ansible)
+ 
+Information on the use of esgf-installer scripts are below, though maintenance of these scripts will be discontinued on April 1, 2019, pending unforeseen circumstances that require an exception.
 
 ## Latest release of ESGF available in devel
 
