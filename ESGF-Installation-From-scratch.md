@@ -1,10 +1,10 @@
-## New and returning installations
+# New and returning installations
 
 Regardless of whether you have installed and administered an ESGF node previously, please read the following document on ESGF policies, as this should influence what type of installation you should do:
 
 http://esgf.llnl.gov/media/pdf/ESGF-Policies-and-Guidelines-V1.0.pdf
 
-## ESGF Ansible Installation
+# ESGF Ansible Installation
 
 We have migrated the ESGF installation procedure to use [Ansible](https://www.ansible.com/).  Please see the following:
 
@@ -20,7 +20,7 @@ Currently, no devel releases of ESGF are available.
 ## Latest version of ESGF available in master
 2.8.2-master-release
 
-# Important Note
+## Important Note
 
 ESGF has an auto-installer which is capable of automating installs for all known valid combinations of roles (all, data, data+compute+index,...), and you are **strongly** advised to use the auto-installer, in order to eliminate problems due to due to errant keystrokes etc. You can find the page providing [details about the autoinstaller here.](https://github.com/ESGF/esgf-installer/wiki/ESGF-Installation-Using-Autoinstaller) If this doesn't work for you, or if you prefer to do an expert-install, follow the documentation given below.
     
