@@ -11,7 +11,7 @@ We have migrated the ESGF installation procedure to use [Ansible](https://www.an
 * [ESGF Ansible Documentation site](https://esgf.github.io/esgf-ansible)
 * [ESGF Ansible playbooks source repository](https://github.com/ESGF/esgf-ansible)
  
-Information on the use of esgf-installer scripts are below, though maintenance of these scripts will be discontinued on April 1, 2019, pending unforeseen circumstances that require an exception.
+Information on the use of esgf-installer scripts are below, though maintenance of these scripts have been discontinued on April 1, 2019.
 
 ## ESGF Node Administration Procedures using the esgf-installer scripts
 
