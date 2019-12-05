@@ -1,3 +1,7 @@
+## ESGF v4.0+ - Since April 2019
+
+https://esgf.github.io/esgf-ansible/whatsnew/whatsnew.html
+
 ### ESGF 2.5.17 - Released - Oct 20 2017
 
 https://aims1.llnl.gov/ESGF-Manifest-2.5.17.pdf
